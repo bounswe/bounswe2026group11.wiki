@@ -7,3 +7,6 @@
 * [Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Buğra-Keser)
 * [Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk)
 * [Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse)
+
+# Labs
+* Lab 1 Report
