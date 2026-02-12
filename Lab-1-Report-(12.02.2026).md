@@ -20,7 +20,8 @@ Weekly Meeting Date: Tuesday, 21.00
 ## Individual Contributions
 
 ### Utku Yiğit Demir
-* 
+* Created personal Wiki page to introduce myself. [#6]
+* Contributed to developing elicitation questions.
 ### Cansu Er
 * Created personal Wiki page to introduce myself. [#12](https://github.com/bounswe/bounswe2026group11/issues/12)
 * Created a non-collapsible Weekly Meetings section and filled the Weekly Meeting 1 (17.02.2026) page with a meeting notes template. [#16](https://github.com/bounswe/bounswe2026group11/issues/16)
