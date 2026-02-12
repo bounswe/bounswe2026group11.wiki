@@ -40,7 +40,7 @@ Weekly Meeting Date: Tuesday, 21.00
 * Created personal Wiki page to introduce myself. [#11](https://github.com/bounswe/bounswe2026group11/issues/11)
 * Created elicitation questions wiki page for project. [#19](https://github.com/bounswe/bounswe2026group11/issues/19)
 
-*
+
 ### Mehmet Kaan Ünsel
 * Created lab 1 report template page [#15](https://github.com/bounswe/bounswe2026group11/issues/15)
 * Created the lab reports sidebar [#14](https://github.com/bounswe/bounswe2026group11/issues/14)
