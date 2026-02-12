@@ -15,6 +15,6 @@
 
 ## 📬 Contact
 
-* [GitHub](github.com/cansuer12345)
+* [GitHub](https://github.com/cansuer12345)
 
-* ⁠[Email](cansuer12345@gmail.com)
+* ⁠[Email](mailto:cansuer12345@gmail.com)
