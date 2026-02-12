@@ -15,7 +15,7 @@ Weekly Meeting Date: Tuesday, 21.00
 
 [Elicitation Questions Page](https://github.com/bounswe/bounswe2026group11/wiki/Elicitation-Questions-Social-Event-Mapper)
 
-[Requirements Wiki Page]()
+[Requirements Wiki Page](https://github.com/bounswe/bounswe2026group11/wiki/Requirements)
 
 ## Individual Contributions
 
