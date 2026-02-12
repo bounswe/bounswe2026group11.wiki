@@ -37,6 +37,9 @@ Weekly Meeting Date: Tuesday, 21.00
 * Created personal Wiki page to introduce myself. [#10](https://github.com/bounswe/bounswe2026group11/issues/10)
 * Created requirements wiki page for project. [#20](https://github.com/bounswe/bounswe2026group11/issues/20)
 ### Emine Türk
+* Created personal Wiki page to introduce myself. [#11](https://github.com/bounswe/bounswe2026group11/issues/11)
+* Created elicitation questions wiki page for project. [#19](https://github.com/bounswe/bounswe2026group11/issues/19)
+
 *
 ### Mehmet Kaan Ünsel
 * Created lab 1 report template page [#15](https://github.com/bounswe/bounswe2026group11/issues/15)
