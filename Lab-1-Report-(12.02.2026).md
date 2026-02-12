@@ -13,9 +13,25 @@ Team Communicator: [Name Surname]
 
 Weekly Meeting Date: Tuesday, 21.00
 
-[Elicitation Questions Page]()
+[Elicitation Questions Page](https://github.com/bounswe/bounswe2026group11/wiki/Elicitation-Questions-Social-Event-Mapper)
 
 [Requirements Wiki Page]()
 
 ## Individual Contributions
-[See directives provided on moodle about individual contributions]
+
+### Utku Yiğit Demir
+* 
+### Cansu Er
+* 
+### Buğra Keser
+*
+### Oğuz Özer
+*
+### Sevde Pekköse
+*
+### Emine Türk
+*
+### Mehmet Kaan Ünsel
+*
+### Mehmet Akif Yıldırım
+*
