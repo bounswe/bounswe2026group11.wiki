@@ -35,7 +35,6 @@ BSc in Computer Engineering
 ## 📬 Contact
 
 - LinkedIn: https://www.linkedin.com/in/kaanunsel/  
-- Instagram: https://www.instagram.com/kaanunsel/  
 - Email: kaanunsel@gmail.com  
 
 ---
