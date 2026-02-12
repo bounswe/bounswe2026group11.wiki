@@ -31,7 +31,8 @@ Weekly Meeting Date: Tuesday, 21.00
 * Fixed the team members section to be collapsible. [#17](https://github.com/bounswe/bounswe2026group11/issues/17)
 * Contributed to developing elicitation questions.
 ### Oğuz Özer
-*
+* Created a personal Wiki page to introduce myself. [#13](https://github.com/bounswe/bounswe2026group11/wiki/O%C4%9Fuz-%C3%96zer)
+* Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
 ### Sevde Pekköse
 * Created personal Wiki page to introduce myself. [#10](https://github.com/bounswe/bounswe2026group11/issues/10)
 * Created requirements wiki page for project. [#20](https://github.com/bounswe/bounswe2026group11/issues/20)
