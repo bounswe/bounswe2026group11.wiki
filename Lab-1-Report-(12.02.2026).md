@@ -43,4 +43,5 @@ Weekly Meeting Date: Tuesday, 21.00
 * Created the lab reports sidebar [#14](https://github.com/bounswe/bounswe2026group11/issues/14)
 * Created a collapsible team members wiki sidebar [#3](https://github.com/bounswe/bounswe2026group11/issues/3)
 ### Mehmet Akif Yıldırım
-*
+* Created a personal Wiki page to introduce myself. [#8](https://github.com/bounswe/bounswe2026group11/issues/8)
+* Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
