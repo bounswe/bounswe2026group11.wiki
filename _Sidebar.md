@@ -9,4 +9,4 @@
 * [Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse)
 
 # Labs
-* Lab 1 Report
+* [Lab 1 Report](https://github.com/bounswe/bounswe2026group11/wiki/Lab-1-Report)
