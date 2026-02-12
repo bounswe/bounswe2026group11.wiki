@@ -1,5 +1,5 @@
 # Lab 1 Report
-Team Communicator: [Name Surname]
+Team Communicator: Mehmet Kaan Ünsel
 
 ## Individual Wiki Pages
 * [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Kaan-Ünsel)
