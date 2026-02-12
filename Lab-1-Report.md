@@ -1,7 +1,7 @@
 # Lab 1 Report
 Team Communicator: [Name Surname]
 
-Individual Wiki Pages
+## Individual Wiki Pages
 * [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Kaan-Ünsel)
 * [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım)
 * [Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Oğuz-Özer)
@@ -13,7 +13,9 @@ Individual Wiki Pages
 
 Weekly Meeting Date: [Day], [Hour]
 
-Link to Requirements Wiki Page: [Insert Link]
+[Elicitation Questions Page]()
 
-Individual Contributions
+[Requirements Wiki Page]()
+
+## Individual Contributions
 [See directives provided on moodle about individual contributions]
