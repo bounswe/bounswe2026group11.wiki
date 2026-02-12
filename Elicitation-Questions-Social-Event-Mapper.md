@@ -22,22 +22,31 @@
 7. Should the number of participants of an event or saves be visible for a specific event?
 
 ---
+## 🧍 Event Suitability & Requirements
+9. Should events include participant requirements?
+   (e.g., physical fitness level for trekking, skill level, age limits)
+
+10. Should organizers be able to specify required items for participation?
+    (e.g., costume for a Halloween party, hiking gear for trekking, materials for workshops)
+
+11. Should the system indicate whether an event is suitable for everyone or only specific groups?
+
 
 ## 🗺️ Discovery & Interaction
-8. How should users discover events?
+12. How should users discover events?
    (map-based view, list view, or both)
 
-9. Are real-time updates needed when new events are added nearby?
+13. Are real-time updates needed when new events are added nearby?
 
 ---
 
 ## 🔄 Event Management
-10. How should the system handle event updates or cancellations?
+14. How should the system handle event updates or cancellations?
 
 ---
 
 ## 🚀 Scope Definition
-11. What should be the minimum features of the first version (MVP)?
+15. What should be the minimum features of the first version (MVP)?
 
 
 
