@@ -11,7 +11,7 @@ Team Communicator: [Name Surname]
 * [Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk)
 * [Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse)
 
-Weekly Meeting Date: [Day], [Hour]
+Weekly Meeting Date: Tuesday, 21.00
 
 [Elicitation Questions Page]()
 
