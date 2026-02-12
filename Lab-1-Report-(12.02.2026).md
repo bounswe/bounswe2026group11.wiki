@@ -29,7 +29,8 @@ Weekly Meeting Date: Tuesday, 21.00
 ### Oğuz Özer
 *
 ### Sevde Pekköse
-*
+* Created personal Wiki page to introduce myself. [#10](https://github.com/bounswe/bounswe2026group11/issues/10)
+* Created requirements wiki page for project. [#20](https://github.com/bounswe/bounswe2026group11/issues/20)
 ### Emine Türk
 *
 ### Mehmet Kaan Ünsel
