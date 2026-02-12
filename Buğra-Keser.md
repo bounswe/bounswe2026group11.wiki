@@ -18,5 +18,5 @@
 ## 📬 Contact
 
 - [LinkedIn](linkedin.com/bugrakeser)
-- [Instagram](instagram.com/bugrakeserr)
+- [GitHub](github.com/bugrakeserr)
 - [Email](keserbugra03@gmail.com)
