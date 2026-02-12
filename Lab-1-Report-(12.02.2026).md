@@ -25,7 +25,10 @@ Weekly Meeting Date: Tuesday, 21.00
 * Created personal Wiki page to introduce myself. [#12](https://github.com/bounswe/bounswe2026group11/issues/12)
 * Created a non-collapsible Weekly Meetings section and filled the Weekly Meeting 1 (17.02.2026) page with a meeting notes template. [#16](https://github.com/bounswe/bounswe2026group11/issues/16)
 ### Buğra Keser
-*
+* Created a generic issue template. [#2](https://github.com/bounswe/bounswe2026group11/pull/2)
+* Created a personal Wiki page to introduce myself. [#9](https://github.com/bounswe/bounswe2026group11/issues/9)
+* Fixed the team members section to be collapsible. [#17](https://github.com/bounswe/bounswe2026group11/issues/17)
+* Contributed to developing elicitation questions.
 ### Oğuz Özer
 *
 ### Sevde Pekköse
