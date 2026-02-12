@@ -20,7 +20,7 @@ Weekly Meeting Date: Tuesday, 21.00
 ## Individual Contributions
 
 ### Utku Yiğit Demir
-* Created personal Wiki page to introduce myself. [#6]
+* Created personal Wiki page to introduce myself. [#6](https://github.com/bounswe/bounswe2026group11/issues/6])
 * Contributed to developing elicitation questions.
 ### Cansu Er
 * Created personal Wiki page to introduce myself. [#12](https://github.com/bounswe/bounswe2026group11/issues/12)
