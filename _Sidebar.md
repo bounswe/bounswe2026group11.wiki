@@ -1,7 +1,7 @@
 <details>
 <summary><b>👥 Team Members</b></summary>
 
-* [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Kaan-Ünsel)
+* [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel)
 * [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım)
 * [Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Oğuz-Özer)
 * [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir)
