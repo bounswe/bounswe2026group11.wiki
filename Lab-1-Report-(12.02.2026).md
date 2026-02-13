@@ -29,7 +29,7 @@ Weekly Meeting Date: Tuesday, 21.00
 * Created a generic issue template. [#2](https://github.com/bounswe/bounswe2026group11/pull/2)
 * Created a personal Wiki page to introduce myself. [#9](https://github.com/bounswe/bounswe2026group11/issues/9)
 * Fixed the team members section to be collapsible. [#17](https://github.com/bounswe/bounswe2026group11/issues/17)
-* Contributed to developing elicitation questions.
+* Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
 ### Oğuz Özer
 * Created a personal Wiki page to introduce myself. [#13](https://github.com/bounswe/bounswe2026group11/wiki/O%C4%9Fuz-%C3%96zer)
 * Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
