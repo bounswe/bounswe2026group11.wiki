@@ -1,4 +1,4 @@
-# 🗺️ Social Event Mapper – Home
+# 🗺️ Social Event Mapper
 
 Welcome to the **Social Event Mapper** project wiki.
 
