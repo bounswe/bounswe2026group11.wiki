@@ -1,1 +1,75 @@
-Welcome to the bounswe2026group11 wiki!
+# 🗺️ Social Event Mapper – Home
+
+Welcome to the **Social Event Mapper** project wiki.
+
+This project is developed as part of **CmpE 354 – Software Engineering (Spring 2026)**.  
+Our goal is to design and implement a map-based platform that enables users to discover and share nearby social events in real time.
+
+---
+
+## 📌 Project Overview
+
+**Social Event Mapper** is an interactive, map-based event discovery platform that:
+
+- Allows users to discover nearby social events (concerts, workshops, exhibitions, parties, etc.)
+- Enables organizers to publish and manage event information
+- Supports filtering by category, time window, and distance
+- Handles real-time updates and event cancellations
+- Archives past events with searchable metadata
+
+The system aims to bridge communities by connecting event organizers with individuals seeking social participation.
+
+---
+
+## 🎯 Objectives
+
+- Provide real-time event discovery on a geographic map
+- Enable structured event publishing with validated metadata
+- Support geospatial and temporal queries
+- Ensure proper handling of updates and cancellations
+- Maintain archival access to past events
+- Follow industry-standard software engineering practices throughout the lifecycle
+
+---
+
+## 🏗️ Project Scope
+
+The project covers the full software development lifecycle:
+
+- Requirements Engineering
+- Architectural Design
+- Implementation (Backend, Frontend, Infrastructure)
+- Testing (Unit, Integration, E2E)
+- CI/CD and Deployment
+- Documentation and Compliance
+
+---
+
+## 📂 Wiki Structure
+
+### 👥 Team Members
+- [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel)
+- [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım)
+- [Oğuz Özer](./Oğuz-Özer)
+- [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir)
+- [Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Cansu-Er)
+- [Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Buğra-Keser)
+- [Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk)
+- [Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse)
+
+---
+
+### 📝 Requirements & Analysis
+- [Requirements](https://github.com/bounswe/bounswe2026group11/wiki/Requirements)
+- [Elicitation Questions – Social Event Mapper](https://github.com/bounswe/bounswe2026group11/wiki/Elicitation-Questions-Social-Event-Mapper)
+
+---
+
+### 🧪 Labs
+- [Lab 1 Report (12.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-1-Report-(12.02.2026))
+
+---
+
+### 📅 Weekly Meetings
+- [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-1--(17.02.2026))
+
