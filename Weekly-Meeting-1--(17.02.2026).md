@@ -44,6 +44,6 @@
 ---
 
 ### 🚀 Action Steps
-- [ ] **@sevdepekkose:** Update Requirements page based on the elicitation results. (Deadline: 19/02)
-- [ ] **@kaanunsel:** Create a dedicated Use Case Scenarios page. (Deadline: 19/02)
+- [ ] **@kaanunsel:** Update Requirements page based on the elicitation results. (Deadline: 19/02)
+- [ ] **@sevdepekkose:** Create a dedicated Use Case Scenarios page. (Deadline: 19/02)
 
