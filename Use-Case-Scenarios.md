@@ -8,7 +8,11 @@ This page serves as the central repository for all formal use case scenarios of 
 
 ### UC-01: [Use Case Name]
 
-**Actor:** 
+**User Persona:** 
+
+* 
+
+**User Goals:** 
 
 * 
 
@@ -24,12 +28,9 @@ This page serves as the central repository for all formal use case scenarios of 
 3.  
 4.  
 
-**Post-conditions:**
+ 
 
-*  
-*  
-
-**Alternative Flows:**
+**Criteria:**
 
 *  
 
