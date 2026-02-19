@@ -20,9 +20,9 @@
 * Created the Lab Report 2 page and added the wiki pages for scenarios and link to the requirements page. [#50](https://github.com/bounswe/bounswe2026group11/issues/50])
 ### Buğra Keser
 * Refined the requirements page for a cleaner, more expressive and more readible requirements. Also, added some missing details to the requirements. [#51](https://github.com/bounswe/bounswe2026group11/issues/51)
-* Created a scenario with Cansu Er based on a private event organization.[#48](https://github.com/bounswe/bounswe2026group11/issues/48)
-* Created a mock-up draft for the scenario with Cansu Er. [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
-* Reviewed the discovery scenario. [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
+* Created a [scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Cansu Er based on a private event organization.[#48](https://github.com/bounswe/bounswe2026group11/issues/48)
+* Created a mock-up draft for the [scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Cansu Er. [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
+* Reviewed [the discovery scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 ### Oğuz Özer
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 * Created Wiki Side Bar and Home Page section for Scenario Pages and move them into section. As part of the issue [49](https://github.com/bounswe/bounswe2026group11/issues/49)
