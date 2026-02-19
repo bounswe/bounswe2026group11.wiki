@@ -1,10 +1,10 @@
 # Lab 2 Report
 ## Wiki Pages for Scenarios & Mock-ups
-* Scenario 1 : [Insert Link]
+* [Scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event)
 
-* Scenario 2: [Insert Link]
+* [Scenario 2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization)
 
-* Scenario 3: [Insert Link]
+* [Scenario 3](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%94-Athletics-Community-Organizes-a-Walking-Event)
 
 [Link to Requirements Wiki Page](https://github.com/bounswe/bounswe2026group11/wiki/Requirements)
 
