@@ -19,7 +19,7 @@
 # Weekly Meetings
 * [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-1--(17.02.2026))
 
-# Scenerios
-* [Scenerio 1 - Discovering and Joining an Event](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event)
-* [Scenerio 2 - Private Event Organization](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization)
-* [Scenerio 3 - Public Event Organization](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%94-Athletics-Community-Organizes-a-Walking-Event)
+# Scenarios
+* [Scenario 1 - Discovering and Joining an Event](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event)
+* [Scenario 2 - Private Event Organization](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization)
+* [Scenario 3 - Public Event Organization](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%94-Athletics-Community-Organizes-a-Walking-Event)
