@@ -1,4 +1,4 @@
-# Scenario 3 — Athletics Community Organizes a Walking Event
+# Scenario 3 - Athletics Community Organizes a Walking Event
 
 ## 👤 User Profile
 * **Organization:** Boğaziçi University Athletics Club is a student-led athletics community organization.
