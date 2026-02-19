@@ -18,10 +18,10 @@
 * Created personal Wiki page to introduce myself. [#12](https://github.com/bounswe/bounswe2026group11/issues/12)
 * Created a non-collapsible Weekly Meetings section and filled the Weekly Meeting 1 (17.02.2026) page with a meeting notes template. [#16](https://github.com/bounswe/bounswe2026group11/issues/16)
 ### Buğra Keser
-* Created a generic issue template. [#2](https://github.com/bounswe/bounswe2026group11/pull/2)
-* Created a personal Wiki page to introduce myself. [#9](https://github.com/bounswe/bounswe2026group11/issues/9)
-* Fixed the team members section to be collapsible. [#17](https://github.com/bounswe/bounswe2026group11/issues/17)
-* Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
+* Refined the requirements page for a cleaner, more expressive and more readible requirements. Also, added some missing details to the requirements. [#51](https://github.com/bounswe/bounswe2026group11/issues/51)
+* Created a scenario with Cansu Er based on a private event organization.[#48](https://github.com/bounswe/bounswe2026group11/issues/48)
+* Created a mock-up draft for the scenario with Cansu Er. [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
+* Reviewed the discovery scenario. [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 ### Oğuz Özer
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 * Created Wiki Side Bar and Home Page section for Scenario Pages and move them into section. As part of the issue [49](https://github.com/bounswe/bounswe2026group11/issues/49)
