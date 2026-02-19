@@ -1,7 +1,3 @@
-Aşağıda içerik aynen korunarak, her bir gereksinim numaralandırılmış ve referans verilebilir hale getirilmiştir.
-
----
-
 # ✅ Functional Requirements
 
 ## 1. 👤 User Management & Profiles
