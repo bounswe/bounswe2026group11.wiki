@@ -165,4 +165,9 @@ This scenario satisfies the following requirements from the [Requirements Page](
 
 ---
 
+
 ## 🖼️ Mock-up
+## 1. Login Page
+<img width="1024" height="1536" alt="login-page" src="https://github.com/user-attachments/assets/79567eea-46f0-416d-b536-c9833535f895" />
+
+## 2. 
