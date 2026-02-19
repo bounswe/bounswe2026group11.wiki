@@ -4,7 +4,7 @@
 
 * [Scenario 2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization)
 
-* [Scenario 3](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%94-Athletics-Community-Organizes-a-Walking-Event)
+* [Scenario 3](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event)
 
 [Link to Requirements Wiki Page](https://github.com/bounswe/bounswe2026group11/wiki/Requirements)
 
