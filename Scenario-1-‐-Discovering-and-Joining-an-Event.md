@@ -168,6 +168,19 @@ This scenario satisfies the following requirements from the [Requirements Page](
 
 ## 🖼️ Mock-up
 ## 1. Login Page
-<img width="1024" height="1536" alt="login-page" src="https://github.com/user-attachments/assets/79567eea-46f0-416d-b536-c9833535f895" />
+<img width="512" height="768" alt="login-page" src="https://github.com/user-attachments/assets/79567eea-46f0-416d-b536-c9833535f895" />
 
-## 2. 
+## 2. Landing Page
+<img width="512" height="768" alt="landing-page" src="https://github.com/user-attachments/assets/ea85f9ca-e1cd-4775-9421-4aa78d0f5549"/>
+
+## 3. List View
+<img width="512" height="768" alt="list-view" src="https://github.com/user-attachments/assets/fd4205f7-bdf3-47dd-a039-16177f62739d" />
+
+## 4. Filter View
+<img width="512" height="768" alt="filter-page" src="https://github.com/user-attachments/assets/da647526-10da-4671-9ec3-f4153d6c0036" />
+
+## 5. Event Detail Page
+<img width="512" height="768" alt="event-details-page" src="https://github.com/user-attachments/assets/6de8287a-5370-4754-b694-5a71c81c51dc" />
+
+## 6. Event Completed Page
+<img width="512" height="768" alt="completed-event-page" src="https://github.com/user-attachments/assets/9663f88c-0b7c-40b4-8085-e0a5e31a4a0f" />
