@@ -29,9 +29,9 @@
 * Created personal Wiki page to introduce myself. [#10](https://github.com/bounswe/bounswe2026group11/issues/10)
 * Created requirements wiki page for project. [#20](https://github.com/bounswe/bounswe2026group11/issues/20)
 ### Mehmet Kaan Ünsel
-* Created lab 1 report template page [#15](https://github.com/bounswe/bounswe2026group11/issues/15)
-* Created the lab reports sidebar [#14](https://github.com/bounswe/bounswe2026group11/issues/14)
-* Created a collapsible team members wiki sidebar [#3](https://github.com/bounswe/bounswe2026group11/issues/3)
+* Organized the Requirements Page to have numbered list view for future referencing. [#44](https://github.com/bounswe/bounswe2026group11/issues/47)
+* Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
+* Created 6 mock-up page designs for the scenario above, as part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45).
 ### Mehmet Akif Yıldırım
 * Created a personal Wiki page to introduce myself. [#8](https://github.com/bounswe/bounswe2026group11/issues/8)
 * Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
