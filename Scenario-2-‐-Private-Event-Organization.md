@@ -1,4 +1,3 @@
-# Private Event Organization
 
 ## User Profile
 Pelin Tezer is a 21-year-old Industrial Engineering student known for her organizational skills and "the more, the merrier" attitude. She has a diverse social circle—ranging from her engineering classmates to her local archery club—and she wants to host a private backyard dinner to introduce these different groups to one another. Being a busy student, she values efficiency and privacy.
