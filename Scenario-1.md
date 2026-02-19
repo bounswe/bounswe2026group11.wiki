@@ -1,60 +1,213 @@
-# Scenario 1
+# 🎭 Scenario 1
 
-## User Profile
-[Describe the user briefly. Include background, role, and context.]
-
-
+## Discovering and Joining a Protected Route-Based Event
 
 ---
 
-## User Goals
-- [Goal 1]
-- [Goal 2]
-- [Goal 3]
+## 👤 User Profile
+
+* **Name:** Elif Kaya
+* **Age:** 24
+* **Occupation:** Graduate Student
+* **Location:** Istanbul
+* **Technical Proficiency:** Comfortable with mobile applications and map-based interfaces
+
+**Behavioral Traits:**
+* Actively searches for outdoor and social activities
+* Prefers well-organized events with reliable hosts
+* Values privacy and controlled participation environments
+* Frequently uses filtering and search features
+
+Elif regularly uses the Social Event Mapper to discover weekend activities near her home in Kadıköy.
 
 ---
 
-## Pre-condition
-- [State what must already exist in the system before the scenario starts.]
-- [Example: There are already registered users in the system.]
-- [Example: The system database contains available help requests.]
+## 🎯 Goals
+
+Elif wants to:
+
+* Discover nearby cycling events happening this weekend
+* Filter events by category, distance, and time window
+* Join a protected cycling event that requires organizer approval
+* Save the event for later reference
+* Receive notifications about event updates
+* Track the event in her participation history
 
 ---
 
-## Main Flow (Steps)
+## 🔎 Pre-Conditions
 
-- User opens the application.
-- User performs [action].
-- System displays [result].
-- User selects [option].
-- System requests [input].
-- User provides [input].
-- System confirms [action].
-- User completes [final action].
+* Elif has already completed phone-based registration and authentication (**1.1**, **11.1**)
+* Her profile contains a profile picture and previous participation history (**1.2**, **1.3**)
+* She has defined Kadıköy as a favorite location for personalized discovery (**5.6**)
+* The system is fully operational and accessible (**10.3**)
+* Event discovery queries perform within acceptable latency (**9.1**)
 
 ---
 
-## Criteria
-
-X.1 User shall [functional requirement].
-
-X.1.1 The system shall [detailed behavior].
-
-X.1.1.1 The system shall [more specific condition].
-
-X.2 The system shall [another requirement].
+## 🔄 Main Flow
 
 ---
 
-## Alternative Flow (Optional)
+### 🟢 1. Authentication & Landing Page
 
-- If [condition occurs],
-- The system shall [different behavior].
+1. Elif logs into the system using phone verification.
+
+   * Requirement references: **1.1**, **11.1**
+
+2. After successful authentication, she is redirected to the main discovery interface displaying:
+
+   * Interactive **Map View**
+   * Alternative **List View**
+   * Active filtering panel
+   * Requirement reference: **5.1**
 
 ---
 
-## Risk
+### 🗺️ 2. Filtering & Discovery
 
-- [Risk 1]
-- [Risk 2]
-- [Risk 3]
+3. Elif sets the following filters:
+
+   * Distance: 5 km radius around Kadıköy (**5.2**)
+   * Time: Upcoming weekend (Friday–Sunday interval) (**5.3**)
+   * Category: Cycling (**2.4**, **5.4**)
+
+4. The system performs geospatial and time-based queries within acceptable response time.
+
+   * Requirement reference: **9.1**
+
+5. Results appear prioritized on the map using internal priority logic.
+
+   * Requirement reference: **5.7**
+
+6. One event stands out:
+
+   * Route-based cycling event along the Bosphorus (**2.2**)
+   * Start–end time interval clearly displayed (**2.3**)
+   * Custom tags such as #morningride and #bosphorus (**2.5**)
+   * Organizer reliability metric visible (**6.4**)
+   * Number of participants and number of saves displayed (**6.2**)
+
+---
+
+### 📄 3. Viewing Event Details
+
+7. Elif clicks on the event marker.
+
+8. The event detail page opens and displays:
+
+   * Route visualized on map (**2.2**)
+   * Time interval with start and end timestamps (**2.3**)
+   * Category and tags (**2.4**, **2.5**)
+   * Host information
+   * Participant count and save count (**6.2**)
+   * Organizer reliability metric (**6.4**)
+
+9. The event is labeled as **Protected** visibility.
+
+   * Requirement references: **3.1**, **3.3**
+   * Some detailed participant information is hidden from non-approved users.
+
+---
+
+### 📨 4. Requesting to Join
+
+10. Elif clicks the “Request to Join” button.
+
+11. The system records her join request with a “Pending” status.
+
+    * Requirement reference: **3.2**
+
+12. The organizer receives a real-time notification about the new request.
+
+    * Requirement reference: **7.3**
+
+13. The organizer approves Elif’s request.
+
+14. Elif receives a notification that her request has been approved.
+
+    * Requirement reference: **7.3**
+
+15. The event is automatically added to her participation history.
+
+    * Requirement reference: **1.3**
+
+16. Access to full event details is now granted due to authorized status.
+
+    * Requirement references: **3.3**, **11.2**
+
+---
+
+### ⭐ 5. Engagement Actions
+
+17. Elif saves the event to her favorites.
+
+    * Requirement reference: **6.1**
+
+18. The visible save counter updates immediately.
+
+    * Requirement reference: **6.2**
+
+19. The event remains visible in her personalized discovery feed due to her favorite location setting.
+
+    * Requirement reference: **5.6**
+
+---
+
+### 🔄 6. Event Update & Versioning
+
+20. The organizer updates the route due to road maintenance.
+
+    * Requirement reference: **4.1**
+
+21. The system:
+
+    * Preserves the previous event version (**4.2**)
+    * Maintains data consistency (**10.1**)
+    * Sends update notifications to all participants (**7.2**)
+
+22. Since the route modification is classified as a major change:
+
+    * Participants are required to reconfirm participation.
+    * Requirement reference: **4.4**
+
+23. Elif reconfirms participation.
+
+---
+
+### 📚 7. Event Completion & Archival
+
+24. The cycling event takes place successfully.
+
+25. After completion:
+
+    * Event status changes to “Completed”
+    * Event moves to the archive (**8.1**)
+    * Event remains searchable in system history (**8.2**)
+    * Historical data is retained for analytics and recommendation models (**8.3**)
+
+26. Elif leaves feedback and rates the organizer.
+
+    * Requirement references: **6.3**, **6.4**
+
+---
+
+## 📌 Criteria
+
+This scenario satisfies the following requirements:
+
+* **1.1, 1.2, 1.3**
+* **2.2, 2.3, 2.4, 2.5**
+* **3.1, 3.2, 3.3**
+* **4.1, 4.2, 4.4**
+* **5.1, 5.2, 5.3, 5.4, 5.6, 5.7**
+* **6.1, 6.2, 6.3, 6.4**
+* **7.2, 7.3**
+* **8.1, 8.2, 8.3**
+* **9.1**
+* **10.1, 10.3**
+* **11.1, 11.2**
+
+---
+
+## 🖼️ Mock-up
