@@ -149,7 +149,7 @@ Elif wants to:
 
 ## 📌 Criteria
 
-This scenario satisfies the following requirements:
+This scenario satisfies the following requirements from the [Requirements Page](https://github.com/bounswe/bounswe2026group11/wiki/Requirements):
 
 * **1.1, 1.2, 1.3**
 * **2.2, 2.3, 2.4, 2.5**
