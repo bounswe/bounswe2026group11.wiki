@@ -16,9 +16,8 @@
 * Actively searches for outdoor and social activities
 * Prefers well-organized events with reliable hosts
 * Values privacy and controlled participation environments
-* Frequently uses filtering and search features
 
-Elif regularly uses the Social Event Mapper to discover weekend activities near her home in Kadıköy.
+Elif regularly uses the Social Event Mapper's mobile app to discover weekend activities near her home in Kadıköy.
 
 ---
 
@@ -30,15 +29,12 @@ Elif wants to:
 * Filter events by category, distance, and time window
 * Join a protected cycling event that requires organizer approval
 * Save the event for later reference
-* Receive notifications about event updates
-* Track the event in her participation history
 
 ---
 
 ## 🔎 Pre-Conditions
 
 * Elif has already completed phone-based registration and authentication (**1.1**, **11.1**)
-* Her profile contains a profile picture and previous participation history (**1.2**, **1.3**)
 * She has defined Kadıköy as a favorite location for personalized discovery (**5.6**)
 * The system is fully operational and accessible (**10.3**)
 * Event discovery queries perform within acceptable latency (**9.1**)
@@ -80,8 +76,7 @@ Elif wants to:
 
    * Requirement reference: **5.7**
 
-6. One event stands out:
-
+6. Elif decides to look at the list view to further display event details of the listed events on the map, then one event stands out:
    * Route-based cycling event along the Bosphorus (**2.2**)
    * Start–end time interval clearly displayed (**2.3**)
    * Custom tags such as #morningride and #bosphorus (**2.5**)
@@ -92,10 +87,9 @@ Elif wants to:
 
 ### 📄 3. Viewing Event Details
 
-7. Elif clicks on the event marker.
+7. Elif is able to view the filtered events on the map but clicks to the desired event using the list view.
 
 8. The event detail page opens and displays:
-
    * Route visualized on map (**2.2**)
    * Time interval with start and end timestamps (**2.3**)
    * Category and tags (**2.4**, **2.5**)
@@ -104,7 +98,6 @@ Elif wants to:
    * Organizer reliability metric (**6.4**)
 
 9. The event is labeled as **Protected** visibility.
-
    * Requirement references: **3.1**, **3.3**
    * Some detailed participant information is hidden from non-approved users.
 
@@ -136,46 +129,8 @@ Elif wants to:
 
     * Requirement references: **3.3**, **11.2**
 
----
 
-### ⭐ 5. Engagement Actions
-
-17. Elif saves the event to her favorites.
-
-    * Requirement reference: **6.1**
-
-18. The visible save counter updates immediately.
-
-    * Requirement reference: **6.2**
-
-19. The event remains visible in her personalized discovery feed due to her favorite location setting.
-
-    * Requirement reference: **5.6**
-
----
-
-### 🔄 6. Event Update & Versioning
-
-20. The organizer updates the route due to road maintenance.
-
-    * Requirement reference: **4.1**
-
-21. The system:
-
-    * Preserves the previous event version (**4.2**)
-    * Maintains data consistency (**10.1**)
-    * Sends update notifications to all participants (**7.2**)
-
-22. Since the route modification is classified as a major change:
-
-    * Participants are required to reconfirm participation.
-    * Requirement reference: **4.4**
-
-23. Elif reconfirms participation.
-
----
-
-### 📚 7. Event Completion & Archival
+### 📚 5. Event Completion & Archival
 
 24. The cycling event takes place successfully.
 
