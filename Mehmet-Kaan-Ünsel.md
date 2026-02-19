@@ -15,12 +15,19 @@ I am particularly interested in software engineering, distributed systems, finan
 
 ## 🛠️ Experience
 
-**Part-Time Software Engineer**  
+**Part-Time Software Engineer (Current)**  
 Midas  
 
 - Backend development  
 - System design and architecture  
 - Building scalable and reliable services  
+
+**Software Engineer Intern**  
+Hitit
+
+- Parsing algorithms
+- Local language model training
+- Backend development
 
 ---
 
