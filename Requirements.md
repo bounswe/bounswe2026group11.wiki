@@ -1,162 +1,257 @@
 # ✅ Functional Requirements
 
-## 1. 👤 User Management & Profiles
+---
 
-**1.1** User Registration & Login
-Phone verification–based authentication shall be supported.
+# 1. User Management & Profiles
 
-**1.2** User Profiles
-Users shall have profiles including a profile picture and participation history.
+## 1.1 User Registration & Login
 
-**1.3** Participation History
-Users shall be able to view past events they joined or created.
+* **1.1.1** The system shall allow users to register using phone number–based authentication.
+* **1.1.2** The system shall send a verification code via SMS during registration.
+* **1.1.3** Users shall be able to log in using phone number or email or username + password.
+* **1.1.4** The system shall prevent login with invalid credentials and display an error message.
+
+## 1.2 User Profiles
+
+* **1.2.1** A user profile shall contain a profile photo, name, and bio.
+* **1.2.2** Users shall be able to edit their profile information.
+* **1.2.3** Users shall view their participation history, organized events, and ratings.
+
+## 1.3 Participation History
+
+* **1.3.1** The system shall record all events a user created or attended.
+* **1.3.2** Users shall filter participation history by date, category, or location.
 
 ---
 
-## 2. 📅 Event Creation & Structure
+# 2. Event Creation & Structure
 
-**2.1** Event Creation
-Events shall include mandatory fields: location (point or route), time interval, category, description, host, and image.
+## 2.1 Event Creation
 
-**2.2** Location Model
-An event location shall support either a single point or a route (e.g., cycling event).
+* **2.1.1** Users shall create events via a **“Create a New Event”** button.
+* **2.1.2** The following fields shall be mandatory during event creation:
 
-**2.3** Time Model
-Event time shall be defined as a start–end interval.
+  * Location
+  * Time interval (start & end time)
+  * Category
+  * Description
+  * Event image
+  * Host (auto-filled as the logged-in user)
+* **2.1.3** The system shall validate that all mandatory fields are filled.
+* **2.1.4** Users shall upload an image or choose from predefined icons.
 
-**2.4** Categorization
-Events shall use predefined categories (concert, exhibition, workshop, party, etc.).
+## 2.2 Location Model
 
-**2.5** Custom Tags
-Users shall be able to add additional tags to events.
+* **2.2.1** The location shall support a single point or a multi-point route.
+* **2.2.2** The system shall validate map coordinates before saving.
 
----
+## 2.3 Time Model
 
-## 3. 🔒 Privacy & Access Control
+* **2.3.1** Events must include both start and end timestamps.
+* **2.3.2** The system shall prevent events where the end time is earlier than the start time.
 
-**3.1** Privacy Levels
-Events shall support three visibility tiers: Public, Private (invitation-only), and Protected.
+## 2.4 Categorization
 
-**3.2** Join Request Logic
-Organizers shall optionally enable a pending request approval mechanism.
+* **2.4.1** Users shall select a category from a predefined list.
+* **2.4.2** The system shall allow category filtering.
 
-**3.3** Access Control
-Private and protected events shall be accessible only to authorized users.
+## 2.5 Custom Tags
 
----
-
-## 4. 🔄 Event Lifecycle Management
-
-**4.1** Event Updates
-Organizers shall be able to update event details.
-
-**4.2** Versioning
-Previous versions of updated events shall be preserved and viewable.
-
-**4.3** Cancellation Handling
-Cancelled events shall remain in the system with a visible “Cancelled” status.
-
-**4.4** Re-approval on Major Changes
-Significant updates shall require renewed participant approval.
+* **2.5.1** Users shall be able to add up to **N custom tags** (e.g., 5).
 
 ---
 
-## 5. 🗺️ Discovery & Search
+# 3. Privacy & Access Control
 
-**5.1** List & Map View
-Events shall be discoverable via both list view and interactive map view.
+## 3.1 Privacy Levels
 
-**5.2** Geospatial Filtering
-Users shall filter events by distance and location.
+* **3.1.1** The system shall support three privacy types:
 
-**5.3** Time Filtering
-Users shall filter events by time window.
+  * Public
+  * Protected (join request + approval)
+  * Private (invitation only)
+* **3.1.2** Private events shall not appear in search or map views.
+* **3.1.3** Only invited users shall be able to view private events.
 
-**5.4** Category Filtering
-Users shall filter events by category and tags.
+## 3.2 Join Request Logic
 
-**5.5** Search Functionality
-Keyword-based search across event attributes shall be supported.
+* **3.2.1** Public events may allow open join requests.
+* **3.2.2** Protected events shall require host approval.
+* **3.2.3** Hosts shall accept or reject join requests.
 
-**5.6** Favorite Locations
-Users shall define preferred locations for personalized discovery.
+## 3.3 Access Control
 
-**5.7** Custom Priority Logic
-The map shall support a priority-based ordering mechanism.
-
----
-
-## 6. ⭐ Interaction & Engagement
-
-**6.1** Favorites
-Users shall save events to favorites.
-
-**6.2** Visibility Metrics
-Number of participants and saves shall be visible on event pages.
-
-**6.3** Feedback System
-Users shall provide feedback for events.
-
-**6.4** Organizer Rating
-Organizers shall have a reliability metric (e.g., cancellation rate).
+* **3.3.1** Only hosts or assigned co-hosts shall be able to edit events.
+* **3.3.2** Unauthorized users shall see an “Access Denied” view.
 
 ---
 
-## 7. 🔔 Notifications
+# 4. Event Lifecycle Management
 
-**7.1** Real-Time Updates
-Users shall receive notifications for new events in favorite locations.
+## 4.1 Event Updates
 
-**7.2** Event Changes
-Notifications shall be sent for updates and cancellations.
+* **4.1.1** Hosts shall update events through an **“Edit Event”** button.
+* **4.1.2** Participants shall be notified of updates.
 
-**7.3** Join Requests
-Users shall be notified about join request approvals or rejections.
+## 4.2 Versioning
+
+* **4.2.1** Each change shall create a new version.
+* **4.2.2** Users shall view a changelog of all event updates.
+
+## 4.3 Cancellation Handling
+
+* **4.3.1** Hosts shall mark events as canceled.
+* **4.3.2** Canceled events shall remain visible with a **“Canceled”** badge.
+
+## 4.4 Re-approval on Major Changes
+
+* **4.4.1** Changes to time, location, or privacy shall require participants to reconfirm attendance.
 
 ---
 
-## 8. 📚 Archiving & History
+# 5. Discovery & Search
 
-**8.1** Past Events Archive
-Past events shall be archived.
+## 5.1 List & Map View
 
-**8.2** Searchable History
-Archived events shall remain searchable.
+* **5.1.1** Public and protected events shall appear on the map.
+* **5.1.2** Private events appear only for invited users.
 
-**8.3** Historical Data Retention
-Historical event data shall be retained for analytics and recommendation purposes.
+## 5.2 Geospatial Filtering
+
+* **5.2.1** Users shall filter events by chosen distance radius.
+
+## 5.3 Time Filtering
+
+* **5.3.1** Users shall filter events using time ranges.
+
+## 5.4 Category Filtering
+
+* **5.4.1** Category filters shall be available in list and map views.
+
+## 5.5 Search Functionality
+
+* **5.5.1** Search shall match across:
+
+  * Description
+  * Tags
+  * Location name
+  * Host name
+
+## 5.6 Favorite Locations
+
+* **5.6.1** Users shall store frequently used areas (e.g., “Home”, “Campus”).
+
+## 5.7 Custom Priority Logic
+
+* **5.7.1** The system shall sort events by relevance ranking.
+
+---
+
+# 6. Interaction & Engagement
+
+## 6.1 Favorites
+
+* **6.1.1** Users shall save events to favorites.
+* **6.1.2** Favorite events shall appear in a separate list.
+
+## 6.2 Visibility Metrics
+
+* **6.2.1** Each event shall display:
+
+  * Number of participants
+  * Number of favorites
+
+## 6.3 Feedback System
+
+* **6.3.1** Users shall leave ratings after the event ends.
+* **6.3.2** Feedback may include optional text and images.
+
+## 6.4 Organizer Rating
+
+* **6.4.1** Hosts shall have a rating score calculated from feedback.
+* **6.4.2** Frequent cancellations shall negatively affect reliability metrics.
+
+---
+
+# 7. Notifications
+
+## 7.1 Real-Time Updates
+
+* **7.1.1** Users shall receive notifications via push or email based on preferences.
+
+## 7.2 Event Changes
+
+* **7.2.1** Notifications shall be triggered for:
+
+  * Time changes
+  * Location changes
+  * Cancellations
+
+## 7.3 Join Requests
+
+* **7.3.1** Hosts shall receive notifications for join requests.
+* **7.3.2** Users shall be notified when accepted or rejected.
+
+## 7.4 Private Event Invitations
+
+* **7.4.1** Invited users shall receive email and in-app invitations.
+* **7.4.2** Notifications shall include event name, host, time, and accept/decline options.
+
+---
+
+# 8. Archiving & History
+
+## 8.1 Past Events Archive
+
+* **8.1.1** Events shall automatically move to “Past” after their end time.
+
+## 8.2 Searchable History
+
+* **8.2.1** Archived events shall be searchable.
+
+## 8.3 Historical Data Retention
+
+* **8.3.1** Historical data shall be retained for analytics and recommendations.
 
 ---
 
 # ⚙️ Non-Functional Requirements
 
-## 9. 🚀 Performance
+# 9. Performance
 
-**9.1** Query Performance
-Geospatial and time-based queries shall respond within acceptable latency under normal load.
+## 9.1 Query Performance
 
-**9.2** Scalability
-The system shall scale with increasing users, events, and notification traffic.
+* **9.1.1** Geospatial queries shall respond within 300ms under normal load.
+* **9.1.2** Search queries shall respond within 200ms.
 
----
+## 9.2 Scalability
 
-## 10. 🛡️ Reliability & Integrity
-
-**10.1** Data Integrity
-Event updates, cancellations, and version history shall maintain consistency.
-
-**10.2** Concurrent Access
-The system shall support simultaneous multi-user access.
-
-**10.3** High Availability
-The system shall remain operational with minimal downtime.
+* **9.2.1** The system shall support thousands of concurrent users.
+* **9.2.2** The notification service shall handle high-volume batches.
 
 ---
 
-## 11. 🔐 Security
+# 10. Reliability & Integrity
 
-**11.1** Secure Authentication
-User authentication shall be securely implemented.
+## 10.1 Data Integrity
 
-**11.2** Access Isolation
-Private and protected events shall enforce strict access control.
+* **10.1.1** Event versioning shall maintain atomicity.
+* **10.1.2** No data loss shall occur during updates.
+
+## 10.2 Concurrent Access
+
+* **10.2.1** The system shall prevent conflicting concurrent edits.
+
+---
+
+# 11. Security
+
+## 11.1 Secure Authentication
+
+* **11.1.1** Passwords shall be hashed using industry-standard algorithms (e.g., Argon2).
+* **11.1.2** SMS verification shall be rate-limited.
+
+## 11.2 Access Isolation
+
+* **11.2.1** Private event data shall be restricted from unauthorized users.
+* **11.2.2** Invitation lists shall be securely stored or encrypted.
