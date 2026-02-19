@@ -61,7 +61,7 @@ The project covers the full software development lifecycle:
 
 ### 📝 Requirements & Analysis
 - [Requirements](https://github.com/bounswe/bounswe2026group11/wiki/Requirements)
-- [Elicitation Questions – Social Event Mapper](https://github.com/bounswe/bounswe2026group11/wiki/Elicitation-Questions-Social-Event-Mapper)
+- [Elicitation Questions](https://github.com/bounswe/bounswe2026group11/wiki/Elicitation-Questions)
 
 ---
 
