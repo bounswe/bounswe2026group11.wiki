@@ -12,7 +12,8 @@
 ## Individual Contributions
 
 ### Utku Yiğit Demir
-* Created a [public event organization scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event) and mock-up drafts with Sevde Pekköse. [#46](https://github.com/bounswe/bounswe2026group11/issues/46)
+* Created a [public event organization scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event) with Sevde Pekköse. [#46](https://github.com/bounswe/bounswe2026group11/issues/46)
+* Created 9 different mock-up images for illustrating the [public event organization scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event). [#46](https://github.com/bounswe/bounswe2026group11/issues/46)
 * Reviewed [Scenario 2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Sevde Pekköse [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
 ### Cansu Er
 * Created a [private event organization scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) and mock-up drafts with Buğra Keser. [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
