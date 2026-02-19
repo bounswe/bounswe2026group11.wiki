@@ -1,4 +1,4 @@
-# Scenario X
+# Scenario 1
 
 ## User Profile
 [Describe the user briefly. Include background, role, and context.]
