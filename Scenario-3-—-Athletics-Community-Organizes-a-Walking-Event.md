@@ -61,30 +61,44 @@
 ---
 
 ## Criteria
+1.1.1 The system shall allow users to register using phone number–based authentication.
 
-**1.1** Phone verification–based authentication shall be supported.  
-**1.2** Users shall have profiles including a profile picture and participation history.  
-**1.3** Users shall be able to view past events they joined or created.  
+1.1.2 The system shall send a verification code via SMS during registration.
 
-**2.1** Events shall include mandatory fields: location (point or route), time interval, category, description, host, and image.  
-**2.2** An event location shall support either a single point or a route.  
-**2.3** Event time shall be defined as a start–end interval.  
-**2.4** Events shall use predefined categories (concert, exhibition, workshop, party, etc.).  
-**2.5** Users shall be able to add additional tags to events.  
+1.2.1 A user profile shall contain a profile photo, name, and bio.
 
-**3.1** Events shall support three visibility tiers: Public, Private (invitation-only), and Protected.  
+1.3.1 The system shall record all events a user created or attended.
 
-**6.2** Number of participants and saves shall be visible on event pages.  
+2.1.2 The following fields shall be mandatory during event creation: Location, Time interval, Category, Description, Event image, Host.
 
-**8.1** Past events shall be archived.  
-**8.2** Archived events shall remain searchable.  
-**8.3** Historical event data shall be retained for analytics and recommendation purposes.   
+2.1.3 The system shall validate that all mandatory fields are filled.
 
-**10.1** Event updates, cancellations, and version history shall maintain consistency.  
-**10.2** The system shall support simultaneous multi-user access.  
-**10.3** The system shall remain operational with minimal downtime.  
+2.2.1 The location shall support a single point or a multi-point route.
 
-**11.1** User authentication shall be securely implemented.  
+2.2.2 The system shall validate map coordinates before saving.
+
+2.3.1 Events must include both start and end timestamps.
+
+2.3.2 The system shall prevent events where the end time is earlier than the start time.
+
+2.4.1 Users shall select a category from a predefined list.
+
+2.5.1 Users shall be able to add up to N custom tags (e.g., 5).
+
+3.1.1 The system shall support three privacy types: Public, Protected, Private.
+
+5.1.1 Public and protected events shall appear on the map.
+
+6.2.1 Each event shall display: Number of participants, Number of favorites.
+
+8.1.1 Events shall automatically move to “Past” after their end time.
+
+8.2.1 Archived events shall be searchable.
+
+10.1.1 Event versioning shall maintain atomicity.
+
+11.1.1 Passwords shall be hashed using industry-standard algorithms.
+
 
 ---
 
