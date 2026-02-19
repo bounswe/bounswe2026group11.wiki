@@ -27,8 +27,8 @@
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 * Created Wiki Side Bar and Home Page section for Scenario Pages and move them into section. As part of the issue [49](https://github.com/bounswe/bounswe2026group11/issues/49)
 ### Sevde Pekköse
-* Created personal Wiki page to introduce myself. [#10](https://github.com/bounswe/bounswe2026group11/issues/10)
-* Created requirements wiki page for project. [#20](https://github.com/bounswe/bounswe2026group11/issues/20)
+* Created a [public event organization scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event) and mock-up drafts with Utku Yiğit Demir. [#46](https://github.com/bounswe/bounswe2026group11/issues/46)
+* Reviewed [Scenario 2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Utku Yiğit Demir [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
 ### Mehmet Kaan Ünsel
 * Organized the Requirements Page to have numbered list view for future referencing. [#44](https://github.com/bounswe/bounswe2026group11/issues/47)
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
