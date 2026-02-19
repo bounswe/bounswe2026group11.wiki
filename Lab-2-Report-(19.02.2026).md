@@ -15,7 +15,6 @@
 * Created personal Wiki page to introduce myself. [#6](https://github.com/bounswe/bounswe2026group11/issues/6])
 * Contributed to developing elicitation questions.
 ### Cansu Er
-### Cansu Er
 * Created a [private event organization scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) and mock-up drafts with Buğra Keser. [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
 * Reviewed [Scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event) with Buğra Keser [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 * Created the Lab Report 2 page and added the wiki pages for scenarios and link to the requirements page. [#50](https://github.com/bounswe/bounswe2026group11/issues/50])
