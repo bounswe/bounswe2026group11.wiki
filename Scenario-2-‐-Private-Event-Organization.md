@@ -62,3 +62,4 @@ Pelin Tezer is a 21-year-old Industrial Engineering student known for her organi
 * 7.1.1	Users shall receive notifications via push or email based on preferences.
 
 ## Mock-up
+<img width="1024" height="1536" alt="ChatGPT Image Feb 19, 2026, 02_36_56 PM" src="https://github.com/user-attachments/assets/f64df4d2-ccef-4b59-bbdc-dac3af8da5d4"/>
