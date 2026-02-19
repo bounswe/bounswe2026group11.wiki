@@ -62,4 +62,12 @@ Pelin Tezer is a 21-year-old Industrial Engineering student known for her organi
 * 7.1.1	Users shall receive notifications via push or email based on preferences.
 
 ## Mock-up
-<img width="1024" height="1536" alt="ChatGPT Image Feb 19, 2026, 02_36_56 PM" src="https://github.com/user-attachments/assets/f64df4d2-ccef-4b59-bbdc-dac3af8da5d4"/>
+<img width="640" height="420" alt="ChatGPT Image Feb 19, 2026, 09_36_34 PM" src="https://github.com/user-attachments/assets/eafb1622-d6e7-4ccc-9fcf-45369b64038f" />
+<img width="640" height="420" alt="ChatGPT Image Feb 19, 2026, 09_38_02 PM" src="https://github.com/user-attachments/assets/5e91e814-8ddc-4e0a-a692-0a8703a7e6c1" />
+<img width="640" height="420" alt="ChatGPT Image Feb 19, 2026, 09_50_15 PM" src="https://github.com/user-attachments/assets/6fb061d6-fcbc-4b0c-9dbd-278dddc9f0cc" />
+<img width="640" height="420" alt="ChatGPT Image Feb 19, 2026, 09_52_07 PM" src="https://github.com/user-attachments/assets/141d5b08-ae3b-4ce9-9976-045968c60d5b" />
+<img width="640" height="420" alt="ChatGPT Image Feb 19, 2026, 10_00_44 PM" src="https://github.com/user-attachments/assets/ba3e5d31-513a-4beb-8de9-bbfdb1aaf14b" />
+<img width="640" height="420" alt="ChatGPT Image Feb 19, 2026, 10_04_33 PM" src="https://github.com/user-attachments/assets/8518a24f-f449-4164-9d65-dd76548db32a" />
+<img width="640" height="420" alt="PHOTO-2026-02-19-22-22-11M" src="https://github.com/user-attachments/assets/ccdb13ff-9f97-4149-84b7-1e5c11aa2358" />
+
+
