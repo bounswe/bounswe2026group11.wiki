@@ -103,10 +103,16 @@
 ---
 
 ## Mock-up
-
-<img width="514" height="466" alt="main screen" src="https://github.com/user-attachments/assets/335a764b-0941-40e4-8040-5b5996decb3a" />
-
-
-
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_10_05 PM" src="https://github.com/user-attachments/assets/096f5207-81dd-4b01-a452-319deed1af0b" />
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_14_27 PM" src="https://github.com/user-attachments/assets/9082726b-e500-4ac3-a44d-7ca9134030b1" />
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_16_14 PM" src="https://github.com/user-attachments/assets/627ce95c-307f-4066-a2db-0b24d7889e67" />
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_18_01 PM" src="https://github.com/user-attachments/assets/3f5d537f-a2c9-4cc4-ada4-752b66c82871" />
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_20_34 PM" src="https://github.com/user-attachments/assets/8d0a4502-1c0b-4df3-b229-67aaba39b6d1" />
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_21_38 PM" src="https://github.com/user-attachments/assets/ce309d0a-ea0f-4a79-9551-268ee71caf9e" />
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_23_36 PM" src="https://github.com/user-attachments/assets/0e7da1d4-254b-4225-8f7f-988193c771a8" />
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_26_39 PM" src="https://github.com/user-attachments/assets/aa371ab8-5c0e-4552-91a6-3f4f2db82510" />
+<img width="1440" height="900" alt="ChatGPT Image Feb 19, 2026, 04_29_19 PM" src="https://github.com/user-attachments/assets/1798dda6-66c8-4b87-baf2-1779afcc581b" />
 ---
+
+
 
