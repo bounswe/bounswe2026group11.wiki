@@ -33,6 +33,6 @@
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 * Created 6 mock-up page designs for the scenario above, as part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45).
 ### Mehmet Akif Yıldırım
-* Created a personal Wiki page to introduce myself. [#8](https://github.com/bounswe/bounswe2026group11/issues/8)
-* Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
+* Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
+
 
