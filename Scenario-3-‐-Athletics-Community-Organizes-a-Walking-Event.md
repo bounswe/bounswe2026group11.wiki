@@ -104,6 +104,8 @@
 
 ## Mock-up
 
+<img width="514" height="466" alt="main screen" src="https://github.com/user-attachments/assets/335a764b-0941-40e4-8040-5b5996decb3a" />
+
 
 
 ---
