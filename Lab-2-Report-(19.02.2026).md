@@ -23,8 +23,8 @@
 * Fixed the team members section to be collapsible. [#17](https://github.com/bounswe/bounswe2026group11/issues/17)
 * Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
 ### Oğuz Özer
-* Created a personal Wiki page to introduce myself. [#13](https://github.com/bounswe/bounswe2026group11/wiki/O%C4%9Fuz-%C3%96zer)
-* Contributed to developing elicitation questions. [#18](https://github.com/bounswe/bounswe2026group11/issues/18) 
+* Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
+* Created Wiki Side Bar and Home Page section for Scenario Pages and move them into section. As part of the issue [49](https://github.com/bounswe/bounswe2026group11/issues/49)
 ### Sevde Pekköse
 * Created personal Wiki page to introduce myself. [#10](https://github.com/bounswe/bounswe2026group11/issues/10)
 * Created requirements wiki page for project. [#20](https://github.com/bounswe/bounswe2026group11/issues/20)
