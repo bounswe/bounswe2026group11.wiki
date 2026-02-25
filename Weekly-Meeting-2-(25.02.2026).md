@@ -23,8 +23,10 @@
 ---
 
 ### 🎯 Agenda
-
-
+1. UML Class Diagram preparation
+2. UML Sequence Diagram planning
+3. Last refinements on requirements
+4. Discussing relationships and domain structure before the lab session
 ---
 
 ### 💬 Discussion Summary
