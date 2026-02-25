@@ -233,6 +233,7 @@
 
 * **10.1.1** Event versioning shall maintain atomicity.
 * **10.1.2** No data loss shall occur during updates.
+* **10.1.3** The system shall maintain an audit trail for all critical data modifications.
 
 ## 10.2 Concurrent Access
 
@@ -244,10 +245,19 @@
 
 ## 11.1 Secure Authentication
 
-* **11.1.1** Passwords shall be hashed using industry-standard algorithms (e.g., Argon2).
-* **11.1.2** SMS verification shall be rate-limited.
+* **11.1.1** Passwords shall be hashed using industry-standard procedures and algorithms (e.g., Argon2).
+* **11.1.2** Verifications (e.g. SMS, E-Mail) shall be rate-limited.
 
 ## 11.2 Access Isolation
 
-* **11.2.1** Private event data shall be restricted from unauthorized users.
+* **11.2.1** Private event and user data shall be restricted from unauthorized users.
 * **11.2.2** Invitation lists shall be securely stored or encrypted.
+
+## 11.3 Data Protection
+
+* **11.3.1** Backups shall maintain the same security protections as primary data sources.
+
+## 11.4 Application Security 
+
+* **11.4.1** Security-relevant events (login attempts, access violations, deletion approvals) shall be logged for monitoring and auditing.
+
