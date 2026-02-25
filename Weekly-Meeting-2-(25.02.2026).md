@@ -54,10 +54,10 @@
 ### 🚀 Action Steps
 | Action | Assignee | Linked Issue(s)
 | :--- | :---: | :---: |
-|  Refine and review the requirements of Sections 4–5–6 |       |       |
-| Add more requirements based on Use Case Scenario 1 if necessary  |       |       |
-|  Refine and review the requirements of Sections 7-8-9 |       |       |
-| Add more requirements based on Use Case Scenario 2 if necessary  |       |       |
-|  Refine and review the requirements of Sections 10-11 |       |       |
-| Add more requirements based on Use Case Scenario 3 if necessary  |       |       |
+|  Refine and review the requirements of Sections 4–5–6 |  Mehmet Akif Yıldırım & Mehmet Kaan Ünsel   |      [#58](https://github.com/bounswe/bounswe2026group11/issues/58)  |
+| Add more requirements based on Use Case Scenario 1 if necessary  |    Mehmet Akif Yıldırım & Mehmet Kaan Ünsel   |    [#62](https://github.com/bounswe/bounswe2026group11/issues/62)   |
+|  Refine and review the requirements of Sections 7-8-9 |     Cansu Er & Buğra Keser  |      [#59](https://github.com/bounswe/bounswe2026group11/issues/59)   |
+| Add more requirements based on Use Case Scenario 2 if necessary  |   Cansu Er & Buğra Keser    |    [#63](https://github.com/bounswe/bounswe2026group11/issues/63)  |
+|  Refine and review the requirements of Sections 10-11 |   Sevde Pekköse & Oğuz Özer    |      [#60](https://github.com/bounswe/bounswe2026group11/issues/60)   |
+| Add more requirements based on Use Case Scenario 3 if necessary  |  Sevde Pekköse & Oğuz Özer     |     [#64](https://github.com/bounswe/bounswe2026group11/issues/64)    |
 
