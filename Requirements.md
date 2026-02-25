@@ -173,25 +173,32 @@
 
 ## 7.1 Real-Time Updates
 
-* **7.1.1** Users shall receive notifications via push or email based on preferences.
+* **7.1.1** The system shall support notifications via Push (Mobile/Web) and Email.
+* **7.1.2** Users should have the ability to toggle specific notification types.
+* **7.1.3** The application shall include an in-app "Inbox" or "Activity Feed" where all past notifications are stored for at least 7 days.
+
 
 ## 7.2 Event Changes
 
-* **7.2.1** Notifications shall be triggered for:
+* **7.2.1** Notifications shall be triggered for the following changes to events:
 
   * Time changes
   * Location changes
-  * Cancellations
+  * Event cancellations
 
 ## 7.3 Join Requests
 
-* **7.3.1** Hosts shall receive notifications for join requests.
-* **7.3.2** Users shall be notified when accepted or rejected.
+* **7.3.1** Hosts shall receive notifications when users request to join their events.
+* **7.3.2** Users shall receive notifications when their join requests are accepted or rejected.
 
 ## 7.4 Private Event Invitations
 
-* **7.4.1** Invited users shall receive email and in-app invitations.
-* **7.4.2** Notifications shall include event name, host, time, and accept/decline options.
+* **7.4.1** Invited users shall receive both email and in-app invitations.
+* **7.4.2** Notifications shall include:
+    * Event name
+    * Host name
+    * Event time
+    * Options to accept or decline the invitation
 
 ---
 
@@ -199,15 +206,16 @@
 
 ## 8.1 Past Events Archive
 
-* **8.1.1** Events shall automatically move to “Past” after their end time.
+* **8.1.1** Events shall automatically move from "Active "to the “Past” status once they have ended.
 
 ## 8.2 Searchable History
 
-* **8.2.1** Archived events shall be searchable.
+* **8.2.1** Archived events shall be searchable by users.
+* **8.2.2** To comply with privacy standards, the system shall provide an option for users to "Clear History," which anonymizes their participation data while retaining aggregate stats for platform analytics.
 
 ## 8.3 Historical Data Retention
 
-* **8.3.1** Historical data shall be retained for analytics and recommendations.
+* **8.3.1** Historical data shall be retained for analytics purposes.
 
 ---
 
@@ -217,13 +225,13 @@
 
 ## 9.1 Query Performance
 
-* **9.1.1** Geospatial queries shall respond within 300ms under normal load.
-* **9.1.2** Search queries shall respond within 200ms.
+* **9.1.1** Geospatial queries should ideally respond within 300ms under moderate load.
+* **9.1.2** Search queries should ideally respond within 200ms under moderate load.
 
 ## 9.2 Scalability
 
-* **9.2.1** The system shall support thousands of concurrent users.
-* **9.2.2** The notification service shall handle high-volume batches.
+* **9.2.1** The system shall be able to handle multiple concurrent users.
+* **9.2.2** The notification service should support batch notifications efficiently.
 
 ---
 
