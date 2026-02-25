@@ -20,7 +20,7 @@
 ## 1.3 Participation History
 
 * **1.3.1** The system shall record all events a user created or attended.
-* **1.3.2** Users shall filter participation history by date, category, or location.
+* **1.3.2** Users shall filter participation history by keyword, date, category, or location.
 
 ---
 
@@ -32,32 +32,28 @@
 * **2.1.2** The following fields shall be mandatory during event creation:
 
   * Location
-  * Time interval (start & end time)
+  * Time interval (start & optional end time)
   * Category
   * Description
   * Event image
   * Host (auto-filled as the logged-in user)
 * **2.1.3** The system shall validate that all mandatory fields are filled.
 * **2.1.4** Users shall upload an image or choose from predefined icons.
+* **2.1.5** Host shall create optional participation constraints like age-limit or required equipments.
 
 ## 2.2 Location Model
 
 * **2.2.1** The location shall support a single point or a multi-point route.
 * **2.2.2** The system shall validate map coordinates before saving.
 
-## 2.3 Time Model
+## 2.3 Categorization
 
-* **2.3.1** Events must include both start and end timestamps.
-* **2.3.2** The system shall prevent events where the end time is earlier than the start time.
+* **2.3.1** Users shall select a category from a predefined list.
+* **2.3.2** The system shall allow category filtering.
 
-## 2.4 Categorization
+## 2.4 Custom Tags
 
-* **2.4.1** Users shall select a category from a predefined list.
-* **2.4.2** The system shall allow category filtering.
-
-## 2.5 Custom Tags
-
-* **2.5.1** Users shall be able to add up to **N custom tags** (e.g., 5).
+* **2.4.1** Users shall be able to add up to **N custom tags** (e.g., 5).
 
 ---
 
@@ -81,7 +77,7 @@
 
 ## 3.3 Access Control
 
-* **3.3.1** Only hosts or assigned co-hosts shall be able to edit events.
+* **3.3.1** Only hosts shall be able to edit the events.
 * **3.3.2** Unauthorized users shall see an “Access Denied” view.
 
 ---
