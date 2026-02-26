@@ -15,8 +15,10 @@
 * Created the wiki page for the use case diagram for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2).
 ### Cansu Er
 * Created the [Use Case Diagram for scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-1) with Buğra Keser.  [#66](https://github.com/bounswe/bounswe2026group11/issues/66)
+* Identified and documented ambiguities and assumptions in the use case diagram for [Scenario #1](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event) with Buğra Keser.
 ### Buğra Keser
 * Created the [Use Case Diagram for scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-1) with Cansu Er.  [#66](https://github.com/bounswe/bounswe2026group11/issues/66)
+* Identified and documented ambiguities and assumptions in the use case diagram for [Scenario #1](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event) with Cansu Er.
 ### Oğuz Özer
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 ### Sevde Pekköse
