@@ -15,6 +15,7 @@
 # Labs
 * [Lab 1 Report (12.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-1-Report-(12.02.2026))
 * [Lab 2 Report (19.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-2-Report-(19.02.2026))
+* [Lab 3 Report (26.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-3-Report-(26.02.2026))
 
 # Weekly Meetings
 * [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-1--(17.02.2026))
