@@ -1,6 +1,6 @@
 # Lab 3 Report
 ## Wiki Pages for Use Case Diagrams 
-* [Diagram 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Scenario-for-Scenario-1)
+* [Diagram 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-for-Scenario-1)
 * [Diagram 2](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2)
 * [Diagram 3]Enter your link here
 
@@ -14,9 +14,9 @@
 * Created 9 different mock-up images for illustrating the [public event organization scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event). [#46](https://github.com/bounswe/bounswe2026group11/issues/46)
 * Reviewed [Scenario 2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Sevde Pekköse [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
 ### Cansu Er
-* Created the [Use Case Diagram for scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Scenario-for-Scenario-1) with Buğra Keser.  [#66](https://github.com/bounswe/bounswe2026group11/issues/66)
+* Created the [Use Case Diagram for scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-for-Scenario-1) with Buğra Keser.  [#66](https://github.com/bounswe/bounswe2026group11/issues/66)
 ### Buğra Keser
-* Created the [Use Case Diagram for scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Scenario-for-Scenario-1) with Cansu Er.  [#66](https://github.com/bounswe/bounswe2026group11/issues/66)
+* Created the [Use Case Diagram for scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-for-Scenario-1) with Cansu Er.  [#66](https://github.com/bounswe/bounswe2026group11/issues/66)
 ### Oğuz Özer
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 * Created Wiki Side Bar and Home Page section for Scenario Pages and move them into section. As part of the issue [49](https://github.com/bounswe/bounswe2026group11/issues/49)
