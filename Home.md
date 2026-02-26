@@ -83,3 +83,8 @@ The project covers the full software development lifecycle:
 - [Scenario 2 - Private Event Organization](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization)
 - [Scenario 3 - Public Event Organization](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event)
 
+### 🗺️ Use Case Diagrams
+* [Scenario 1 Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-1)
+* [Scenario 2 Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2)
+* [Scenario 3 Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-3)
+
