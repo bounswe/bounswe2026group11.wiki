@@ -25,7 +25,6 @@ The bullet points below summarize potential ambiguities / implicit assumptions i
 * **No alternate or error flows are shown:** The diagram covers the happy path only. It does not model:
     * what happens if the organizer rejects the request (beyond sending a notification),
     * what if the event reaches maximum capacity before approval,
-    * what if the request times out without organizer action,
     * what if the user cancels their pending request.
 
 <img width="1259" height="1766" alt="image" src="https://github.com/user-attachments/assets/ec40b196-b082-4dc9-8854-5f6abd563402" />
