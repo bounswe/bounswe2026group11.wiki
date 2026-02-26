@@ -21,8 +21,8 @@
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
 * Created Wiki Side Bar and Home Page section for Scenario Pages and move them into section. As part of the issue [49](https://github.com/bounswe/bounswe2026group11/issues/49)
 ### Sevde Pekköse
-* Created a [public event organization scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event) and mock-up drafts with Utku Yiğit Demir. [#46](https://github.com/bounswe/bounswe2026group11/issues/46)
-* Reviewed [Scenario 2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Utku Yiğit Demir [#48](https://github.com/bounswe/bounswe2026group11/issues/48)
+* Created a [use case diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2) for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Utku Yiğit Demir and Emine Türk. [#67](https://github.com/bounswe/bounswe2026group11/issues/67)
+* Identified and documented ambiguities and assumptions in the use case diagram for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2) with Utku Yiğit Demir and Emine Türk.
 ### Emine Türk
 * 
 ### Mehmet Kaan Ünsel
