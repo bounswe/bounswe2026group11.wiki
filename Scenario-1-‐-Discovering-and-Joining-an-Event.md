@@ -134,16 +134,16 @@ Elif wants to:
 
 ### 📚 5. Event Completion & Archival
 
-24. The cycling event takes place successfully.
+17. The cycling event takes place successfully.
 
-25. After completion:
+18. After completion:
 
     * Event status changes to “Completed”
     * Event moves to the archive (**8.1.1**)
     * Event remains searchable in system history (**8.2.1**)
     * Historical data is retained for analytics and recommendation models (**8.3.1**)
 
-26. Elif leaves feedback and rates the organizer.
+19. Elif leaves feedback and rates the organizer.
 
     * Requirement references: **6.3.1**, **6.3.2**, **6.4.1**
 
