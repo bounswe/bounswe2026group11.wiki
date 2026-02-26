@@ -31,7 +31,7 @@
 * Added `Use Case Diagrams` section to the sidebar. [#70](https://github.com/bounswe/bounswe2026group11/issues/70)
 * Created use case diagram for scenario 3. [Diagram 3](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-3)
 ### Mehmet Akif Yıldırım
-* 
+* Created use case diagram for scenario 3. [Diagram 3](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-3)
 
 
 
