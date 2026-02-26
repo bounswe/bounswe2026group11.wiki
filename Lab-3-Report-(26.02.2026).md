@@ -24,7 +24,8 @@
 * Created a [use case diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2) for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Utku Yiğit Demir and Emine Türk. [#67](https://github.com/bounswe/bounswe2026group11/issues/67)
 * Identified and documented ambiguities and assumptions in the use case diagram for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2) with Utku Yiğit Demir and Emine Türk.
 ### Emine Türk
-* 
+* Created [Lab 3 Report](https://github.com/bounswe/bounswe2026group11/wiki/Lab-3-Report-(26.02.2026)) 
+* Helped to construct [scenario 2 use case diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2) 
 ### Mehmet Kaan Ünsel
 * Organized the Requirements Page to have numbered list view for future referencing. [#44](https://github.com/bounswe/bounswe2026group11/issues/47)
 * Created a discovery scenario using requirements for the [Scenerio 1 Page](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event). As part of the issue [#45](https://github.com/bounswe/bounswe2026group11/issues/45)
