@@ -11,8 +11,8 @@
 
 ### Utku Yiğit Demir
 * Created a [use case diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2) for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization) with Sevde Pekköse and Emine Türk. [#67](https://github.com/bounswe/bounswe2026group11/issues/67)
-* Identified and documented ambiguities and assumptions in the use case diagram for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2)
-* Created the wiki page for the use case diagram for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2)
+* Identified and documented ambiguities and assumptions in the use case diagram for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2) with Sevde Pekköse and Emine Türk.
+* Created the wiki page for the use case diagram for [Scenario #2](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2).
 ### Cansu Er
 * Created the [Use Case Diagram for scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-for-Scenario-1) with Buğra Keser.  [#66](https://github.com/bounswe/bounswe2026group11/issues/66)
 ### Buğra Keser
