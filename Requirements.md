@@ -80,6 +80,13 @@
 * **3.3.1** Only hosts shall be able to edit the events.
 * **3.3.2** Unauthorized users shall see an “Access Denied” view.
 
+## 3.4 Guest Invitations & Management
+* **3.4.1** The system shall allow hosts to invite multiple users simultaneously by uploading a list of usernames for private events.
+
+* **3.4.2** When inviting guests, the system should provide an auto-complete search function to find registered users by username.
+
+* **3.4.3** Hosts shall be able to view a real-time guest list showing who has _Accepted_, _Declined_, or _Not Responded_.
+
 ---
 
 # 4. Event Lifecycle Management
