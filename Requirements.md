@@ -348,7 +348,7 @@
 
     * Expired: The event has ended without the ticket being marked as "Used."
 
-## 9.3 Host-Led Validation (QR Scanning)
+## 9.3 QR Scanning
 * **9.3.1** The system shall provide a "Scan Ticket" interface accessible only to the event host or authorized staff.
 
 * **9.3.2** Upon scanning a participant's QR code, the system shall verify the ticket's authenticity and check if the current status is "Valid."
