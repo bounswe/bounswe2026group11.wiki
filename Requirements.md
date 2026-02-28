@@ -328,55 +328,89 @@
 
 * **8.3.1** Historical data shall be retained for analytics purposes.
 
+
+# 9. Ticket Generation & Validation
+## 9.1 Ticket Generation
+* **9.1.1** Upon successful join (for public events) or host approval (for protected/private events), the system shall generate a unique digital ticket for the participant.
+
+* **9.1.2** Each ticket shall be associated with a unique QR Code containing an encrypted or signed token for secure identification and validation.
+
+* **9.1.3** The ticket view shall display the participant’s name, event title, date/time, and the unique QR Code.
+
+## 9.2 Ticket Status & States
+* **9.2.1** Each ticket shall have a Status field with the following possible values:
+
+    * Valid: The ticket is active and ready for scanning.
+
+    * Used: The host has successfully scanned and validated the ticket; it is no longer valid for entry.
+
+    * Canceled: The ticket is void due to event cancellation or user withdrawal.
+
+    * Expired: The event has ended without the ticket being marked as "Used."
+
+## 9.3 Host-Led Validation (QR Scanning)
+* **9.3.1** The system shall provide a "Scan Ticket" interface accessible only to the event host or authorized staff.
+
+* **9.3.2** Upon scanning a participant's QR code, the system shall verify the ticket's authenticity and check if the current status is "Valid."
+
+* **9.3.3** If the ticket is valid, the system shall:
+
+   * Update the status to "Used" in the database immediately.
+
+   * Display a success confirmation to the host.
+
+   * Timestamp the entry for audit purposes.
+
+* **9.3.4** If the ticket has already been marked as "Used," "Canceled," or "Expired," the system shall display an error message to the host and deny entry.
+
 ---
 
 # ⚙️ Non-Functional Requirements
 
-# 9. Performance
+# 10. Performance
 
-## 9.1 Query Performance
+## 10.1 Query Performance
 
-* **9.1.1** Geospatial queries should ideally respond within 300ms under moderate load.
-* **9.1.2** Search queries should ideally respond within 200ms under moderate load.
+* **10.1.1** Geospatial queries should ideally respond within 300ms under moderate load.
+* **10.1.2** Search queries should ideally respond within 200ms under moderate load.
 
-## 9.2 Scalability
+## 10.2 Scalability
 
-* **9.2.1** The system shall be able to handle multiple concurrent users.
-* **9.2.2** The notification service should support batch notifications efficiently.
-
----
-
-# 10. Reliability & Integrity
-
-## 10.1 Data Integrity
-
-* **10.1.1** Event versioning shall maintain atomicity.
-* **10.1.2** No data loss shall occur during updates.
-* **10.1.3** The system shall maintain an audit trail for all critical data modifications.
-
-## 10.2 Concurrent Access
-
-* **10.2.1** The system shall prevent conflicting concurrent edits.
+* **10.2.1** The system shall be able to handle multiple concurrent users.
+* **10.2.2** The notification service should support batch notifications efficiently.
 
 ---
 
-# 11. Security
+# 11. Reliability & Integrity
 
-## 11.1 Secure Authentication
+## 11.1 Data Integrity
 
-* **11.1.1** Passwords shall be hashed using industry-standard procedures and algorithms (e.g., Argon2).
-* **11.1.2** Verifications (e.g. SMS, E-Mail) shall be rate-limited.
+* **11.1.1** Event versioning shall maintain atomicity.
+* **11.1.2** No data loss shall occur during updates.
+* **11.1.3** The system shall maintain an audit trail for all critical data modifications.
 
-## 11.2 Access Isolation
+## 11.2 Concurrent Access
 
-* **11.2.1** Private event and user data shall be restricted from unauthorized users.
-* **11.2.2** Invitation lists shall be securely stored or encrypted.
+* **11.2.1** The system shall prevent conflicting concurrent edits.
 
-## 11.3 Data Protection
+---
 
-* **11.3.1** Backups shall maintain the same security protections as primary data sources.
+# 12. Security
 
-## 11.4 Application Security 
+## 12.1 Secure Authentication
 
-* **11.4.1** Security-relevant events (login attempts, access violations, deletion approvals) shall be logged for monitoring and auditing.
+* **12.1.1** Passwords shall be hashed using industry-standard procedures and algorithms (e.g., Argon2).
+* **12.1.2** Verifications (e.g. SMS, E-Mail) shall be rate-limited.
 
+## 12.2 Access Isolation
+
+* **12.2.1** Private event and user data shall be restricted from unauthorized users.
+* **12.2.2** Invitation lists shall be securely stored or encrypted.
+
+## 12.3 Data Protection
+
+* **12.3.1** Backups shall maintain the same security protections as primary data sources.
+
+## 12.4 Application Security 
+
+* **12.4.1** Security-relevant events (login attempts, access violations, deletion approvals) shall be logged for monitoring and auditing.
