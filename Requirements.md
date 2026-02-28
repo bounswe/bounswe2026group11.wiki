@@ -260,7 +260,7 @@
 
 ## 6.3 Feedback & Rating
 
-- **6.3.1** Only users who participated in a completed event shall leave feedback.
+- **6.3.1** Only users who participated in a completed event shall be able to leave feedback.
 
 - **6.3.2** Feedback shall include:
   - Rating score (mandatory)
