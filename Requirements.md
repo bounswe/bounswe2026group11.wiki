@@ -91,88 +91,192 @@
 
 # 4. Event Lifecycle Management
 
-## 4.1 Event Updates
+---
 
-* **4.1.1** Hosts shall update events through an **“Edit Event”** button.
-* **4.1.2** Participants shall be notified of updates.
+## 4.1 Event Status Model
 
-## 4.2 Versioning
+- **4.1.1** Each event shall have one of the following statuses:  
+  `Active`, `Completed`, `Canceled`.
 
-* **4.2.1** Each change shall create a new version.
-* **4.2.2** Users shall view a changelog of all event updates.
+- **4.1.2** An event shall automatically move from `Active` to `Completed` when its end time passes.
 
-## 4.3 Cancellation Handling
+- **4.1.3** Canceled events shall remain visible to participants with a visible **"Canceled"** badge.
 
-* **4.3.1** Hosts shall mark events as canceled.
-* **4.3.2** Canceled events shall remain visible with a **“Canceled”** badge.
+- **4.1.4** Only the host shall be able to cancel an event.
 
-## 4.4 Re-approval on Major Changes
+---
 
-* **4.4.1** Changes to time, location, or privacy shall require participants to reconfirm attendance.
+## 4.2 Event Editing
+
+- **4.2.1** Only the host shall edit an event.
+
+- **4.2.2** The system shall record each edit as a new event version.
+
+- **4.2.3** The system shall maintain a visible changelog for participants.
+
+- **4.2.4** Participants shall receive notifications when critical changes occur:
+  - Start / End Time (Reconfirmation Required)
+  - Location / Route (Reconfirmation Required)
+  - Privacy level
+  - Constraints
+
+---
+
+## 4.3 Reconfirmation Logic
+
+- **4.3.1** If time or location is changed after approval, previously approved participants shall be required to reconfirm attendance.
+
+- **4.3.2** If privacy level changes to `Private`, non-invited participants shall lose access.
+
+- **4.3.3** Reconfirmation requests shall trigger a notification.
+
+---
+
+## 4.4 Join Request State Handling
+
+- **4.4.1** Join requests shall have one of the following states:  
+  `Pending`, `Approved`, `Rejected`, `Withdrawn`.
+
+- **4.4.2** Approved users shall automatically gain full event access, and their 'Participation Status' shall be set to 'Approved'.
+
+- **4.4.3** Rejected users shall not see detailed participant information, and a participation record will not created for these users.
+
+---
+
+## 4.5 Participation Status Model
+
+- **4.5.1** Each approved join request shall create a Participation record for the event.
+
+- **4.5.2** A Participation shall have one of the following statuses:
+  `Waiting Confirmation`, `Approved`, `Canceled`.
+
+- **4.5.3** Participation status shall be `Waiting Confirmation` until user reconfirms attendance after major event changes.
+
+- **4.5.4** Participation status shall become `Approved` when:
+  - Host approves the join request, or
+  - User reconfirms attendance after a required reconfirmation.
+
+- **4.5.5** Participation status shall become `Canceled` if:
+  - User withdraws from the event, or
+  - Host removes the participant from the event.
+
+- **4.5.6** Only users with `Approved` participation status shall be considered official participants in event metrics.
 
 ---
 
 # 5. Discovery & Search
 
-## 5.1 List & Map View
+---
 
-* **5.1.1** Public and protected events shall appear on the map.
-* **5.1.2** Private events appear only for invited users.
+## 5.1 Visibility Rules
+
+- **5.1.1** Public and Protected events shall appear in map and list views.
+
+- **5.1.2** Private events shall only appear to invited users.
+
+- **5.1.3** Protected events shall display limited details to non-approved users.
+
+---
 
 ## 5.2 Geospatial Filtering
 
-* **5.2.1** Users shall filter events by chosen distance radius.
+- **5.2.1** Users shall filter events by selecting a radius distance.
+
+- **5.2.2** Route-based events shall be discoverable if any point of the route intersects the selected radius.
+
+---
 
 ## 5.3 Time Filtering
 
-* **5.3.1** Users shall filter events using time ranges.
+- **5.3.1** Users shall filter events using start and end date ranges.
 
-## 5.4 Category Filtering
+- **5.3.2** Events outside the selected time interval shall not appear in results.
 
-* **5.4.1** Category filters shall be available in list and map views.
+---
 
-## 5.5 Search Functionality
+## 5.4 Category & Tag Filtering
 
-* **5.5.1** Search shall match across:
+- **5.4.1** Users shall filter events by predefined categories.
 
-  * Description
-  * Tags
-  * Location name
-  * Host name
+- **5.4.2** Users shall filter events by custom tags.
+
+---
+
+## 5.5 Search Behavior
+
+- **5.5.1** Search shall match across:
+  - Event title
+  - Description
+  - Tags
+  - Location name
+
+- **5.5.2** Search results shall respect privacy and access control rules.
+
+---
 
 ## 5.6 Favorite Locations
 
-* **5.6.1** Users shall store frequently used areas (e.g., “Home”, “Campus”).
+- **5.6.1** Users shall define favorite locations.
 
-## 5.7 Custom Priority Logic
+- **5.6.2** Favorite locations may be used as default discovery centers.
 
-* **5.7.1** The system shall sort events by relevance ranking.
+---
+
+## 5.7 Ranking & Prioritization
+
+- **5.7.1** Events shall be ranked based on relevance score.
+
+- **5.7.2** Relevance may consider:
+  - Distance
+  - Time proximity (how close is event to the current time)
+  - User preferences
+  - Organizer reliability score
+  - Popularity metrics
 
 ---
 
 # 6. Interaction & Engagement
 
-## 6.1 Favorites
+---
 
-* **6.1.1** Users shall save events to favorites.
-* **6.1.2** Favorite events shall appear in a separate list.
+## 6.1 Save / Favorite Events
 
-## 6.2 Visibility Metrics
+- **6.1.1** Users shall save events to a personal favorites list.
 
-* **6.2.1** Each event shall display:
+- **6.1.2** Saved events shall be accessible from a dedicated section.
 
-  * Number of participants
-  * Number of favorites
+---
 
-## 6.3 Feedback System
+## 6.2 Event Metrics
 
-* **6.3.1** Users shall leave ratings after the event ends.
-* **6.3.2** Feedback may include optional text and images.
+- **6.2.1** Each event shall display:
+  - Number of approved participants
+  - Number of pending requests (host only)
+  - Number of saves (to favorites)
 
-## 6.4 Organizer Rating
+- **6.2.2** Metrics shall update in every page refresh.
 
-* **6.4.1** Hosts shall have a rating score calculated from feedback.
-* **6.4.2** Frequent cancellations shall negatively affect reliability metrics.
+---
+
+## 6.3 Feedback & Rating
+
+- **6.3.1** Only users who participated in a completed event shall leave feedback.
+
+- **6.3.2** Feedback shall include:
+  - Rating score (mandatory)
+  - Optional message
+
+- **6.3.3** Feedback section shall only be enabled after event completion.
+
+---
+
+## 6.4 Organizer Reliability
+
+- **6.4.1** Each host shall have a reliability score derived from:
+  - Average event ratings
+  - Cancellation rate
+
+- **6.4.2** Reliability score shall be visible on event detail pages.
 
 ---
 
