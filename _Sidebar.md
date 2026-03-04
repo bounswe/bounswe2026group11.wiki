@@ -20,6 +20,7 @@
 # Weekly Meetings
 * [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-1--(17.02.2026))
 * [Weekly Meeting 2 (25.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-2-(25.02.2026))
+* [Weekly Meeting 3 (04.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-3-(04.03.2026))
 
 # Scenarios
 * [Scenario 1 - Discovering and Joining an Event](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event)
