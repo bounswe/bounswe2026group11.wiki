@@ -31,3 +31,6 @@
 * [Scenario 1 Use Case Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-1)
 * [Scenario 2 Use Case Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2)
 * [Scenario 3 Use Case Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-3)
+
+#Class Diagram
+* [Class Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagram)
