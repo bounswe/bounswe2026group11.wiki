@@ -3,7 +3,7 @@
 ## Individual Contributions
 
 ### Utku Yiğit Demir
-* Created an individual sequence diagram based on [Use Case Scenario 3](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event) for bringing together with every other diagrams.
+* Created an individual sequence diagram for [Use Case Scenario 3](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event).
 * Contributed to [Class Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagram).
 ### Cansu Er
 * Solidified the classes, their attributes, and methods by discussing with other teammates. 
@@ -21,7 +21,7 @@
 *
 ### Mehmet Akif Yıldırım
 * Solidified the classes sketched for the prelab assignment and designed new classes with other teammates.
-* Started working on an individual sequence diagram of a private event creation. [#74](https://github.com/bounswe/bounswe2026group11/issues/74)
+* Started working on an individual sequence diagram of a protected event creation. [#74](https://github.com/bounswe/bounswe2026group11/issues/74)
 
 
 
