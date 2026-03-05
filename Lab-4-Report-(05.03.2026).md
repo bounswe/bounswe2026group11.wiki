@@ -18,8 +18,9 @@
 * Started working on the sequence diagram of Post-Event Feedback & Rating. [#74](https://github.com/bounswe/bounswe2026group11/issues/74)
 * Contributed to [Class Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagram).
 ### Emine Türk
-* Started creating individual sequence diagram according to use case I choosed.
-* Solidified the classes sketched for the prelab assignment
+### Emine Türk
+* Started creating individual sequence diagram according to use case Event update and reconfirmation flow.
+* Solidified the classes sketched for the prelab assignment.[#74](https://github.com/bounswe/bounswe2026group11/issues/74)
 ### Mehmet Kaan Ünsel
 * Discussed use case scenarios and extracted the necessary methods for the domain services.
 * Created class diagrams for the domain services like EventService, UserService, NotificationService etc. Focused on Scenario 1.
