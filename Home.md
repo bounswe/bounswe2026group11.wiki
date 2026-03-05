@@ -75,6 +75,7 @@ The project covers the full software development lifecycle:
 ### 📅 Weekly Meetings
 - [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-1--(17.02.2026))
 - [Weekly Meeting 2 (25.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-2-(25.02.2026))
+- [Weekly Meeting 3 (04.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-3-(04.03.2026))
 
 ---
 
