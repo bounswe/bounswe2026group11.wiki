@@ -20,7 +20,8 @@
 ### Mehmet Kaan Ünsel
 *
 ### Mehmet Akif Yıldırım
-* 
+* Solidified the classes sketched for the prelab assignment and designed new classes with other teammates.
+* Started working on an individual sequence diagram of a private event creation. [#74](https://github.com/bounswe/bounswe2026group11/issues/74)
 
 
 
