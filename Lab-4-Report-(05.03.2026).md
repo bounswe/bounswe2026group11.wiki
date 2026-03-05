@@ -8,7 +8,8 @@
 ### Cansu Er
 * 
 ### Buğra Keser
-* 
+* Solidified the classes sketched for the prelab assignment and designed new classes with other teammates.
+* Started working on an individual sequence diagram of a private event creation.
 ### Oğuz Özer
 * 
 ### Sevde Pekköse
