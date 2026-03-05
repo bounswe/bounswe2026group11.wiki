@@ -14,7 +14,8 @@
 ### Oğuz Özer
 * 
 ### Sevde Pekköse
-*
+* Started working on the sequence diagram of Post-Event Feedback & Rating. [#74](https://github.com/bounswe/bounswe2026group11/issues/74)
+* Contributed to [Class Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagram).
 ### Emine Türk
 * 
 ### Mehmet Kaan Ünsel
