@@ -1,3 +1,157 @@
+# 📖 Glossary
+
+This section defines key terms used throughout the requirements to ensure consistent interpretation.
+
+---
+
+### Event
+An activity organized by a host that has a location, time interval, description, privacy level, and participation constraints.
+
+---
+
+### Host
+The user who creates and manages an event. The host has permissions to edit or cancel events, approve or reject join requests, manage invitations, and scan participant tickets.
+
+---
+
+### Guest
+A user who has been invited by the host to a private event. A guest may accept or decline the invitation. Upon acceptance, a guest's participation record is created with **Waiting Confirmation** status until the host confirms.
+
+---
+
+### Participant
+A user whose participation status in an event is **Approved**. Only approved participants are counted in official event metrics.
+
+---
+
+### Invitation
+A direct request sent by the host to a specific user to join a private event. Invitations are delivered via email and in-app notification and include the event name, host name, event time, and options to accept or decline.
+
+---
+
+### Join Request
+A request submitted by a user to participate in an event.
+
+Possible states:
+- **Pending** – awaiting host decision
+- **Approved** – accepted by the host
+- **Rejected** – denied by the host
+- **Withdrawn** – canceled by the requester
+
+---
+
+### Public Event
+An event that is visible to all users and can be joined without host approval.
+
+---
+
+### Protected Event
+An event that is visible in discovery results but **requires host approval before a user can join**.
+
+Users may view event details and submit a **join request**, which the host must accept before participation is confirmed.
+
+---
+
+### Private Event
+An event that is **only visible to invited users**.
+
+Private events do not appear in search or map views. Participation is only possible through a direct invitation from the host.
+
+---
+
+### Participation
+A record representing a user's involvement in an event, created when a join request is approved or an invitation is accepted.
+
+---
+
+### Participation Status
+Indicates the current state of a user's involvement in an event.
+
+Possible values:
+- **Waiting Confirmation** – user must reconfirm attendance following a critical event change
+- **Approved** – user is an active, confirmed participant
+- **Canceled** – user has withdrawn or was removed by the host
+
+Only users with **Approved** status are counted as official participants in event metrics.
+
+---
+
+### Event Status
+Represents the lifecycle stage of an event.
+
+Possible values:
+- **Active** – event is upcoming or ongoing
+- **Completed** – event has ended (transitioned automatically when the end time passes)
+- **Canceled** – event has been canceled by the host
+
+---
+
+### Ticket
+A digital entry pass generated automatically after a user's participation is approved. Each ticket includes the participant's name, event title, date/time, and a unique QR code.
+
+Possible ticket statuses:
+- **Valid** – active and ready for scanning
+- **Used** – successfully scanned by the host; no longer valid for entry
+- **Canceled** – voided due to event cancellation or user withdrawal
+- **Expired** – event has ended without the ticket being scanned
+
+---
+
+### Reconfirmation
+A process requiring participants to confirm their continued attendance after a **critical change** (time or location) has been made to an event. Until reconfirmation is completed, the participant's status is set to **Waiting Confirmation**.
+
+---
+
+### Critical Changes
+Changes to an event that require currently approved participants to reconfirm attendance. Critical changes trigger a reconfirmation request and a notification.
+
+Includes:
+- Start or end time changes
+- Location or route changes
+
+> Note: Changes to privacy level or participation constraints trigger notifications to participants but do **not** require reconfirmation.
+
+---
+
+### Event Version
+A saved snapshot of an event's state at a given point in time. Each edit made by the host creates a new version. All versions are retained and visible to participants as a changelog.
+
+---
+
+### Feedback
+A post-event review submitted by a participant after event completion. Feedback consists of a mandatory rating score and an optional written message. Only users with an **Approved** participation record for the completed event may submit feedback.
+
+---
+
+### Organizer Reliability Score
+A computed score associated with a host, derived from the average ratings of their completed events and their event cancellation rate. The score is visible on event detail pages.
+
+---
+
+### Relevance Score
+A computed metric used to rank events in search and discovery results.
+
+May consider:
+- Distance from the user
+- Time proximity (how close the event is to the current time)
+- User preferences
+- Organizer reliability score
+- Popularity metrics
+
+---
+
+### Notification Types
+Categories of notifications that users may receive:
+- **Push** – real-time mobile or web notifications
+- **Email** – notifications sent to the user's registered email address
+- **In-App** – notifications stored and visible in the application's activity feed or inbox
+
+---
+
+### Moderate Load
+A workload level representing typical usage expected under normal operating conditions, including multiple users browsing, searching, and joining events; hosts managing events and approving join requests; and standard notifications being delivered.
+
+
 # ✅ Functional Requirements
 
 ---
@@ -349,7 +503,7 @@
     * Expired: The event has ended without the ticket being marked as "Used."
 
 ## 9.3 QR Scanning
-* **9.3.1** The system shall provide a "Scan Ticket" interface accessible only to the event host or authorized staff.
+* **9.3.1** The system shall provide a "Scan Ticket" interface accessible only to the event host.
 
 * **9.3.2** Upon scanning a participant's QR code, the system shall verify the ticket's authenticity and check if the current status is "Valid."
 
