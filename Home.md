@@ -92,3 +92,7 @@ The project covers the full software development lifecycle:
 
 ### 🗺️ Class Diagram
 * [Class Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagram)
+
+### 🗺️ Sequence Diagrams
+* [Sequence Diagram - Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Host-Approving-in-Protected-Events)
+* [Sequence Diagram - ]()
