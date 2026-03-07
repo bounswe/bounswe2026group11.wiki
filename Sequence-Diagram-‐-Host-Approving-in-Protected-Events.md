@@ -8,7 +8,7 @@
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ca4b6189-c40b-4f44-8178-f1b142cad7a9"
+  <img src="https://github.com/user-attachments/assets/71af4f8b-1ba9-41c0-9363-dd9ee56516b9"
        alt="Sequence Diagram"
        width="800">
 </p>
