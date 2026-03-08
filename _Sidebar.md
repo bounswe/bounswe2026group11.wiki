@@ -35,7 +35,7 @@
 * [Scenario 3 Use Case Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-3)
 
 # Class Diagrams
-* [Class Diagrams](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagram)
+* [Class Diagrams](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagrams)
 
 # Sequence Diagrams
 * [Sequence Diagram - Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Host-Approving-in-Protected-Events)
