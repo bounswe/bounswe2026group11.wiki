@@ -4,7 +4,7 @@
 
 2)Opened 'Organized Events' page and chose the appropriate event.
 
-3)Updated event details (Time/Location), triggering createNewVersion() and updateChangelog().
+3)Updated event details via editEvent(), triggering createNewVersion() and updateChangelog().
 
 4)System looped through participants and called updateParticipation() to set status to 'WaitingConfirmation'.
 
