@@ -13,7 +13,7 @@
 6)Participant chose 'Reconfirm Attendance', calling updateParticipation() to set status back to 'Approved'.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/73a026b3-ee91-4137-9d4a-04b176390b5b"
+  <img src="https://github.com/user-attachments/assets/1b314cd1-5397-431a-a6a7-4a665995f05c"
        alt="Sequence Diagram"
        width="800">
 
