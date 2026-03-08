@@ -1,10 +1,10 @@
 ## Sequence Diagram
 
-1) The Participant creates feedback.
-2) The system verifies the attendance and event status.
-3) The system saves the feedback.
-4) The system updates the host’s rating.
-5) The system saves the updated host data.
+1) The Participant creates feedback through EventService.
+2) EventService verifies the attendance and event status.
+3) EventService saves the feedback.
+4) EventService updates the host’s rating.
+5) UserService saves the updated host data.
 
 
 
