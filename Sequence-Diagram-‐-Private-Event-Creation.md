@@ -58,4 +58,4 @@
     `EventService` returns a success response to the host indicating that invitations have been sent successfully.
 
 
-<img width="1043" height="995" alt="sequence_diagram-private_event-happy_path" src="https://github.com/user-attachments/assets/85597688-6158-4dcf-bc2a-90cc7bfda2cd" />
+<img width="1068" height="994" alt="sequence_diagram-private_event-happy_path" src="https://github.com/user-attachments/assets/044adb77-f8d8-4ffd-a98f-f8df8b748ff7" />
