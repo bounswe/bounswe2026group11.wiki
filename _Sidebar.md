@@ -44,3 +44,4 @@
 * [Sequence Diagram - Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Post-Event-Feedback-&-Rating)
 * [Sequence Diagram - Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Private-Event-Creation)
 * [Sequence Diagram - Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Using-a-Ticket)
+* [Sequence Diagram - Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Participant-Cancelling-Attendance)
