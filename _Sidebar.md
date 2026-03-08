@@ -42,3 +42,4 @@
 * [Sequence Diagram - Emine Türk ](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Event-Update-&-Reconfirmation)
 * [Sequence Diagram - Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Filtering-Events-and-Joining-a-Public-Event)
 * [Sequence Diagram - Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Post-Event-Feedback-&-Rating)
+* [Sequence Diagram - Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Private-Event-Creation)
