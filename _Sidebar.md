@@ -38,6 +38,7 @@
 * [Class Diagrams](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagrams)
 
 # Sequence Diagrams
+* [All Sequence Diagrams](https://github.com/bounswe/bounswe2026group11/wiki/All-Sequence-Diagrams)
 * [Sequence Diagram - Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Host-Approving-in-Protected-Events)
 * [Sequence Diagram - Emine Türk ](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Event-Update-&-Reconfirmation)
 * [Sequence Diagram - Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Filtering-Events-and-Joining-a-Public-Event)
