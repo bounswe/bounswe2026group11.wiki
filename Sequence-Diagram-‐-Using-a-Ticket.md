@@ -69,4 +69,4 @@
     If the QR code is invalid or expired, validation fails inside `TicketService`.
     In this case, the system returns an error response and the host is informed that the QR code cannot be accepted.
 
-<img width="1400" height="1185" alt="Sequence Diagram for Ticket Scanning Flow" src="https://github.com/user-attachments/assets/56b13232-74b5-4b0e-bb7d-6f85641c7110" />
+<img width="1400" height="1185" alt="Sequence Diagram for Ticket Scanning Flow" src="https://github.com/user-attachments/assets/63c84aae-c534-424d-a647-bc23d7290b59" />
