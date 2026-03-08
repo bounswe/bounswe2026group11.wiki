@@ -96,4 +96,4 @@ The project covers the full software development lifecycle:
 ### 🗺️ Sequence Diagrams
 * [Sequence Diagram - Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Host-Approving-in-Protected-Events)
 * [Sequence Diagram - Participant Cancelling Attendance](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Participant-Cancelling-Attendance)
-* [Sequence Diagram - ]()
+* [Sequence Diagram - Private Event Creation](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Private-Event-Creation)
