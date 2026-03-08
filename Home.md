@@ -90,8 +90,8 @@ The project covers the full software development lifecycle:
 * [Scenario 2 Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2)
 * [Scenario 3 Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-3)
 
-### 🗺️ Class Diagram
-* [Class Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagram)
+### 🗺️ Class Diagrams
+* [Class Diagrams](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagrams)
 
 ### 🗺️ Sequence Diagrams
 * [Sequence Diagram - Host Approve in Protected Events](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Host-Approving-in-Protected-Events)
