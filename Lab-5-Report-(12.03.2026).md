@@ -73,6 +73,8 @@ Our team adopted **Option A**, where members are organized into specialized sub-
 * Implemented Button 4 to navigate users to a new page that fetches a Chuck Norris API response and provides a brief description of the displayed data. [#98](https://github.com/bounswe/bounswe2026group11/pull/98)
 
 ### Buğra Keser
+* Created a single branch called ['feature/stub-app'](https://github.com/bounswe/bounswe2026group11/commit/15b3325122d9847503f80181d9c5497f0cdaa868)
+* Individually implemented button 5 with random dog photos from a public api. [#93](https://github.com/bounswe/bounswe2026group11/pull/93)
 
 ### Oğuz Özer
 
