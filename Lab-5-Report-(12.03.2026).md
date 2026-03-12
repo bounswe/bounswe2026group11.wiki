@@ -68,7 +68,7 @@ Our team adopted **Option A**, where members are organized into specialized sub-
 
 ### Utku Yiğit Demir
 * Created the [Lab Report 5 Page](https://github.com/bounswe/bounswe2026group11/wiki/Lab-5-Report-(12.03.2026))
-* Implemented Button 8 to navigate users to a new page that fetches a random dog image from the Dog CEO API and provides a brief description of the displayed data.[#100](https://github.com/bounswe/bounswe2026group11/pull/100)
+* Implemented Button 8 to navigate users to a new page that fetches a random dog image from the Dog CEO API and provides a brief description of the displayed data. [#100](https://github.com/bounswe/bounswe2026group11/pull/100)
 
 ### Cansu Er
 * Collectively worked on adding the provided stub app content to a new branch.
