@@ -69,6 +69,8 @@ Our team adopted **Option A**, where members are organized into specialized sub-
 ### Utku Yiğit Demir
 
 ### Cansu Er
+* Collectively worked on adding the provided stub app content to a new branch.
+* Implemented Button 4 to navigate users to a new page that fetches a Chuck Norris API response and provides a brief description of the displayed data. [#98](https://github.com/bounswe/bounswe2026group11/pull/98)
 
 ### Buğra Keser
 
