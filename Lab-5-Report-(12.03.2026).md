@@ -84,6 +84,7 @@ Our team adopted **Option A**, where members are organized into specialized sub-
 * Implemented Button 6 in the stub application, added a new page with Cat Fact API integration, prepared a simple Dockerfile, and submitted the work through a pull request [#95](https://github.com/bounswe/bounswe2026group11/pull/95).
 
 ### Emine Türk
+ *Implemented Button 7 in the stub application, added a new page with emine-button.html integration, prepared a simple Dockerfile, and submitted the work through a pull request [#102](https://github.com/bounswe/bounswe2026group11/pull/102).
 
 ### Mehmet Kaan Ünsel
 
