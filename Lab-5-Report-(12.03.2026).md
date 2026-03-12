@@ -79,6 +79,7 @@ Our team adopted **Option A**, where members are organized into specialized sub-
 * Individually implemented button 5 with random dog photos from a public api. [#93](https://github.com/bounswe/bounswe2026group11/pull/93)
 
 ### Oğuz Özer
+ *Implemented Button 2 in the stub application, added a new page with button2.html integration, prepared a simple Dockerfile, and submitted the work through a pull request 
 
 ### Sevde Pekköse
 * Implemented Button 6 in the stub application, added a new page with Cat Fact API integration, prepared a simple Dockerfile, and submitted the work through a pull request [#95](https://github.com/bounswe/bounswe2026group11/pull/95).
