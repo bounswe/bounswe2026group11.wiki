@@ -88,7 +88,7 @@ Our team adopted **Option A**, where members are organized into specialized sub-
  *Implemented Button 7 in the stub application, added a new page with emine-button.html integration, prepared a simple Dockerfile, and submitted the work through a pull request [#102](https://github.com/bounswe/bounswe2026group11/pull/102).
 
 ### Mehmet Kaan Ünsel
- *Implemented Button 1 in the stub application, added a new page with github-events.html integration, prepared a simple Dockerfile, and submitted the work through a pull request [#91](https://github.com/bounswe/bounswe2026group11/pull/91)
+Implemented Button 1 in the stub application, added a new page with github-events.html integration, prepared a simple Dockerfile, and submitted the work through a pull request [#91](https://github.com/bounswe/bounswe2026group11/pull/91)
 
 ### Mehmet Akif Yıldırım
 Implemented Button 3 in the stub application, added a new page (`locations.html`) with OpenStreetMap Nominatim API integration for location search, separated JavaScript into a standalone `locations.js` file, prepared a simple Dockerfile using nginx, and submitted the work through a pull request [#92](https://github.com/bounswe/bounswe2026group11/pull/92)
