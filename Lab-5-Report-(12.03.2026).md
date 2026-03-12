@@ -86,3 +86,4 @@ Our team adopted **Option A**, where members are organized into specialized sub-
 ### Mehmet Kaan Ünsel
 
 ### Mehmet Akif Yıldırım
+Implemented Button 3 in the stub application, added a new page (`locations.html`) with OpenStreetMap Nominatim API integration for location search, separated JavaScript into a standalone `locations.js` file, prepared a simple Dockerfile using nginx, and submitted the work through a pull request [#92](https://github.com/bounswe/bounswe2026group11/pull/92)
