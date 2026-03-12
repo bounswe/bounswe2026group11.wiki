@@ -1,0 +1,83 @@
+# Lab 5 Report
+
+## Stub App Completion
+All team members completed their own stub app tasks, including the required button implementation, Dockerfile preparation, and merging their work into the `feature/stub-app` branch.
+
+---
+
+## Planning Situation
+At the beginning of the term, we organized our team by dividing responsibilities into sub-teams so that development could proceed in a more structured and manageable way. We determined the main areas of work as backend/infrastructure, mobile, and frontend, and assigned members accordingly.
+
+This planning helped us clarify responsibilities early, select our technology stack, and establish a foundation for both the MVP and the final milestone.
+
+---
+
+## Conventions
+* **Commit naming convention:** We decided to use the `feat` prefix for feature-related commits.
+* **Branching strategy:** We follow a branch naming convention based on the type of work, such as `feature/...` for feature development and `bugfix/...` for bug fixes.
+* **Merge policy:** Before opening a pull request, the code must pass all local tests. In addition, each pull request must be reviewed and approved by another team member before it is merged. Team members review one another’s work throughout the development process.
+* **Other conventions decided by the team:** [Add if applicable]
+
+---
+
+## Team Structure and Roles
+* **Team Structure Chosen:** **Option A – Specialized Sub-Teams**
+
+Our team adopted **Option A**, where members are organized into specialized sub-teams. In our project, these sub-teams are backend/infrastructure, mobile, and frontend. The backend/infrastructure team is responsible for backend development, database-related tasks, and deployment/infrastructure work. The mobile team is responsible for the mobile application, and the frontend team is responsible for the web interface.
+
+### Utku Yiğit Demir
+* Backend / Infrastructure team member
+* Works on backend and infrastructure tasks
+
+### Cansu Er
+* Mobile team member
+* Works on mobile application tasks
+
+### Buğra Keser
+* Mobile team member
+* Works on mobile application tasks
+
+### Oğuz Özer
+* Frontend team member
+* Works on frontend tasks
+
+### Sevde Pekköse
+* Mobile team member
+* Works on mobile application tasks
+
+### Emine Türk
+* Frontend team member
+* Works on frontend tasks
+
+### Mehmet Kaan Ünsel
+* Backend / Infrastructure team member
+* Works on backend and infrastructure tasks
+
+### Mehmet Akif Yıldırım
+* Backend / Infrastructure team member
+* Works on backend and infrastructure tasks
+
+---
+
+## Implementation Plan
+* **Implementation Plan (MVP + Final Milestone):** [Insert Link]
+
+---
+
+## Individual Contributions
+
+### Utku Yiğit Demir
+
+### Cansu Er
+
+### Buğra Keser
+
+### Oğuz Özer
+
+### Sevde Pekköse
+
+### Emine Türk
+
+### Mehmet Kaan Ünsel
+
+### Mehmet Akif Yıldırım
