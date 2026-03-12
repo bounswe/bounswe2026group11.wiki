@@ -1,14 +1,14 @@
 <details>
 <summary><b>👥 Team Members</b></summary>
 
-* [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel)
-* [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım)
-* [Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Oğuz-Özer)
-* [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir)
-* [Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Cansu-Er)
-* [Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Buğra-Keser)
-* [Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk)
-* [Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse)
+* [Mehmet Kaan Ünsel(Backend)](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel)
+* [Mehmet Akif Yıldırım(Backend)](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım)
+* [Utku Yiğit Demir(Backend)](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir)
+* [Oğuz Özer(Frontend)](https://github.com/bounswe/bounswe2026group11/wiki/Oğuz-Özer)
+* [Emine Türk(Frontend)](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk)
+* [Cansu Er(Mobile)](https://github.com/bounswe/bounswe2026group11/wiki/Cansu-Er)
+* [Buğra Keser(Mobile)](https://github.com/bounswe/bounswe2026group11/wiki/Buğra-Keser)
+* [Sevde Pekköse(Mobile)](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse)
 
 </details>
 
