@@ -19,7 +19,8 @@
 * [Lab 4 Report (05.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-4-Report-(05.03.2026))
 * [Lab 5 Report (12.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-5-Report-(12.03.2026))
 
-# Weekly Meetings
+# Meetings
+* [Customer Meeting (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Customer-Meeting-Notes-(17.02.2026))
 * [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-1--(17.02.2026))
 * [Weekly Meeting 2 (25.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-2-(25.02.2026))
 * [Weekly Meeting 3 (04.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-3-(04.03.2026))
