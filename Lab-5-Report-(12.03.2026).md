@@ -13,10 +13,10 @@ This planning helped us clarify responsibilities early, select our technology st
 ---
 
 ## Conventions
-* **Commit naming convention:** We decided to use the `feat` prefix for feature-related commits.
-* **Branching strategy:** We follow a branch naming convention based on the type of work, such as `feature/...` for feature development and `bugfix/...` for bug fixes.
+* **Commit naming convention:** We follow the Conventional Commits format: `type(optional scope): description`. In our project, we use `feat` for new features and `fix` for bug fixes. When needed, we may also use commit types such as `docs`, `test`, `refactor`, `chore`, `ci`, `build`, and `perf`.
+* **Branching strategy:** We follow a branch naming convention based on the type of work, such as `feature/...` for feature development, `bugfix/...` for bug fixes, `docs/...` for documentation changes, and `refactor/...` for refactoring tasks.
 * **Merge policy:** Before opening a pull request, the code must pass all local tests. In addition, each pull request must be reviewed and approved by another team member before it is merged. Team members review one another’s work throughout the development process.
-* **Other conventions decided by the team:** [Add if applicable]
+* **Branch update rule:** Before opening a pull request, the working branch must be updated with the latest changes from its base branch so that it does not fall behind.
 
 ---
 
