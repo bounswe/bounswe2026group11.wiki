@@ -1,4 +1,4 @@
-# 📝 Weekly Meeting 1
+# Customer Meeting (17.02.2026)
 
 
 * **📅 Date:** 17-02-2026
