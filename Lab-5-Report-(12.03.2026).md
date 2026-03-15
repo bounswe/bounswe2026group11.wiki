@@ -1,5 +1,9 @@
 # Lab 5 Report
 
+## Introduction
+
+This report summarizes the activities carried out during Lab 5 of the CmpE 354 Software Engineering course. The objective of this lab was to practice collaborative development using GitHub workflows, integrate public APIs into a provided stub application, and containerize the application using Docker. Each team member implemented a small feature within the stub application, submitted their work through pull requests, and merged their contributions following the team's development conventions.
+
 ## Stub App Completion
 All team members completed their own stub app tasks, including the required button implementation, Dockerfile preparation, and merging their work into the `feature/stub-app` branch.
 
@@ -13,13 +17,123 @@ This planning helped us clarify responsibilities early, select our technology st
 ---
 
 ## Conventions
-* **Commit naming convention:** We follow the Conventional Commits format: `type(optional scope): description`. In our project, we use `feat` for new features and `fix` for bug fixes. When needed, we may also use commit types such as `docs`, `test`, `refactor`, `chore`, `ci`, `build`, and `perf`.
-* **Branching strategy:** We follow a branch naming convention based on the type of work, such as `feature/...` for feature development, `bugfix/...` for bug fixes, `docs/...` for documentation changes, and `refactor/...` for refactoring tasks.
-* **Merge policy:** Before opening a pull request, the code must pass all local tests. In addition, each pull request must be reviewed and approved by another team member before it is merged. Team members review one another’s work throughout the development process.
-* **Branch update rule:** Before opening a pull request, the working branch must be updated with the latest changes from its base branch so that it does not fall behind.
 
----
+To ensure a consistent and maintainable development workflow, our team follows several conventions related to GitHub usage, commit messages, branching strategies, and pull request policies. These conventions help maintain code quality, enable easier collaboration, and make the development history easier to understand and review.
 
+### Commit Naming Convention
+
+We follow the Conventional Commits format for commit messages:
+
+type(optional scope): description
+
+This format ensures that commit history remains readable and structured. It also helps team members quickly understand the purpose of each commit.
+
+Examples:
+
+feat: add location search functionality  
+fix: resolve API response parsing issue  
+docs: update project wiki  
+refactor: improve map component structure  
+
+Common commit types used in our project include:
+
+| Type | Description |
+|-----|-------------|
+| feat | introducing a new feature |
+| fix | bug fixes |
+| docs | documentation updates |
+| test | adding or updating tests |
+| refactor | restructuring code without changing functionality |
+| chore | maintenance tasks |
+| ci | continuous integration related changes |
+| build | build system changes |
+| perf | performance improvements |
+
+Using this standardized structure ensures that the commit history is meaningful and easier to review.
+
+## Conventions
+
+To ensure a consistent and maintainable development workflow, our team follows several conventions related to GitHub usage, commit messages, branching strategies, and pull request policies. These conventions help maintain code quality, enable easier collaboration, and make the development history easier to understand and review.
+
+### Commit Naming Convention
+
+We follow the Conventional Commits format for commit messages:
+
+type(optional scope): description
+
+This format ensures that commit history remains readable and structured. It also helps team members quickly understand the purpose of each commit.
+
+Examples:
+
+feat: add location search functionality  
+fix: resolve API response parsing issue  
+docs: update project wiki  
+refactor: improve map component structure  
+
+Common commit types used in our project include:
+
+| Type | Description |
+|-----|-------------|
+| feat | introducing a new feature |
+| fix | bug fixes |
+| docs | documentation updates |
+| test | adding or updating tests |
+| refactor | restructuring code without changing functionality |
+| chore | maintenance tasks |
+| ci | continuous integration related changes |
+| build | build system changes |
+| perf | performance improvements |
+
+Using this standardized structure ensures that the commit history is meaningful and easier to review.
+
+### Branching Strategy
+
+We use a structured branch naming convention based on the type of work being performed. This allows the team to clearly identify the purpose of each branch and reduces confusion during development.
+
+Examples:
+
+feature/location-search  
+feature/map-integration  
+bugfix/api-error  
+docs/wiki-update  
+refactor/code-cleanup  
+
+Branch prefixes used in the project:
+
+| Prefix | Purpose |
+|------|--------|
+| feature | development of new features |
+| bugfix | fixing bugs |
+| docs | documentation changes |
+| refactor | code restructuring |
+
+Each team member creates their own working branch for a specific task and opens a pull request after completing the implementation.
+
+### Merge Policy
+
+Before opening a pull request, the following conditions must be satisfied:
+
+- the code must run successfully on the developer's local environment
+- the changes must follow the project's coding and commit conventions
+- the branch must include the latest updates from the base branch
+
+Each pull request must be reviewed and approved by at least one other team member before it is merged. This review process helps detect potential issues early and ensures better code quality.
+
+Team members review one another’s work throughout the development process.
+
+### Branch Update Rule
+
+Before opening a pull request, the working branch must be synchronized with the latest version of its base branch. This prevents merge conflicts and ensures compatibility with the most recent changes in the repository.
+
+Developers update their branches using commands such as:
+
+git pull origin feature/stub-app
+
+or
+
+git rebase feature/stub-app
+
+This rule helps maintain a clean and organized Git history.
 ## Team Structure and Roles
 * **Team Structure Chosen:** **Option A – Specialized Sub-Teams**
 
