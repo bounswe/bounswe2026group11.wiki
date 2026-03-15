@@ -1,7 +1,7 @@
+**Target Delivery:** Apr 7, 2026
+
 ## Goal
 Deliver a usable first version of **Social Event Mapper** that supports the core journey from registration to event discovery and participation, while keeping the scope focused and practical.
-
-**Deadline: April 7, 2026**
 
 ## Scope
 The MVP should establish the main product value:
