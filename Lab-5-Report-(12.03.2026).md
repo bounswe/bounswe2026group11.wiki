@@ -116,7 +116,8 @@ Our team adopted **Option A**, where members are organized into specialized sub-
 ---
 
 ## Implementation Plan
-* **Implementation Plan (MVP + Final Milestone):** [Insert Link]
+* [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone)
+* [Final Milestone](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone)
 
 ---
 
