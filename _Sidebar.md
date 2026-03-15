@@ -27,6 +27,9 @@
 * [Stakeholder Meeting (10.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Stakeholder-Meeting-Notes-(10.03.2026))
 * [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-4-(11.03.2026))
 
+# Milestones
+* [Milestone 1: MVP](https://github.com/bounswe/bounswe2026group11/wiki/Milestone-1:-MVP)
+
 # Scenarios
 * [Scenario 1 - Discovering and Joining an Event](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event)
 * [Scenario 2 - Private Event Organization](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization)
