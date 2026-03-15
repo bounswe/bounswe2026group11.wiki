@@ -51,41 +51,6 @@ Common commit types used in our project include:
 
 Using this standardized structure ensures that the commit history is meaningful and easier to review.
 
-## Conventions
-
-To ensure a consistent and maintainable development workflow, our team follows several conventions related to GitHub usage, commit messages, branching strategies, and pull request policies. These conventions help maintain code quality, enable easier collaboration, and make the development history easier to understand and review.
-
-### Commit Naming Convention
-
-We follow the Conventional Commits format for commit messages:
-
-type(optional scope): description
-
-This format ensures that commit history remains readable and structured. It also helps team members quickly understand the purpose of each commit.
-
-Examples:
-
-feat: add location search functionality  
-fix: resolve API response parsing issue  
-docs: update project wiki  
-refactor: improve map component structure  
-
-Common commit types used in our project include:
-
-| Type | Description |
-|-----|-------------|
-| feat | introducing a new feature |
-| fix | bug fixes |
-| docs | documentation updates |
-| test | adding or updating tests |
-| refactor | restructuring code without changing functionality |
-| chore | maintenance tasks |
-| ci | continuous integration related changes |
-| build | build system changes |
-| perf | performance improvements |
-
-Using this standardized structure ensures that the commit history is meaningful and easier to review.
-
 ### Branching Strategy
 
 We use a structured branch naming convention based on the type of work being performed. This allows the team to clearly identify the purpose of each branch and reduces confusion during development.
