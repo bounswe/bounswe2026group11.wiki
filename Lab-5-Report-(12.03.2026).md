@@ -137,40 +137,17 @@ This rule helps maintain a clean and organized Git history.
 ## Team Structure and Roles
 * **Team Structure Chosen:** **Option A – Specialized Sub-Teams**
 
-Our team adopted **Option A**, where members are organized into specialized sub-teams. In our project, these sub-teams are backend/infrastructure, mobile, and frontend. The backend/infrastructure team is responsible for backend development, database-related tasks, and deployment/infrastructure work. The mobile team is responsible for the mobile application, and the frontend team is responsible for the web interface.
+Our team adopted **Option A**, where members are organized into specialized sub-teams. In our project, these sub-teams are Backend / Infrastructure, Frontend / Web, and Mobile. 
 
-### Utku Yiğit Demir
-* Backend / Infrastructure team member
-* Works on backend and infrastructure tasks
+- The **Backend / Infrastructure** team is responsible for backend development, database-related tasks, and deployment/infrastructure work.  
+- The **Frontend / Web** team is responsible for the web interface and user-facing components.  
+- The **Mobile** team is responsible for the mobile application and its integration with the backend services.
 
-### Cansu Er
-* Mobile team member
-* Works on mobile application tasks
-
-### Buğra Keser
-* Mobile team member
-* Works on mobile application tasks
-
-### Oğuz Özer
-* Frontend team member
-* Works on frontend tasks
-
-### Sevde Pekköse
-* Mobile team member
-* Works on mobile application tasks
-
-### Emine Türk
-* Frontend team member
-* Works on frontend tasks
-
-### Mehmet Kaan Ünsel
-* Backend / Infrastructure team member
-* Works on backend and infrastructure tasks
-
-### Mehmet Akif Yıldırım
-* Backend / Infrastructure team member
-* Works on backend and infrastructure tasks
-
+| Backend / Infrastructure | Frontend / Web | Mobile |
+|---|---|---|
+| Utku Yiğit Demir | Oğuz Özer | Cansu Er |
+| Mehmet Kaan Ünsel | Emine Türk | Buğra Keser |
+| Mehmet Akif Yıldırım |  | Sevde Pekköse |
 ---
 
 ## Implementation Plan
