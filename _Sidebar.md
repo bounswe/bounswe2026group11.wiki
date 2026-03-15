@@ -28,7 +28,7 @@
 * [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-4-(11.03.2026))
 
 # Milestones
-* [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/Milestone-1:-MVP)
+* [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone)
 * [Final Milestone](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone)
 
 # Scenarios
