@@ -59,6 +59,17 @@ The project covers the full software development lifecycle:
 
 ---
 
+### 👥 Team Member Roles
+
+| Department | Section | Members |
+|---|---|---|
+| **Front-End** | **Web** | [Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Oğuz-Özer), [Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk) |
+| **Front-End** | **Mobile** | [Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Cansu-Er), [Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Buğra-Keser), [Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse) |
+| **Back-End** | — | [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel), [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım), [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir) |
+| **DevOps** | — | [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel), [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım), [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir) |
+
+---
+
 ### 📝 Requirements & Analysis
 - [Requirements](https://github.com/bounswe/bounswe2026group11/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group11/wiki/Elicitation-Questions)
@@ -107,13 +118,3 @@ The project covers the full software development lifecycle:
 * [Sequence Diagram - Using a Ticket](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Using-a-Ticket)
 * [Sequence Diagram - Participant Cancelling Attendance](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Participant-Cancelling-Attendance)
 * [Sequence Diagram -  Join Request Flow with Quota Check](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-—-Join-Request-Flow-with-Quota-Check)
----
-
-## 👥 Team Member Roles
-
-| Department | Section | Members |
-|---|---|---|
-| **Front-End** | **Web** | [Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Oğuz-Özer), [Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk) |
-| **Front-End** | **Mobile** | [Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Cansu-Er), [Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Buğra-Keser), [Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse) |
-| **Back-End** | — | [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel), [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım), [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir) |
-| **DevOps** | — | [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel), [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım), [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir) |
