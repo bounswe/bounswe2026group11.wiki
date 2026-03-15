@@ -29,6 +29,7 @@
 
 # Milestones
 * [Milestone 1: MVP](https://github.com/bounswe/bounswe2026group11/wiki/Milestone-1:-MVP)
+* [Final Milestone](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone)
 
 # Scenarios
 * [Scenario 1 - Discovering and Joining an Event](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event)
