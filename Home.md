@@ -85,6 +85,13 @@ The project covers the full software development lifecycle:
 
 ---
 
+### 🚩 Milestones
+
+- [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone)
+- [Final Milestone](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone)
+
+---
+
 ### 📅 Meetings
 - [Customer Meeting (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Customer-Meeting-Notes-(17.02.2026))
 - [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-1--(17.02.2026))
