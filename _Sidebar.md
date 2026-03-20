@@ -3,7 +3,7 @@
 
 * [Mehmet Kaan Ünsel(Backend&DevOps)](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel)
 * [Mehmet Akif Yıldırım(Backend)](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım)
-* [Utku Yiğit Demir(Backend&DevOps)](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir)
+* [Utku Yiğit Demir(Backend)](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir)
 * [Oğuz Özer(Web Frontend)](https://github.com/bounswe/bounswe2026group11/wiki/Oğuz-Özer)
 * [Emine Türk(Web Frontend)](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk)
 * [Cansu Er(Mobile)](https://github.com/bounswe/bounswe2026group11/wiki/Cansu-Er)
