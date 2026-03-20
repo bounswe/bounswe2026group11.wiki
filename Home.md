@@ -64,7 +64,7 @@ The project covers the full software development lifecycle:
 | Department | Section | Members |
 |---|---|---|
 | **Back-End** | — | [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel), [Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Akif-Yıldırım), [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir) |
-| **DevOps** | — | [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel), [Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Utku-Yiğit-Demir) |
+| **DevOps** | — | [Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Mehmet-Kaan-Ünsel) |
 | **Front-End** | **Web** | [Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Oğuz-Özer), [Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Emine-Türk) |
 | **Front-End** | **Mobile** | [Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Cansu-Er), [Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Buğra-Keser), [Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Sevde-Pekköse) |
 
