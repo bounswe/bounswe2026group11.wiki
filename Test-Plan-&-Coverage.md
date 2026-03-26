@@ -16,16 +16,16 @@ The project uses four layers of testing aligned with the MVP delivery goals:
 | Feature | Unit | Backend Integration | Frontend | Mobile Manual | Status |
 |---|---|---|---|---|---|
 | **1. Authentication & User Accounts** | | | | | |
-| Registration via email OTP — success path | ✅ | ✅ | 🔲 | 🔲 | Done |
-| Registration — invalid email format | ✅ | — | 🔲 | 🔲 | Done |
-| Registration — OTP expired | ✅ | — | 🔲 | 🔲 | Done |
-| Registration — OTP wrong code (attempt tracking) | ✅ | — | 🔲 | 🔲 | Done |
-| Registration — OTP attempt exhaustion | ✅ | — | 🔲 | 🔲 | Done |
-| Registration — duplicate email / username | ✅ | ✅ | 🔲 | 🔲 | Done |
-| Username / email availability check | ✅ | ✅ | 🔲 | 🔲 | Done |
-| Login with username + password — success | ✅ | ✅ | 🔲 | 🔲 | Done |
-| Login — wrong password | ✅ | ✅ | 🔲 | 🔲 | Done |
-| Login — user not found | 🔲 | 🔲 | 🔲 | 🔲 | Done |
+| Registration via email OTP — success path | ✅ | ✅ | 🔲 | ✅ | Done |
+| Registration — invalid email format | ✅ | — | 🔲 | ✅ | Done |
+| Registration — OTP expired | ✅ | — | 🔲 | ✅ | Done |
+| Registration — OTP wrong code (attempt tracking) | ✅ | — | 🔲 | ✅ | Done |
+| Registration — OTP attempt exhaustion | ✅ | — | 🔲 | ✅ | Done |
+| Registration — duplicate email / username | ✅ | ✅ | 🔲 | ✅ | Done |
+| Username / email availability check | ✅ | ✅ | 🔲 | ✅ | Done |
+| Login with username + password — success | ✅ | ✅ | 🔲 | ✅ | Done |
+| Login — wrong password | ✅ | ✅ | 🔲 | ✅ | Done |
+| Login — user not found | 🔲 | 🔲 | 🔲 | ✅ | Done |
 | Token refresh & rotation | ✅ | ✅ | — | — | Done |
 | Refresh token reuse detection | ✅ | ✅ | — | — | Done |
 | Absolute session limit (60 days) | ✅ | — | — | — | Done |
