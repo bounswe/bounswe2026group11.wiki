@@ -49,7 +49,8 @@ The focus of the test plan is to ensure that the system delivers a usable produc
 * Contributed to defining API testing strategy and validation approaches.
 
 ### Sevde Pekköse
-* Contributed to user acceptance criteria and participation flow validation.
+* Created an issue regarding the mobile app implementation. [#196](https://github.com/bounswe/bounswe2026group11/issues/196)
+* Collaborated with the mobile team on developing ideas and creating issues about the remaining work until the MVP milestone.
 
 ### Emine Türk
 *
