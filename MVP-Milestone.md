@@ -14,10 +14,10 @@ The MVP should establish the main product value:
 ## Concrete Deliverables
 
 ### 1. Authentication and User Accounts
-- User registration with phone number verification via SMS OTP
-- Login with phone number, email, or username + password
+- User registration with email verification via mail OTP
+- Login with username + password
 - Invalid credential handling
-- Session creation and validation
+- Access and refresh token creation
 - Basic user profile management:
   - profile photo
   - display name
@@ -66,17 +66,13 @@ The MVP should establish the main product value:
   - private events hidden from public discovery
 
 ### 5. Privacy and Participation Flows
-- Support three event types:
+- Support two event types for now (private later):
   - Public
   - Protected
-  - Private
 - Public event participation flow
 - Protected event join request flow:
   - create join request
   - approve / reject by host
-- Private event invitation flow:
-  - invite users by username
-  - accept / decline invitation
 - Participation record creation for approved users
 - Participant count tracking for approved users only
 
