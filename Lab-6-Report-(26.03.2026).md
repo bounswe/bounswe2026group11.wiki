@@ -51,6 +51,7 @@ The focus of the test plan is to ensure that the system delivers a usable produc
 
 ### Mehmet Kaan Ünsel
 * Contributed to backend testing scope and authentication-related test scenarios.
+* Opened new issues for backend development targeting MVP deliverables
 
 ### Mehmet Akif Yıldırım
 * Defined MVP-aligned test plan structure, ensured consistency between test coverage and system requirements, and refined the documentation.
