@@ -29,10 +29,10 @@ The focus of the test plan is to ensure that the system delivers a usable produc
 ## Individual Contributions
 
 ### Utku Yiğit Demir
-* Opened issue [#197](https://github.com/bounswe/bounswe2026group11/issues/197) for backend Github Project Roadmap.
-* Opened issue [#198](https://github.com/bounswe/bounswe2026group11/issues/198) for backend Github Project Roadmap.
-* Opened issue [#199](https://github.com/bounswe/bounswe2026group11/issues/199) for backend Github Project Roadmap.
-* Opened issue [#201](https://github.com/bounswe/bounswe2026group11/issues/201) for backend Github Project Roadmap.
+* Determined and opened issue [#197](https://github.com/bounswe/bounswe2026group11/issues/197) for backend Github Project Roadmap.
+* Determined and opened issue [#198](https://github.com/bounswe/bounswe2026group11/issues/198) for backend Github Project Roadmap.
+* Determined and opened issue [#199](https://github.com/bounswe/bounswe2026group11/issues/199) for backend Github Project Roadmap.
+* Determined and opened issue [#201](https://github.com/bounswe/bounswe2026group11/issues/201) for backend Github Project Roadmap.
 
 ### Cansu Er
 * Contributed to documenting frontend and mobile testing flows and user scenarios.
