@@ -1,202 +1,138 @@
- Test Plan & Coverage  
+# Test Plan & Coverage
 
-This document defines the complete testing strategy and coverage for the MVP.  
-The primary goal is to ensure that the system delivers the **intended user experience**, not only technical correctness.
+## Testing Strategy
 
----
+The project uses four layers of testing aligned with the MVP delivery goals:
 
-# 1. Testing Philosophy
+**Unit Tests** — test business logic in isolation using in-memory fakes. No database, no network. Cover the application layer (`app/auth`, `app/event`) and HTTP adapter layer (`adapter/driving/httpapi`). Every service method and handler is tested against success paths, validation failures, and edge cases. Run with `go test ./...`.
 
-Testing in this project is **user-centered**.
+**Integration Tests** — test the full stack against a real PostgreSQL instance via `testcontainers-go`. Verify that SQL queries, transactions, DB triggers, and constraints work correctly end to end. Run with `go test -tags=integration ./tests/integration/`.
 
-Instead of focusing only on isolated correctness, we validate:
+**Manual / API Testing** — endpoints are exercised against the live local stack (Docker Compose) using Swagger UI at `http://localhost/api/docs/`. The mock OTP mailer logs codes to the server console for verification during development.
 
-- Can a user complete the main journey?
-- Are flows understandable and reliable?
-- Do privacy and participation rules behave correctly?
-
-👉 Success = **working product experience**, not just passing tests.
+**Manual UI Testing (Mobile)** — the React Native / Expo application is tested manually on a real device or emulator (Android/iOS). Core user flows — registration, login, event creation, event discovery, and participation — are exercised screen by screen to verify correct rendering, navigation, form validation feedback, and API integration.
 
 ---
 
-# 2. Testing Strategy
+## Test Coverage
 
-We use multiple complementary testing approaches:
+The following table maps each MVP feature to its planned and implemented test coverage across backend unit tests, backend integration tests, and frontend/mobile manual tests.
 
-| Approach | Purpose |
-|--------|--------|
-| **Unit Testing** | Validate backend logic (auth, validation, rules) |
-| **Integration Testing** | Validate DB consistency and API correctness |
-| **API Testing (Swagger)** | Verify endpoints manually |
-| **Mock Testing** | Enable frontend progress without backend |
-| **Manual Testing** | Validate real user flows (frontend + mobile) |
+| Feature | Backend Unit | Backend Integration | Frontend / Mobile Manual | Status |
+|---|---|---|---|---|
+| **1. Authentication & User Accounts** | | | | |
+| Registration via email OTP — success path | ✅ | ✅ | 🔲 | In Progress |
+| Registration — invalid email format | ✅ | — | 🔲 | In Progress |
+| Registration — OTP expired | ✅ | — | 🔲 | In Progress |
+| Registration — OTP wrong code (attempt tracking) | ✅ | — | 🔲 | In Progress |
+| Registration — OTP attempt exhaustion | ✅ | — | 🔲 | In Progress |
+| Registration — duplicate email / username | ✅ | ✅ | 🔲 | In Progress |
+| Username / email availability check | ✅ | ✅ | 🔲 | In Progress |
+| Login with username + password — success | ✅ | ✅ | 🔲 | In Progress |
+| Login — wrong password | ✅ | ✅ | 🔲 | In Progress |
+| Login — user not found | 🔲 | 🔲 | 🔲 | Planned |
+| Token refresh & rotation | ✅ | ✅ | — | In Progress |
+| Refresh token reuse detection | ✅ | ✅ | — | In Progress |
+| Absolute session limit (60 days) | ✅ | — | — | In Progress |
+| Logout | ✅ | ✅ | 🔲 | In Progress |
+| JWT auth middleware — valid token | ✅ | — | — | Done |
+| JWT auth middleware — missing / expired / malformed token | ✅ | — | — | Done |
+| **2. User Profile & History** | | | | |
+| View user profile | 🔲 | 🔲 | 🔲 | Planned |
+| Edit profile (display name, bio, photo) | 🔲 | 🔲 | 🔲 | Planned |
+| View created events | 🔲 | 🔲 | 🔲 | Planned |
+| View participation history | 🔲 | 🔲 | 🔲 | Planned |
+| **3. Event Creation & Lifecycle** | | | | |
+| Create event — success path (with location, tags, constraints) | ✅ | ✅ | 🔲 | In Progress |
+| Create event — optional end time | ✅ | ✅ | 🔲 | In Progress |
+| Create event — empty title rejected | ✅ | ✅ | 🔲 | In Progress |
+| Create event — too many tags rejected | ✅ | ✅ | 🔲 | In Progress |
+| Create event — invalid privacy level rejected | ✅ | ✅ | 🔲 | In Progress |
+| Create event — end time before start time rejected | ✅ | ✅ | 🔲 | In Progress |
+| Create event — unauthenticated request rejected (401) | ✅ | — | 🔲 | In Progress |
+| Cancel event as host | 🔲 | 🔲 | 🔲 | Planned |
+| Event status: Active → Completed (after end time) | 🔲 | 🔲 | — | Planned |
+| Event status: Active → Canceled | 🔲 | 🔲 | 🔲 | Planned |
+| **4. Event Discovery** | | | | |
+| List events with pagination | 🔲 | 🔲 | 🔲 | Planned |
+| Search by title, description, tags | 🔲 | 🔲 | 🔲 | Planned |
+| Filter by location radius (PostGIS) | 🔲 | 🔲 | 🔲 | Planned |
+| Filter by time range | 🔲 | 🔲 | 🔲 | Planned |
+| Filter by category | 🔲 | 🔲 | 🔲 | Planned |
+| Private events hidden from discovery | 🔲 | 🔲 | 🔲 | Planned |
+| **5. Privacy & Participation Flows** | | | | |
+| Public event — direct join | 🔲 | 🔲 | 🔲 | Planned |
+| Public event — participant count increment | 🔲 | 🔲 | — | Planned |
+| Protected event — join request creation | 🔲 | 🔲 | 🔲 | Planned |
+| Protected event — host approves join request | 🔲 | 🔲 | 🔲 | Planned |
+| Protected event — host rejects join request | 🔲 | 🔲 | 🔲 | Planned |
+| Private event — host invites user by username | 🔲 | 🔲 | 🔲 | Planned |
+| Private event — user accepts invitation | 🔲 | 🔲 | 🔲 | Planned |
+| Private event — user declines invitation | 🔲 | 🔲 | 🔲 | Planned |
+| Participant count tracked for approved users only | 🔲 | 🔲 | — | Planned |
+| **6. Event Details & Engagement** | | | | |
+| View event details | 🔲 | 🔲 | 🔲 | Planned |
+| Save / favorite an event | 🔲 | 🔲 | 🔲 | Planned |
+| View favorite events list | 🔲 | 🔲 | 🔲 | Planned |
+| Event metrics (participant count, pending count, save count) | 🔲 | 🔲 | 🔲 | Planned |
+| **7. Request & Invitation Tracking** | | | | |
+| Host views pending join requests | 🔲 | 🔲 | 🔲 | Planned |
+| User views invitation status | 🔲 | 🔲 | 🔲 | Planned |
+| **8. Basic Event Consistency** | | | | |
+| Participation count sync via DB triggers | 🔲 | 🔲 | — | Planned |
+| Favorite count sync via DB triggers | 🔲 | 🔲 | — | Planned |
+| Access control enforced consistently across privacy types | 🔲 | 🔲 | 🔲 | Planned |
 
----
-
-# 3. Coverage Overview
-
-### Backend (Correctness)
-- Authentication (OTP, login, tokens)
-- Event creation (validation + persistence)
-- Authorization (JWT)
-- Partial coverage for discovery & participation (planned)
-
-### Frontend (Usability)
-- Auth UI flows
-- Event creation UI
-- Partial discovery and participation UI
-
-### Mobile (Real Usage)
-- Auth flows
-- Event creation
-- Basic navigation
-- Discovery & participation (planned)
-
----
-
-# 4. Core User Scenarios (MVP)
-
-The MVP MUST support these flows end-to-end:
-
-### 4.1 Authentication
-- Register with OTP  
-- Login with username/password  
-- Handle invalid credentials  
-
-### 4.2 Event Creation
-- Create event with required fields  
-- Validate incorrect inputs  
-- Cancel event  
-
-### 4.3 Event Discovery
-- Browse events (list view)  
-- Search (title, tags, location)  
-- Filter (location, radius, time, category)  
-
-### 4.4 Participation
-- Public → direct join  
-- Protected → request + approval  
-- Invitations handled via pages  
-
-### 4.5 Event Interaction
-- View event details  
-- Save / favorite events  
-- View favorites  
-
-### 4.6 Mobile Usage
-- Complete flows on device without crash  
-
----
-
-# 5. Acceptance Criteria (User Perspective)
-
-The MVP is acceptable only if:
-
-### Authentication
-- [ ] User can register with OTP  
-- [ ] User can log in successfully  
-- [ ] Invalid credentials are handled  
-
-### Event Management
-- [ ] Host can create event  
-- [ ] Host can cancel event  
-- [ ] Event validation works correctly  
-
-### Discovery
-- [ ] Users can browse events  
-- [ ] Search and filters work  
-- [ ] Private events are hidden  
-
-### Participation
-- [ ] Public join works  
-- [ ] Protected request flow works  
-- [ ] Hosts can manage requests  
-
-### Engagement
-- [ ] Users can save events  
-- [ ] Favorites list works  
-
-### Consistency
-- [ ] Event lifecycle works (Active → Completed)  
-- [ ] Access control rules are enforced  
-
-### Mobile
-- [ ] No crashes in core flows  
-- [ ] Navigation is stable  
+**Legend:** ✅ Implemented — 🔲 Planned — — Not applicable
 
 ---
 
-# 6. Platform-Specific Testing
+## User Acceptance Criteria
 
-## 6.1 Backend
+The MVP is acceptable from a user perspective when the following scenarios work correctly end to end:
 
-**Focus:** correctness, data integrity, security  
+### 1. Authentication and User Accounts
 
-- Unit tests → auth, validation, handlers  
-- Integration tests → PostgreSQL consistency  
-- API tests → Swagger  
+- A new user can register with email OTP verification and receive a valid session
+- A registered user can log in with username or email and password
+- Invalid credentials are rejected with clear error messages
+- Sessions expire correctly; refresh token rotation works without requiring re-login
+- A user can check if a username or email is already taken before completing registration
 
-**Status:**  
-- Auth & event creation → In Progress  
-- Discovery & participation → Planned  
+### 2. Event Creation and Lifecycle
 
----
+- An authenticated host can create a public, protected, or private event with mandatory fields: title, location, start time, privacy type, and capacity
+- Up to 5 custom tags and optional participation constraints can be attached
+- Events with invalid data are rejected with clear field-level error messages (empty title, too many tags, end time before start time, invalid privacy level)
+- Event, location, tags, and constraints are always persisted atomically — partial writes never occur
+- A host can cancel an event
 
-## 6.2 Frontend
+### 3. Event Discovery (planned)
 
-**Focus:** usability and interaction  
+- Users can discover public and protected events through list view, search, and filters
+- Events can be filtered by location radius, time range, category, and tags
+- Private events do not appear in public discovery
 
-- UI validation  
-- API integration  
-- Manual testing  
+### 4. Privacy and Participation Flows (planned)
 
-**Key checks:**
-- Clear form validation  
-- Correct API feedback  
-- Navigation clarity  
+- Public events: any user can join immediately
+- Protected events: users submit a join request; host approves or rejects
+- Private events: host invites users by username; users accept or decline
+- Participant counts are tracked correctly for approved participants only
 
----
+### 5. Event Details and Engagement (planned)
 
-## 6.3 Mobile
-
-**Focus:** real-world usability  
-
-- Device testing (Expo)  
-- End-to-end flows  
-- Stability checks  
-
-**Key checks:**
-- No crashes  
-- Smooth navigation  
-- Usable forms  
+- Users can view event details and save events to favorites
+- Hosts can view pending join requests and manage invitations
 
 ---
 
-# 7. MVP Evaluation Criteria
+## Acceptance Threshold
 
-The MVP is accepted ONLY if:
+The MVP is considered shippable when:
 
-- A new user can complete the full journey:
-  → register → login → create/discover → participate  
-
-- No critical bug blocks usage  
-
-- System behaves consistently across:
-  - backend
-  - frontend
-  - mobile  
-
-- Privacy and participation rules are correct  
-
----
-
-# 8. Conclusion
-
-This test plan ensures that the MVP is validated as a **usable product**, not only a technically correct system.
-
-The focus is on:
-- real user journeys  
-- correct system behavior  
-- stable cross-platform experience  
-
-👉 The MVP is considered successful only when users can **complete the intended experience without friction**.
+- All unit and integration tests pass (`go test ./...` and `go test -tags=integration`)
+- The full registration → login → create event flow works on the deployed server (socialeventmapper.com)
+- All three participation flows (public, protected, private) behave consistently with the visibility rules defined in the MVP scope
+- Event lifecycle transitions (Active → Completed, Active → Canceled) work correctly
+- The core user flows (registration, login, event creation, and event discovery) work end to end on the mobile application running on a real device or emulator without crashes or broken navigation.
