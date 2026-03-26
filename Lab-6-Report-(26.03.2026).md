@@ -38,7 +38,11 @@ The focus of the test plan is to ensure that the system delivers a usable produc
 * Contributed to documenting frontend and mobile testing flows and user scenarios.
 
 ### Buğra Keser
-* Contributed to backend test coverage definition and integration testing scope.
+* Contributed to documenting frontend and mobile testing flows and user scenarios.
+* Contributed to user acceptance criteria.
+* Contributed to having a consistent project roadmap.
+* Collaborated with the mobile team on developing ideas and creating issues about the remaining work until the MVP milestone.
+* Created an issue regarding the mobile app implementation. [#195](https://github.com/bounswe/bounswe2026group11/issues/195)
 
 ### Oğuz Özer
 * Contributed to defining API testing strategy and validation approaches.
