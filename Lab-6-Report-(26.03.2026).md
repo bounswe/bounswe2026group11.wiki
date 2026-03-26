@@ -1,0 +1,53 @@
+# Lab 6 Report
+
+## Introduction
+
+This report summarizes the activities carried out during Lab 6 of the CmpE 354 Software Engineering course. 
+
+The objective of this lab was to define and document the testing strategy of our project, focusing on validating the MVP from a user perspective. The team prepared a comprehensive Test Plan & Coverage document that explains how the system will be tested across backend, frontend, and mobile layers.
+
+---
+
+## Test Plan & Coverage
+
+The complete test plan, including testing strategy, coverage, user acceptance criteria, and key user scenarios, is documented on the project wiki:
+
+👉 [Test Plan & Coverage Wiki Page](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
+
+The test plan covers:
+
+- Unit and integration testing for backend correctness  
+- API testing through Swagger  
+- Manual UI testing for frontend and mobile  
+- End-to-end validation of core user flows  
+- MVP acceptance criteria based on real user scenarios  
+
+The focus of the test plan is to ensure that the system delivers a usable product, not only a technically correct implementation.
+
+---
+
+## Individual Contributions
+
+### Utku Yiğit Demir
+* Contributed to defining the overall testing strategy and structuring the test plan wiki page.
+
+### Cansu Er
+* Contributed to documenting frontend and mobile testing flows and user scenarios.
+
+### Buğra Keser
+* Contributed to backend test coverage definition and integration testing scope.
+
+### Oğuz Özer
+* Contributed to defining API testing strategy and validation approaches.
+
+### Sevde Pekköse
+* Contributed to user acceptance criteria and participation flow validation.
+
+### Emine Türk
+*
+
+### Mehmet Kaan Ünsel
+* Contributed to backend testing scope and authentication-related test scenarios.
+
+### Mehmet Akif Yıldırım
+* Defined MVP-aligned test plan structure, ensured consistency between test coverage and system requirements, and refined the documentation.
