@@ -2,7 +2,7 @@
 
 ## Testing Strategy
 
-The project uses three layers of testing aligned with the MVP delivery goals:
+The project uses four layers of testing aligned with the MVP delivery goals:
 
 **Unit Tests** — test business logic in isolation using in-memory fakes. No database, no network. Cover the application layer (`app/auth`, `app/event`) and HTTP adapter layer (`adapter/driving/httpapi`). Every service method and handler is tested against success paths, validation failures, and edge cases. Run with `go test ./...`.
 
@@ -10,6 +10,7 @@ The project uses three layers of testing aligned with the MVP delivery goals:
 
 **Manual / API Testing** — endpoints are exercised against the live local stack (Docker Compose) using Swagger UI at `http://localhost/api/docs/`. The mock OTP mailer logs codes to the server console for verification during development.
 
+**Manual UI Testing (Mobile)** — the React Native / Expo application is tested manually on a real device or emulator (Android/iOS). Core user flows — registration, login, event creation, event discovery, and participation — are exercised screen by screen to verify correct rendering, navigation, form validation feedback, and API integration.
 ---
 
 ## Test Coverage
@@ -133,3 +134,4 @@ The MVP is considered shippable when:
 - The full registration → login → create event flow works on the deployed server (socialeventmapper.com)
 - All three participation flows (public, protected, private) behave consistently with the visibility rules defined in the MVP scope
 - Event lifecycle transitions (Active → Completed, Active → Canceled) work correctly
+- The core user flows (registration, login, event creation, and event discovery) work end to end on the mobile application running on a real device or emulator without crashes or broken navigation.
