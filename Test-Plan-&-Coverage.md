@@ -13,70 +13,70 @@ The project uses four layers of testing aligned with the MVP delivery goals:
 **Manual UI Testing (Mobile)** — the React Native / Expo application is tested manually on a real device or emulator (Android/iOS). Core user flows — registration, login, event creation, event discovery, and participation — are exercised screen by screen to verify correct rendering, navigation, form validation feedback, and API integration.
 
 ---
-| Feature | Unit | Backend Integration | Frontend | Mobile Manual | Issue # | Status |
-|---|---|---|---|---|---|---|
-| **1. Authentication & User Accounts** | | | | | | |
-| Registration via email OTP — success path | ✅ | ✅ | 🔲 | 🔲 | #131 | In Progress |
-| Registration — invalid email format | ✅ | — | 🔲 | 🔲 | #131 | In Progress |
-| Registration — OTP expired | ✅ | — | 🔲 | 🔲 | #131 | In Progress |
-| Registration — OTP wrong code (attempt tracking) | ✅ | — | 🔲 | 🔲 | #131 | In Progress |
-| Registration — OTP attempt exhaustion | ✅ | — | 🔲 | 🔲 | #131 | In Progress |
-| Registration — duplicate email / username | ✅ | ✅ | 🔲 | 🔲 | #131, #139 | In Progress |
-| Username / email availability check | ✅ | ✅ | 🔲 | 🔲 | #139 | In Progress |
-| Login with username + password — success | ✅ | ✅ | 🔲 | 🔲 | #131, #142 | In Progress |
-| Login — wrong password | ✅ | ✅ | 🔲 | 🔲 | #131 | In Progress |
-| Login — user not found | 🔲 | 🔲 | 🔲 | 🔲 | #131 | Planned |
-| Token refresh & rotation | ✅ | ✅ | — | — | #131 | In Progress |
-| Refresh token reuse detection | ✅ | ✅ | — | — | #131 | In Progress |
-| Absolute session limit (60 days) | ✅ | — | — | — | #131 | In Progress |
-| Logout | ✅ | ✅ | 🔲 | 🔲 | #131 | In Progress |
-| JWT auth middleware — valid token | ✅ | — | — | — | #134 | Done |
-| JWT auth middleware — missing / expired / malformed token | ✅ | — | — | — | #134 | Done |
-| **2. User Profile & History** | | | | | | |
-| View user profile | 🔲 | 🔲 | 🔲 | 🔲 | #195 | Planned |
-| Edit profile (display name, bio, photo) | 🔲 | 🔲 | 🔲 | 🔲 | #195 | Planned |
-| View created events | 🔲 | 🔲 | 🔲 | 🔲 | #197 | Planned |
-| View participation history | 🔲 | 🔲 | 🔲 | 🔲 | #197 | Planned |
-| **3. Event Creation & Lifecycle** | | | | | | |
-| Create event — success path (with location, tags, constraints) | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
-| Create event — optional end time | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
-| Create event — empty title rejected | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
-| Create event — too many tags rejected | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
-| Create event — invalid privacy level rejected | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
-| Create event — end time before start time rejected | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
-| Create event — unauthenticated request rejected (401) | ✅ | — | 🔲 | 🔲 | #145 | In Progress |
-| Cancel event as host | 🔲 | 🔲 | 🔲 | 🔲 | #200 | Planned |
-| Event status: Active → Completed (after end time) | 🔲 | 🔲 | — | — | #191 | Planned |
-| Event status: Active → Canceled | 🔲 | 🔲 | 🔲 | 🔲 | #200 | Planned |
-| **4. Event Discovery** | | | | | | |
-| List events with pagination | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
-| Search by title, description, tags | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
-| Filter by location radius (PostGIS) | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
-| Filter by time range | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
-| Filter by category | 🔲 | 🔲 | 🔲 | 🔲 | #198 | Planned |
-| Private events hidden from discovery | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
-| **5. Privacy & Participation Flows** | | | | | | |
-| Public event — direct join | 🔲 | 🔲 | 🔲 | 🔲 | #181 | Planned |
-| Public event — participant count increment | 🔲 | 🔲 | — | — | #181 | Planned |
-| Protected event — join request creation | 🔲 | 🔲 | 🔲 | 🔲 | #182 | Planned |
-| Protected event — host approves join request | 🔲 | 🔲 | 🔲 | 🔲 | #184 | Planned |
-| Protected event — host rejects join request | 🔲 | 🔲 | 🔲 | 🔲 | #184 | Planned |
-| Private event — host invites user by username | 🔲 | 🔲 | 🔲 | 🔲 | #185 | Planned |
-| Private event — user accepts invitation | 🔲 | 🔲 | 🔲 | 🔲 | #183 | Planned |
-| Private event — user declines invitation | 🔲 | 🔲 | 🔲 | 🔲 | #183 | Planned |
-| Participant count tracked for approved users only | 🔲 | 🔲 | — | — | #184 | Planned |
-| **6. Event Details & Engagement** | | | | | | |
-| View event details | 🔲 | 🔲 | 🔲 | 🔲 | #199 | Planned |
-| Save / favorite an event | 🔲 | 🔲 | 🔲 | 🔲 | #187 | Planned |
-| View favorite events list | 🔲 | 🔲 | 🔲 | 🔲 | #188, #196 | Planned |
-| Event metrics (participant count, pending count, save count) | 🔲 | 🔲 | 🔲 | 🔲 | #189 | Planned |
-| **7. Request & Invitation Tracking** | | | | | | |
-| Host views pending join requests | 🔲 | 🔲 | 🔲 | 🔲 | #184 | Planned |
-| User views invitation status | 🔲 | 🔲 | 🔲 | 🔲 | #186 | Planned |
-| **8. Basic Event Consistency** | | | | | | |
-| Participation count sync via DB triggers | 🔲 | 🔲 | — | — | #189 | Planned |
-| Favorite count sync via DB triggers | 🔲 | 🔲 | — | — | #187 | Planned |
-| Access control enforced consistently across privacy types | 🔲 | 🔲 | 🔲 | 🔲 | #190 | Planned |
+| Feature | Unit | Backend Integration | Frontend | Mobile Manual | Status |
+|---|---|---|---|---|---|
+| **1. Authentication & User Accounts** | | | | | |
+| Registration via email OTP — success path | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Registration — invalid email format | ✅ | — | 🔲 | 🔲 | Done |
+| Registration — OTP expired | ✅ | — | 🔲 | 🔲 | Done |
+| Registration — OTP wrong code (attempt tracking) | ✅ | — | 🔲 | 🔲 | Done |
+| Registration — OTP attempt exhaustion | ✅ | — | 🔲 | 🔲 | Done |
+| Registration — duplicate email / username | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Username / email availability check | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Login with username + password — success | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Login — wrong password | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Login — user not found | 🔲 | 🔲 | 🔲 | 🔲 | Done |
+| Token refresh & rotation | ✅ | ✅ | — | — | Done |
+| Refresh token reuse detection | ✅ | ✅ | — | — | Done |
+| Absolute session limit (60 days) | ✅ | — | — | — | Done |
+| Logout | ✅ | ✅ | 🔲 | 🔲 | Done |
+| JWT auth middleware — valid token | ✅ | — | — | — | Done |
+| JWT auth middleware — missing / expired / malformed token | ✅ | — | — | — | Done |
+| **2. User Profile & History** | | | | | |
+| View user profile | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Edit profile (display name, bio, photo) | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| View created events | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| View participation history | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| **3. Event Creation & Lifecycle** | | | | | |
+| Create event — success path (with location, tags, constraints) | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Create event — optional end time | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Create event — empty title rejected | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Create event — too many tags rejected | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Create event — invalid privacy level rejected | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Create event — end time before start time rejected | ✅ | ✅ | 🔲 | 🔲 | Done |
+| Create event — unauthenticated request rejected (401) | ✅ | — | 🔲 | 🔲 | Done |
+| Cancel event as host | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Event status: Active → Completed (after end time) | 🔲 | 🔲 | — | — | In Progress |
+| Event status: Active → Canceled | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| **4. Event Discovery** | | | | | |
+| List events with pagination | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Search by title, description, tags | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Filter by location radius (PostGIS) | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Filter by time range | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Filter by category | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Private events hidden from discovery | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| **5. Privacy & Participation Flows** | | | | | |
+| Public event — direct join | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Public event — participant count increment | 🔲 | 🔲 | — | — | In Progress |
+| Protected event — join request creation | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Protected event — host approves join request | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Protected event — host rejects join request | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Private event — host invites user by username | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Private event — user accepts invitation | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Private event — user declines invitation | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Participant count tracked for approved users only | 🔲 | 🔲 | — | — | In Progress |
+| **6. Event Details & Engagement** | | | | | |
+| View event details | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Save / favorite an event | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| View favorite events list | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| Event metrics (participant count, pending count, save count) | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| **7. Request & Invitation Tracking** | | | | | |
+| Host views pending join requests | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| User views invitation status | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
+| **8. Basic Event Consistency** | | | | | |
+| Participation count sync via DB triggers | 🔲 | 🔲 | — | — | In Progress |
+| Favorite count sync via DB triggers | 🔲 | 🔲 | — | — | In Progress |
+| Access control enforced consistently across privacy types | 🔲 | 🔲 | 🔲 | 🔲 | In Progress |
 ---
 
 ## User Acceptance Criteria
