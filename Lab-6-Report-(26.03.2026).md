@@ -29,6 +29,7 @@ The focus of the test plan is to ensure that the system delivers a usable produc
 ## Individual Contributions
 
 ### Utku Yiğit Demir
+* Opened issue [#159](https://github.com/bounswe/bounswe2026group11/issues/159) for creating Lab 6 Report page.
 * Determined and opened issue [#197](https://github.com/bounswe/bounswe2026group11/issues/197) for backend Github Project Roadmap.
 * Determined and opened issue [#198](https://github.com/bounswe/bounswe2026group11/issues/198) for backend Github Project Roadmap.
 * Determined and opened issue [#199](https://github.com/bounswe/bounswe2026group11/issues/199) for backend Github Project Roadmap.
