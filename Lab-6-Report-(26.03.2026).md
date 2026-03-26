@@ -37,6 +37,8 @@ The focus of the test plan is to ensure that the system delivers a usable produc
 
 ### Cansu Er
 * Contributed to documenting frontend and mobile testing flows and user scenarios.
+* Collaborated with the mobile team on developing ideas and creating issues about the remaining work until the MVP milestone.
+* Created issues regarding the mobile app implementation. [#194](https://github.com/bounswe/bounswe2026group11/issues/194) [#200](https://github.com/bounswe/bounswe2026group11/issues/200) [#202](https://github.com/bounswe/bounswe2026group11/issues/202) 
 
 ### Buğra Keser
 * Contributed to documenting frontend and mobile testing flows and user scenarios.
