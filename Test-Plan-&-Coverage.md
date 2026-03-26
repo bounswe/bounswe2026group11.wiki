@@ -16,69 +16,67 @@ The project uses four layers of testing aligned with the MVP delivery goals:
 | Feature | Unit | Backend Integration | Frontend | Mobile Manual | Issue # | Status |
 |---|---|---|---|---|---|---|
 | **1. Authentication & User Accounts** | | | | | | |
-| Registration via email OTP — success path | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Registration — invalid email format | ✅ | — | 🔲 | 🔲 | | In Progress |
-| Registration — OTP expired | ✅ | — | 🔲 | 🔲 | | In Progress |
-| Registration — OTP wrong code (attempt tracking) | ✅ | — | 🔲 | 🔲 | | In Progress |
-| Registration — OTP attempt exhaustion | ✅ | — | 🔲 | 🔲 | | In Progress |
-| Registration — duplicate email / username | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Username / email availability check | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Login with username + password — success | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Login — wrong password | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Login — user not found | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Token refresh & rotation | ✅ | ✅ | — | — | | In Progress |
-| Refresh token reuse detection | ✅ | ✅ | — | — | | In Progress |
-| Absolute session limit (60 days) | ✅ | — | — | — | | In Progress |
-| Logout | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| JWT auth middleware — valid token | ✅ | — | — | — | | Done |
-| JWT auth middleware — missing / expired / malformed token | ✅ | — | — | — | | Done |
+| Registration via email OTP — success path | ✅ | ✅ | 🔲 | 🔲 | #131 | In Progress |
+| Registration — invalid email format | ✅ | — | 🔲 | 🔲 | #131 | In Progress |
+| Registration — OTP expired | ✅ | — | 🔲 | 🔲 | #131 | In Progress |
+| Registration — OTP wrong code (attempt tracking) | ✅ | — | 🔲 | 🔲 | #131 | In Progress |
+| Registration — OTP attempt exhaustion | ✅ | — | 🔲 | 🔲 | #131 | In Progress |
+| Registration — duplicate email / username | ✅ | ✅ | 🔲 | 🔲 | #131, #139 | In Progress |
+| Username / email availability check | ✅ | ✅ | 🔲 | 🔲 | #139 | In Progress |
+| Login with username + password — success | ✅ | ✅ | 🔲 | 🔲 | #131, #142 | In Progress |
+| Login — wrong password | ✅ | ✅ | 🔲 | 🔲 | #131 | In Progress |
+| Login — user not found | 🔲 | 🔲 | 🔲 | 🔲 | #131 | Planned |
+| Token refresh & rotation | ✅ | ✅ | — | — | #131 | In Progress |
+| Refresh token reuse detection | ✅ | ✅ | — | — | #131 | In Progress |
+| Absolute session limit (60 days) | ✅ | — | — | — | #131 | In Progress |
+| Logout | ✅ | ✅ | 🔲 | 🔲 | #131 | In Progress |
+| JWT auth middleware — valid token | ✅ | — | — | — | #134 | Done |
+| JWT auth middleware — missing / expired / malformed token | ✅ | — | — | — | #134 | Done |
 | **2. User Profile & History** | | | | | | |
-| View user profile | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Edit profile (display name, bio, photo) | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| View created events | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| View participation history | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
+| View user profile | 🔲 | 🔲 | 🔲 | 🔲 | #195 | Planned |
+| Edit profile (display name, bio, photo) | 🔲 | 🔲 | 🔲 | 🔲 | #195 | Planned |
+| View created events | 🔲 | 🔲 | 🔲 | 🔲 | #197 | Planned |
+| View participation history | 🔲 | 🔲 | 🔲 | 🔲 | #197 | Planned |
 | **3. Event Creation & Lifecycle** | | | | | | |
-| Create event — success path (with location, tags, constraints) | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Create event — optional end time | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Create event — empty title rejected | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Create event — too many tags rejected | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Create event — invalid privacy level rejected | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Create event — end time before start time rejected | ✅ | ✅ | 🔲 | 🔲 | | In Progress |
-| Create event — unauthenticated request rejected (401) | ✅ | — | 🔲 | 🔲 | | In Progress |
-| Cancel event as host | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Event status: Active → Completed (after end time) | 🔲 | 🔲 | — | — | | Planned |
-| Event status: Active → Canceled | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
+| Create event — success path (with location, tags, constraints) | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
+| Create event — optional end time | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
+| Create event — empty title rejected | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
+| Create event — too many tags rejected | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
+| Create event — invalid privacy level rejected | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
+| Create event — end time before start time rejected | ✅ | ✅ | 🔲 | 🔲 | #145 | In Progress |
+| Create event — unauthenticated request rejected (401) | ✅ | — | 🔲 | 🔲 | #145 | In Progress |
+| Cancel event as host | 🔲 | 🔲 | 🔲 | 🔲 | #200 | Planned |
+| Event status: Active → Completed (after end time) | 🔲 | 🔲 | — | — | #191 | Planned |
+| Event status: Active → Canceled | 🔲 | 🔲 | 🔲 | 🔲 | #200 | Planned |
 | **4. Event Discovery** | | | | | | |
-| List events with pagination | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Search by title, description, tags | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Filter by location radius (PostGIS) | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Filter by time range | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Filter by category | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Private events hidden from discovery | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
+| List events with pagination | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
+| Search by title, description, tags | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
+| Filter by location radius (PostGIS) | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
+| Filter by time range | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
+| Filter by category | 🔲 | 🔲 | 🔲 | 🔲 | #198 | Planned |
+| Private events hidden from discovery | 🔲 | 🔲 | 🔲 | 🔲 | #201 | Planned |
 | **5. Privacy & Participation Flows** | | | | | | |
-| Public event — direct join | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Public event — participant count increment | 🔲 | 🔲 | — | — | | Planned |
-| Protected event — join request creation | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Protected event — host approves join request | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Protected event — host rejects join request | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Private event — host invites user by username | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Private event — user accepts invitation | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Private event — user declines invitation | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Participant count tracked for approved users only | 🔲 | 🔲 | — | — | | Planned |
+| Public event — direct join | 🔲 | 🔲 | 🔲 | 🔲 | #181 | Planned |
+| Public event — participant count increment | 🔲 | 🔲 | — | — | #181 | Planned |
+| Protected event — join request creation | 🔲 | 🔲 | 🔲 | 🔲 | #182 | Planned |
+| Protected event — host approves join request | 🔲 | 🔲 | 🔲 | 🔲 | #184 | Planned |
+| Protected event — host rejects join request | 🔲 | 🔲 | 🔲 | 🔲 | #184 | Planned |
+| Private event — host invites user by username | 🔲 | 🔲 | 🔲 | 🔲 | #185 | Planned |
+| Private event — user accepts invitation | 🔲 | 🔲 | 🔲 | 🔲 | #183 | Planned |
+| Private event — user declines invitation | 🔲 | 🔲 | 🔲 | 🔲 | #183 | Planned |
+| Participant count tracked for approved users only | 🔲 | 🔲 | — | — | #184 | Planned |
 | **6. Event Details & Engagement** | | | | | | |
-| View event details | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Save / favorite an event | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| View favorite events list | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| Event metrics (participant count, pending count, save count) | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
+| View event details | 🔲 | 🔲 | 🔲 | 🔲 | #199 | Planned |
+| Save / favorite an event | 🔲 | 🔲 | 🔲 | 🔲 | #187 | Planned |
+| View favorite events list | 🔲 | 🔲 | 🔲 | 🔲 | #188, #196 | Planned |
+| Event metrics (participant count, pending count, save count) | 🔲 | 🔲 | 🔲 | 🔲 | #189 | Planned |
 | **7. Request & Invitation Tracking** | | | | | | |
-| Host views pending join requests | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-| User views invitation status | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
+| Host views pending join requests | 🔲 | 🔲 | 🔲 | 🔲 | #184 | Planned |
+| User views invitation status | 🔲 | 🔲 | 🔲 | 🔲 | #186 | Planned |
 | **8. Basic Event Consistency** | | | | | | |
-| Participation count sync via DB triggers | 🔲 | 🔲 | — | — | | Planned |
-| Favorite count sync via DB triggers | 🔲 | 🔲 | — | — | | Planned |
-| Access control enforced consistently across privacy types | 🔲 | 🔲 | 🔲 | 🔲 | | Planned |
-
-**Legend:** ✅ Implemented — 🔲 Planned — — Not applicable
+| Participation count sync via DB triggers | 🔲 | 🔲 | — | — | #189 | Planned |
+| Favorite count sync via DB triggers | 🔲 | 🔲 | — | — | #187 | Planned |
+| Access control enforced consistently across privacy types | 🔲 | 🔲 | 🔲 | 🔲 | #190 | Planned |
 ---
 
 ## User Acceptance Criteria
