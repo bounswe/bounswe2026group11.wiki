@@ -48,7 +48,8 @@ The focus of the test plan is to ensure that the system delivers a usable produc
 * Created an issue regarding the mobile app implementation. [#195](https://github.com/bounswe/bounswe2026group11/issues/195)
 
 ### Oğuz Özer
-* Contributed to defining API testing strategy and validation approaches.
+* Contributed to documenting frontend and web testing flows and user scenarios.
+* Created issues regarding the web frontend implementation up to MVP milestone.
 
 ### Sevde Pekköse
 * Created an issue regarding the mobile app implementation. [#196](https://github.com/bounswe/bounswe2026group11/issues/196)
