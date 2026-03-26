@@ -51,3 +51,4 @@ The focus of the test plan is to ensure that the system delivers a usable produc
 
 ### Mehmet Akif Yıldırım
 * Defined MVP-aligned test plan structure, ensured consistency between test coverage and system requirements, and refined the documentation.
+* Created [Test Plan and Coverage wiki page](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
