@@ -83,11 +83,14 @@ The following table maps each MVP feature to its planned and implemented test co
 
 **Legend:** ✅ Implemented — 🔲 Planned — — Not applicable
 
+---
+
 ## User Acceptance Criteria
 
 The MVP is acceptable from a user perspective when the following scenarios work correctly end to end:
 
 ### 1. Authentication and User Accounts
+
 - A new user can register with email OTP verification and receive a valid session
 - A registered user can log in with username or email and password
 - Invalid credentials are rejected with clear error messages
@@ -95,24 +98,28 @@ The MVP is acceptable from a user perspective when the following scenarios work 
 - A user can check if a username or email is already taken before completing registration
 
 ### 2. Event Creation and Lifecycle
+
 - An authenticated host can create a public, protected, or private event with mandatory fields: title, location, start time, privacy type, and capacity
 - Up to 5 custom tags and optional participation constraints can be attached
 - Events with invalid data are rejected with clear field-level error messages (empty title, too many tags, end time before start time, invalid privacy level)
 - Event, location, tags, and constraints are always persisted atomically — partial writes never occur
 - A host can cancel an event
 
-### 3. Event Discovery *(upcoming)*
+### 3. Event Discovery (planned)
+
 - Users can discover public and protected events through list view, search, and filters
 - Events can be filtered by location radius, time range, category, and tags
 - Private events do not appear in public discovery
 
-### 4. Privacy and Participation Flows *(upcoming)*
+### 4. Privacy and Participation Flows (planned)
+
 - Public events: any user can join immediately
 - Protected events: users submit a join request; host approves or rejects
 - Private events: host invites users by username; users accept or decline
 - Participant counts are tracked correctly for approved participants only
 
-### 5. Event Details and Engagement *(upcoming)*
+### 5. Event Details and Engagement (planned)
+
 - Users can view event details and save events to favorites
 - Hosts can view pending join requests and manage invitations
 
@@ -121,7 +128,8 @@ The MVP is acceptable from a user perspective when the following scenarios work 
 ## Acceptance Threshold
 
 The MVP is considered shippable when:
+
 - All unit and integration tests pass (`go test ./...` and `go test -tags=integration`)
-- The full registration → login → create event flow works on the deployed server (`socialeventmapper.com`)
+- The full registration → login → create event flow works on the deployed server (socialeventmapper.com)
 - All three participation flows (public, protected, private) behave consistently with the visibility rules defined in the MVP scope
 - Event lifecycle transitions (Active → Completed, Active → Canceled) work correctly
