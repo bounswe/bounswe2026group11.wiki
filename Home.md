@@ -126,3 +126,6 @@ The project covers the full software development lifecycle:
 * [Sequence Diagram - Using a Ticket](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Using-a-Ticket)
 * [Sequence Diagram - Participant Cancelling Attendance](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Participant-Cancelling-Attendance)
 * [Sequence Diagram -  Join Request Flow with Quota Check](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-—-Join-Request-Flow-with-Quota-Check)
+
+### Testing
+* [Test Plan and Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
