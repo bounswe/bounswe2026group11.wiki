@@ -3,7 +3,7 @@
 
 
 ## Event Update & Reconfirmation - Emine Türk
-<img width="745" height="424" alt="559940928-1b314cd1-5397-431a-a6a7-4a665995f05c" src="https://github.com/user-attachments/assets/67d8b5c9-2fd0-4187-bcfa-2b123296dd2f" />
+<img width="745" height="424" alt="559940928-1b314cd1-5397-431a-a6a7-4a665995f05c" src="https://github.com/user-attachments/assets/f9a204cb-88bc-4b4a-84e7-bf90a17bd01e" />
 
 
 ## Filtering Events & Joining a Public Event - Cansu Er
