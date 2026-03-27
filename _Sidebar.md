@@ -28,6 +28,8 @@
 * [Stakeholder Meeting (10.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Stakeholder-Meeting-Notes-(10.03.2026))
 * [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-4-(11.03.2026))
 * [Database Design Meeting (18.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Database-Design-Meeting-%E2%80%90-18.03.2026)
+* [Weekly Meeting 6 (25.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-6-(25.03.2026))
+
 
 # Milestones
 * [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone)
