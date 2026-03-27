@@ -1,4 +1,4 @@
-# 📝 Weekly Meeting 5
+# 📝 Weekly Meeting 6
 
 * **📅 Date:** 25-03-2026
 * **⏰ Time:** 21:30 - 23:00
