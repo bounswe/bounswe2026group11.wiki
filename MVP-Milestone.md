@@ -8,7 +8,7 @@ The MVP should establish the main product value:
 - users can register and log in
 - hosts can create and cancel events
 - users can discover events through list-based browsing and search
-- users can join, request to join, or respond to invitations depending on privacy type
+- users can join or request to join depending on privacy type
 - pending requests and invitations are managed through relevant pages instead of a notification system
 
 ## Concrete Deliverables
@@ -63,7 +63,6 @@ The MVP should establish the main product value:
   - tags
 - Visibility rules:
   - public and protected events visible in discovery
-  - private events hidden from public discovery
 
 ### 5. Privacy and Participation Flows
 - Support two event types for now (private later):
@@ -85,9 +84,9 @@ The MVP should establish the main product value:
   - pending request count for host
   - save count
 
-### 7. Request and Invitation Tracking
-- Hosts can view pending join requests and invitation responses in their event management / My Events area
-- Users can view invitation status and participation-related actions from relevant pages
+### 7. Request Tracking
+- Hosts can view pending join requests in their event management / My Events area
+- Users can view participation-related actions from relevant pages
 
 ### 8. Basic Event Consistency
 - Automatic transition from Active to Completed after end time
@@ -109,7 +108,7 @@ The MVP should establish the main product value:
 ### Interface Development
 - Build the main user flows for account access, event creation, discovery, participation, and event management
 - Provide list-based browsing and filtering
-- Provide pages for hosts and users to track requests and invitations
+- Provide pages for hosts and users to track requests
 
 ### Data and System Support
 - Store and manage core entities and relationships
@@ -126,7 +125,7 @@ The MVP should establish the main product value:
 - [ ] A host can create and cancel an event
 - [ ] Users can discover eligible events through list view, search, and filters
 - [ ] Users can filter events based on selected location and radius
-- [ ] Public, protected, and private participation flows work correctly
-- [ ] Hosts can manage requests and invitations through event-related pages
+- [ ] Public and protected participation flows work correctly
+- [ ] Hosts can manage requests through event-related pages
 - [ ] Users can save events and access their favorites list
 - [ ] Event lifecycle and access-control rules behave consistently
