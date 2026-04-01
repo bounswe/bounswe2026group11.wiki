@@ -35,8 +35,8 @@
   - Events will be created in web and also viewable on mobile.
   - A demo scenario will be prepared for presentation.
 
-- *Images & CVN:*
-  - CVN will be used for storing and fetching images.
+- *Images & CDN:*
+  - CDN will be used for storing and fetching images.
   - When a new image is uploaded, previous versions will be managed (versioning approach).
 
 - *Event Logic:*
