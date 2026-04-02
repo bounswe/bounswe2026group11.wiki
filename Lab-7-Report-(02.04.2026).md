@@ -27,6 +27,7 @@ The MVP Demo Plan includes:
 
 ### Buğra Keser
 * Contributed to the demo scenarios and the plan.
+* Updated the [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan/6902876f67a38dde87c2762786d11cad592470f7) according to the latest adjustments. 
 
 ### Oğuz Özer
 * Created Lab 7 report page
