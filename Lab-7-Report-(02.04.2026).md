@@ -31,6 +31,7 @@ The MVP Demo Plan includes:
 
 ### Oğuz Özer
 * Created Lab 7 report page
+* Contributed to the demo scenarios and the plan
 
 ### Sevde Pekköse
 * Contributed to the demo scenarios and the plan.
