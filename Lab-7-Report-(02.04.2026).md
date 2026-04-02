@@ -42,5 +42,5 @@ The MVP Demo Plan includes:
 * Contributed to the demo scenarios and the plan
 
 ### Mehmet Akif Yıldırım
-* 
+* Contributed to the demo scenarios and the plan
 ---
