@@ -18,8 +18,9 @@ The MVP Demo Plan includes:
 ## Individual Contributions
 
 ### Utku Yiğit Demir
-* Opened the issue for creating the Lab 7 Report page.
-*
+* Opened the issue for creating the Lab 7 Report page [#285](https://github.com/bounswe/bounswe2026group11/issues/285).
+* Created [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan) page.
+* Contributed to the demo scenarios and the plan
 
 ### Cansu Er
 * Contributed to the demo scenarios and the plan.
@@ -31,13 +32,13 @@ The MVP Demo Plan includes:
 * Created Lab 7 report page
 
 ### Sevde Pekköse
-* 
+* Contributed to the demo scenarios and the plan.
 
 ### Emine Türk
-* 
+* Reviewed demo plan and contributed to some details.
 
 ### Mehmet Kaan Ünsel
-* Contributed to the demo scenarios and the plan.
+* Contributed to the demo scenarios and the plan
 
 ### Mehmet Akif Yıldırım
 * 
