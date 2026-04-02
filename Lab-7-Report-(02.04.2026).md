@@ -60,7 +60,7 @@ The team made sure that the demo preparation aligns with the course requirements
 * Created Lab 7 report page
 
 ### Sevde Pekköse
-* 
+* Contributed to the demo scenarios and the plan.
 
 ### Emine Türk
 * Reviewed demo plan and contributed to some details.
