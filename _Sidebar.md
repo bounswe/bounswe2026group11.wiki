@@ -66,5 +66,5 @@
 # Test Plan and Coverage
 * [Test Plan and Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
 
-#MVP Demo Plan
+# MVP Demo Plan
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan)
