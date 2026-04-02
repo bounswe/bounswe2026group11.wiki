@@ -46,8 +46,9 @@ The team made sure that the demo preparation aligns with the course requirements
 ## Individual Contributions
 
 ### Utku Yiğit Demir
-* Opened the issue for creating the Lab 7 Report page.
-*
+* Opened the issue for creating the Lab 7 Report page [#285](https://github.com/bounswe/bounswe2026group11/issues/285).
+* Created [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan) page.
+* Contributed to the demo scenarios and the plan
 
 ### Cansu Er
 * 
