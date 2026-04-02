@@ -82,6 +82,8 @@ The project covers the full software development lifecycle:
 - [Lab 3 Report (26.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-3-Report-(26.02.2026))
 - [Lab 4 Report (05.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-4-Report-(05.03.2026))
 - [Lab 5 Report (12.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-5-Report-(12.03.2026))
+- [Lab 6 Report (26.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-6-Report-(26.03.2026))
+- [Lab 7 Report (02.04.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-7-Report-(02.04.2026))
 
 ---
 
