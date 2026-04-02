@@ -1,107 +1,186 @@
-  # Social Event Mapper — MVP Demo Plan                                                                                                        
-                                                            
-  ## Demo Goal
+# Social Event Mapper — MVP Demo Plan
 
-  Show the core value of the MVP in a short, coherent story covering event creation, discovery, participation, and management across both web
-  and mobile platforms.
+## Demo Goal
 
-  The demo should feel like **one connected product story**, not separate feature clips.
+Show the core value of the MVP in a short, coherent story:
 
-  ## Personas
+- a new user can access the platform
+- a host can create and manage an event
+- another user can discover events
+- participation flows differ based on privacy type
+- users can save events
+- hosts can manage join requests
+- profile and event history pages work
+- mobile and web both support the main journey
 
-  | Persona | Name | Role |
-  |---------|------|------|
-  | Persona 1 — Host | Zeynep Kaya | Creates/manages events, owns one protected and one public event, reviews join requests |
-  | Persona 2 — Participant | Mert Demir | Registers, browses/searches events, joins public event, requests to join protected event, favorites
-  events |
-  | Persona 3 — Existing User (optional) | Elif Yilmaz | Pre-populated attendance history and favorites for quick profile/history demo |
+## Personas
 
-  ## Platform Division
+| Persona | Name | Role |
+|---------|------|------|
+| Persona 1 — Host | Zeynep Kaya | Creates and manages events, owns one protected event and one public event, reviews incoming join requests, sees created events and event metrics |
+| Persona 2 — Participant | Mert Demir | Registers/logs in, browses and searches events, filters by category/location/radius, joins a public event directly, requests to join a protected event, favorites an event, sees attended events / participation history |
+| Persona 3 — Existing User (optional) | Elif Yılmaz | Has pre-populated attendance history and favorites for quick profile/history demo |
 
-  - **Web:** Login, event creation, host management, request approval/rejection, lifecycle states
-  - **Mobile:** Discovery, search/filter, event detail, join/request, favorite, profile/history
+## Platform Division
 
-  ## 8-Minute Demo Timeline
+- **Web:** login, event creation, host management, request approval/rejection
+- **Mobile:** discovery, search/filter, event detail, join/request, favorite, profile/history
 
-  ### 0:00 – 0:35 — Opening
-  **Speaker 1: Moderator**
+## 8-Minute Demo Timeline
 
-  Introduces the demo and the story arc. Shows opening slide with 4 keywords: **Create, Discover, Join/Request, Manage**.
+### 0:00 – 0:35 — Opening
+**Cansu Er**
 
-  ### 0:35 – 2:05 — Web: Host creates a protected event
-  **Speaker 2: Web Driver | Speaker 3: Narrator**
+**What to say:**
+“Hello, we are presenting the MVP of Social Event Mapper. In this demo, we will show the core journey from event creation to discovery and participation, using both web and mobile. Our focus is on the MVP’s main value: helping users discover events and helping hosts manage participation flows.”
 
-  - Host is already authenticated
-  - Open Create Event, fill key fields (title, category, location, time, privacy = protected, capacity, tags)
-  - Submit → event appears in My Events
-  - Highlight: status = Active, pending request count = 0, approved participant count = 0
+**Action:**
+Open the landing page or opening slide with 4 keywords:
 
-  ### 2:05 – 3:35 — Mobile: User discovers the event and sends join request
-  **Speaker 4: Mobile Driver | Speaker 5: Mobile Narrator**
+- **Create**
+- **Discover**
+- **Join / Request**
+- **Manage**
 
-  - Participant already logged in on mobile
-  - Show discovery list, search by keyword, filters (category, location/radius)
-  - Open the protected event → show event details
-  - Tap **Request to Join** → show pending/requested state
+---
 
-  ### 3:35 – 4:35 — Web: Host approves request
-  **Speaker 2: Web Driver | Speaker 3: Narrator**
+### 0:35 – 2:05 — Web: Host creates a protected event
+**Oğuz Özer and Mehmet Kaan Ünsel**
 
-  - Switch to preloaded host management page
-  - Open pending requests, approve the participant
-  - Highlight: pending count decreases, approved participant count increases
+**Action:**
+- Host account is already authenticated or login is done very quickly
+- Open **Create Event**
+- Fill only the fields that visually matter:
+  - title
+  - category
+  - location
+  - time
+  - privacy = protected
+  - capacity
+  - tags
+- Briefly mention optional constraints / image if visible
+- Submit
+- Show the event appears in **My Events**
 
-  ### 4:35 – 5:25 — Mobile: User joins a public event directly
-  **Speaker 4: Mobile Driver | Speaker 5: Mobile Narrator**
+**What to say:**
+“Here, the host creates a protected event. Protected events are visible in discovery, but users must send a join request before participating.”
 
-  - Return to discovery, open a pre-populated public event
-  - Tap **Join Event** → immediate success state
-  - Contrasts the protected flow with direct participation
+**Highlight:**
+- status = **Active**
+- pending request count = **0**
+- approved participant count = **0**
 
-  ### 5:25 – 6:35 — Mobile: Favorite event and show profile/history
-  **Speaker 4**
+---
 
-  - Open an event detail page → tap **Save / Favorite**
-  - Go to profile page → show profile info, favorites list, attended events / participation history
+### 2:05 – 3:35 — Mobile: User discovers the event and sends join request
+**Sevde Pekköse and Buğra Keser**
 
-  ### 6:35 – 8:00 — Web: Show canceled and completed event states
-  **Speaker 2**
+**Action:**
+- Participant is already logged in on mobile
+- Show discovery list
+- Show quick search by keyword
+- Show one or two filters:
+  - category
+  - location/radius
+- Briefly show that other events also exist in the list
+- Open the protected event
+- Show event details
+- Tap **Request to Join**
+- Show pending/requested state
 
-  - Open a pre-created canceled event → show status = Canceled
-  - Open a pre-populated event with past end time → show status = Completed
-  - Briefly show lifecycle statuses reflected in host event management pages
+**What to say:**
+“On the mobile side, users can discover events through list browsing, search, and filters. Public and protected events appear in discovery. Since this one is protected, the user sends a join request instead of joining immediately.”
 
-  ## Role Assignment (8 people)
+---
 
-  ### Active Speaking Roles
-  | # | Role | Responsibility |
-  |---|------|---------------|
-  | 1 | Moderator / Opener | Opens demo, introduces story, handles transitions |
-  | 2 | Web Driver | Performs host-side actions on web (event creation, request approval, lifecycle) |
-  | 3 | Web-side Narrator | Explains protected/public logic, request management, lifecycle behavior |
-  | 4 | Mobile Driver | Performs discovery, request, join, favorite, profile/history actions |
-  | 5 | Mobile Narrator | Explains discovery, search/filter, event details, user-side flows |
+### 3:35 – 4:35 — Web: Host approves request
+**Oğuz Özer and Mehmet Kaan Ünsel**
 
-  ### Support Roles
-  | # | Role | Responsibility |
-  |---|------|---------------|
-  | 6 | Timekeeper | Gives silent cues, tracks presentation pacing |
-  | 7–8 | Observer / Note Taker (2 people) | Watches instructor reactions, takes notes |
+**Action:**
+- Switch to preloaded host management page
+- Refresh if needed
+- Open pending requests
+- Approve the participant request
 
-  ## Practical Tips
+**What to say:**
+“This shows the host-side request management flow. Pending join requests are handled in the event management pages rather than through a notification system.”
 
-  - **Pre-load tabs/screens:** host web dashboard, host my events page, mobile discovery page, mobile profile page, backup completed/canceled
-  event pages
-  - **Avoid risky live typing:** use autofilled credentials, prepared images, predictable event titles, short search keywords
-  - **Keep one live creation only:** create only one event live, everything else pre-populated
-  - **Use one clean storyline:** host creates → user discovers → user participates → host manages → user sees result
+**Highlight:**
+- pending count decreases
+- approved participant count increases
 
-  ## Backup Plan
+---
 
-  | If this fails... | Do this instead |
-  |---|---|
-  | Event creation fails | Switch to pre-created protected event |
-  | Join request fails | Show already pending request |
-  | Approval update doesn't reflect | Refresh pre-loaded tab |
-  | Mobile filtering is slow | Use pre-filtered result screen |
-  | Time runs short | Skip cancellation live, only show canceled/completed states briefly |
+### 4:35 – 5:25 — Mobile: User joins a public event directly
+**Sevde Pekköse and Buğra Keser**
+
+**Action:**
+- Return to discovery
+- Open pre-populated public event
+- Tap **Join Event**
+- Show immediate success state
+
+**What to say:**
+“To contrast the protected flow, here we show a public event. Public events allow direct participation without host approval.”
+
+---
+
+### 5:25 – 6:35 — Mobile: Favorite event and show profile/history
+**Sevde Pekköse and Buğra Keser**
+
+**Action:**
+- Open an event detail page
+- Tap **Save / Favorite**
+- Go to profile page
+- Show:
+  - profile info
+  - favorites
+  - attended events / participation history
+
+**What to say:**
+“This demonstrates engagement and account-related features. Users can save events for later, manage their profile, and access their participation history.”
+
+---
+
+### 6:35 – 8:00 — Web: Show canceled and completed event states
+**Oğuz Özer and Mehmet Kaan Ünsel**
+
+**Action:**
+- Open a pre-created canceled event, or cancel one very quickly if reliable
+- Show status = **Canceled**
+- Open another pre-populated event with past end time
+- Show status = **Completed**
+- Briefly show that these statuses are also reflected in host event management / listing pages if visible
+
+**What to say:**
+“This demonstrates lifecycle consistency. Hosts can cancel their events, and events automatically transition to completed after their end time.”
+
+## Role Assignment (8 people)
+
+### Active Speaking Roles
+
+| # | Role | Responsibility | Person |
+|---|------|---------------|--------|
+| 1 | Moderator / Opener | Opens the demo, introduces the story, handles transitions | Cansu Er|
+| 2 | Web Driver | Performs host-side actions on web: event creation, request approval, lifecycle page display | Oğuz Özer|
+| 3 | Web-side Narrator / Business Logic Explainer | Explains protected/public logic, request management, lifecycle behavior during web actions | Mehmet Kaan Ünsel|
+| 4 | Mobile Driver | Performs discovery, request, join, favorite, profile/history actions | Sevde Pekköse|
+| 5 | Mobile-side Narrator | Explains discovery, search/filter, event details, user-side flows | Buğra Keser|
+
+### Support Roles
+
+| # | Role | Responsibility | Person |
+|---|------|---------------|--------|
+| 6 | Timekeeper | Gives silent cues, tracks presentation pacing | Utku Yiğit Demir |
+| 7 | Observer / Note Taker | Watches instructor reactions, takes notes | Mehmet Akif Yıldırım |
+| 8 | Observer / Note Taker | Watches instructor reactions, takes notes | Emine Türk|
+
+## Backup Plan
+
+| If this fails... | Do this instead |
+|---|---|
+| Event creation fails | Switch to pre-created protected event |
+| Join request fails | Show already pending request |
+| Approval update does not reflect immediately | Refresh pre-loaded tab |
+| Mobile filtering is slow | Use pre-filtered result screen |
+| Time runs short | Skip cancellation live and only show canceled/completed states briefly |
