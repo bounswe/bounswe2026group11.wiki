@@ -65,7 +65,7 @@ The team made sure that the demo preparation aligns with the course requirements
 * 
 
 ### Mehmet Kaan Ünsel
-* 
+* Contributed to the demo scenarios and the plan
 
 ### Mehmet Akif Yıldırım
 * 
