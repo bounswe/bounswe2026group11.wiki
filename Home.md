@@ -103,6 +103,7 @@ The project covers the full software development lifecycle:
 - [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-4-(11.03.2026))
 - [Database Design Meeting (18.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Database-Design-Meeting-%E2%80%90-18.03.2026)
 - [Weekly Meeting 6 (25.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-6-(25.03.2026))
+- [Weekly Meeting 7 (01.04.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-7-(01.04.2026))
 
 ---
 
@@ -131,8 +132,13 @@ The project covers the full software development lifecycle:
 * [Sequence Diagram - Participant Cancelling Attendance](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Participant-Cancelling-Attendance)
 * [Sequence Diagram -  Join Request Flow with Quota Check](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-—-Join-Request-Flow-with-Quota-Check)
 
-### Testing
-* [Test Plan and Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
+### 📋 Planning
+- [Project Plan](https://github.com/bounswe/bounswe2026group11/wiki/Project-Plan)
+- [Communication Plan](https://github.com/bounswe/bounswe2026group11/wiki/Communication-Plan)
+- [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/bounswe2026group11/wiki/Responsibility-Assignment-Matrix) 
+### 🧪 Testing
+- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)                          
+                                                                                               
 
 ### MVP Demo Plan
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan)
