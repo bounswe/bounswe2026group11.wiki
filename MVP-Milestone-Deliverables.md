@@ -24,6 +24,6 @@ Documentation regarding team organization, timelines, and task assignments.
 * [**Responsibility Assignment Matrix (RAM)**](https://github.com/bounswe/bounswe2026group11/wiki/Responsibility-Assignment-Matrix)
 
 ## D5. Pre-release Software
-
+* [**Pre-release**](https://github.com/bounswe/bounswe2026group11/releases/tag/mvp-milestone)
 
 ---
