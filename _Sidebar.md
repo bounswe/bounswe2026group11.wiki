@@ -38,6 +38,10 @@
 * [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone)
 * [Final Milestone](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone)
 
+# Requirements & Analysis
+* [Requirements](https://github.com/bounswe/bounswe2026group11/wiki/Requirements)
+* [Elicitation Questions](https://github.com/bounswe/bounswe2026group11/wiki/Elicitation-Questions)
+
 # Scenarios
 * [Scenario 1 - Discovering and Joining an Event](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event)
 * [Scenario 2 - Private Event Organization](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization)
