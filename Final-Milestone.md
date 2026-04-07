@@ -17,28 +17,23 @@ Extend the MVP into a more complete Social Event Mapper platform by adding riche
 - Enhance geospatial browsing and route-based discovery
 - Improve ranking and relevance mechanisms
 
-### 3. Strengthen Trust and Engagement
-- Add post-event feedback and rating flows
-- Introduce organizer reliability score
-- Expand user-facing interaction features such as discussions and richer event history
-
-### 4. Extend Communication Features
+### 3. Extend Communication Features
 - Add in-app, email, and app notification capabilities
 - Expand communication coverage for invitations, approvals, rejections, cancellations, and important event updates
 - Improve how users track platform activity beyond page-based request management
 
-### 5. Add Ticketing and Attendance Features
+### 4. Add Ticketing and Attendance Features
 - Introduce digital ticket generation
 - Support QR-based validation for hosts
 - Support ticket lifecycle states and attendance tracking
 
-### 6. Add Administration and Moderation
+### 5. Add Administration and Moderation
 - Add reporting workflows for inappropriate events
 - Add moderation review and moderation outcomes
 - Add category suggestion and approval mechanisms
 - Introduce administrator capabilities for platform governance
 
-### 7. Improve System Quality
+### 6. Improve System Quality
 - Strengthen reliability, scalability, and security
 - Improve auditability and concurrency handling
 - Move closer to the defined non-functional performance targets
