@@ -62,6 +62,10 @@
 * [Sequence Diagram - Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Using-a-Ticket)
 * [Sequence Diagram - Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Participant-Cancelling-Attendance)
 * [Sequence Diagram - Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-—-Join-Request-Flow-with-Quota-Check)
+# Planning
+  * [Project Plan](https://github.com/bounswe/bounswe2026group11/wiki/Project-Plan)
+  * [Communication Plan](https://github.com/bounswe/bounswe2026group11/wiki/Communication-Plan)
+  * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/bounswe2026group11/wiki/Responsibility-Assignment-Matrix)
 
 # Test Plan and Coverage
 * [Test Plan and Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
