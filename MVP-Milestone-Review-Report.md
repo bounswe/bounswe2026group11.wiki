@@ -133,18 +133,29 @@ Mobile App: [Mobile Coverage HTML Report](https://bounswe.github.io/bounswe2026g
 
 #### D6.4.3 Impact Analysis
 
-The impact analysis is based on the project’s [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage) page and the configured CI workflows.
+The impact analysis is based on the project’s [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage) page, the configured CI workflows, and the generated backend, frontend, and mobile test reports.
 
 Coverage:
 - Automated tests exist for backend, frontend, and mobile.
 - Core MVP flows are covered by a combination of automated and manual testing.
+- The backend coverage report provides line-level coverage for Go packages and shows strong coverage in several core application areas, including event validation, join request handling, participation logic, rating helpers, authentication validation, event handlers, image upload handlers, middleware, and favorite location handling.
+- The backend report also reveals lower or missing coverage in some infrastructure and bootstrap-oriented files, such as server startup, database initialization, JWT adapters, PostgreSQL repository adapters, and some wiring/configuration paths. These areas are partly covered through integration tests and manual deployment checks, but they remain candidates for improved automated coverage.
+- The mobile test suite covers utility functions, API/service logic, session management, authentication flows, event creation and detail flows, favorite events/locations, profile flows, and selected UI components.
+- The generated mobile coverage report shows 75.55% statement coverage, 59.92% branch coverage, 66.50% function coverage, and 77.12% line coverage.
 
 Bug Detection:
 1. Backend CI includes static checks, linting, unit tests, integration tests, and Docker image verification.
-2. Frontend and mobile test suites help detect regressions in auth, discovery, event detail, favorites, and participation flows.
+2. Backend tests help detect regressions in authentication, event discovery and validation, join request handling, participation, ratings, image upload, favorite locations, and HTTP handler behavior.
+3. Frontend and mobile test suites help detect regressions in auth, discovery, event detail, favorites, profile, validation, and participation flows.
+4. The mobile test execution report confirms that all mobile tests passed successfully: 29 test suites and 352 tests passed.
+5. The mobile XML report provides a machine-readable execution summary with 352 tests, 0 failures, and 0 errors.
 
 Readiness:
 - The system is ready for MVP-level review and demo of the core user journeys.
+- The backend, frontend, and mobile reports provide evidence that important business flows are covered by automated tests.
+- The passing automated test suites provide confidence that the main implemented flows behave as expected.
+- Remaining risks are mostly related to limited automated coverage for some UI edge cases, platform-specific mobile behavior, infrastructure/bootstrap code, and flows that still require manual end-to-end validation.
+
 
 
 ### D6.5 Planning and Team Process
