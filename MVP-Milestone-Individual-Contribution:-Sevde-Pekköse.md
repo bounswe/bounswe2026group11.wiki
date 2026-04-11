@@ -52,5 +52,7 @@
 
 ## Additional Information
 - Took part in non-code project artifacts including the [public event scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event), [initial use case work](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-2), and [post-event feedback sequence diagram](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Post-Event-Feedback-&-Rating).
+- Generated and published the mobile MVP test coverage and XML execution reports through GitHub Pages for the milestone review: [Mobile Coverage HTML Report](https://bounswe.github.io/bounswe2026group11/mvp-review/mobile/coverage/index.html) and [Mobile XML Test Report](https://bounswe.github.io/bounswe2026group11/mvp-review/mobile/mobile-junit.xml).
+
 - Served as the Mobile Driver in the MVP demo and was responsible for performing the mobile-side discovery, request-to-join, direct join, favorite, and profile/history actions described in the [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan).
 
