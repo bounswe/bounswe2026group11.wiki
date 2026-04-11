@@ -78,44 +78,41 @@ Requirements that appear partial or deferred beyond the MVP include:
 
 #### D6.4.1 Test plan & strategy
 
-The MVP used a layered testing strategy:
+The detailed testing strategy, coverage matrix, user acceptance criteria, and acceptance threshold are documented on the following page:
 
-- **Backend unit tests** validate business logic and HTTP-layer behavior.
-- **Backend integration tests** run against PostgreSQL using `testcontainers-go`.
-- **Frontend tests** use Vitest for web-side logic and UI behavior.
-- **Mobile tests** use Jest for service, view-model, and screen-level behavior.
-- **Manual API testing** is supported through Swagger UI.
-- **Manual UI testing** was used for the end-to-end demo flows on web and mobile.
-- **CI pipelines** run backend, frontend, and mobile checks on pull requests and on pushes to `dev` and `main`.
+- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
 
-The current repository contains:
-- 26 backend Go test files
-- 7 backend integration test files under `backend/tests_integration/`
-- 10 frontend test files
-- 29 mobile test files
+The project uses:
+- backend unit tests
+- backend integration tests with PostgreSQL and testcontainers
+- frontend unit/UI tests with Vitest
+- mobile tests with Jest
+- manual API testing through Swagger UI
+- manual UI testing for end-to-end demo flows
 
 #### D6.4.2 Test Execution Reports
 
-Backend API: `TODO - add HTML report link` | `TODO - add XML link`
+Backend API: TODO  
+Web App: TODO  
+Mobile App: TODO
 
-Web App: `TODO - add HTML report link` | `TODO - add XML link`
-
-Mobile App: `TODO - add HTML report link` | `TODO - add XML link`
+Note: The team’s test strategy and coverage matrix are documented in the Test Plan & Coverage page, but separate HTML/XML execution report links should be added here if required by the template.
 
 #### D6.4.3 Impact Analysis
 
-**Coverage:**
+The impact analysis is based on the project’s [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage) page and the configured CI workflows.
 
-Automated test coverage exists across backend, web, and mobile, and CI workflows are configured for all three surfaces. However, a consolidated numeric coverage percentage is not currently published in the repository, and the expected HTML/XML report artifacts are not yet linked.
+Coverage:
+- Automated tests exist for backend, frontend, and mobile.
+- Core MVP flows are covered by a combination of automated and manual testing.
 
-**Bug Detection:**
+Bug Detection:
+1. Backend CI includes static checks, linting, unit tests, integration tests, and Docker image verification.
+2. Frontend and mobile test suites help detect regressions in auth, discovery, event detail, favorites, and participation flows.
 
-1. Backend CI combines build checks, `go vet`, linting, unit tests, integration tests, and Docker image verification, which helps catch API, schema, and deployment regressions early.
-2. Frontend and mobile test suites cover core flows such as discovery, event detail, favorites, auth services, and view-model logic, helping detect UI and integration regressions before release.
+Readiness:
+- The system is ready for MVP-level review and demo of the core user journeys.
 
-**Readiness:**
-
-The project appears ready for an **MVP-level review and demo** of the core user journeys. The main remaining risks are incomplete or partial advanced features, lack of published test report artifacts, and requirement-document drift that should be resolved before the next milestone.
 
 ### D6.5 Planning and Team Process
 
