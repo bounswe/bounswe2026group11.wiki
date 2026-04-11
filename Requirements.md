@@ -171,7 +171,6 @@ Possible ticket statuses:
 
 * **2.4.1** Users shall be able to add up to **5 custom tags**.
 * **2.4.2** Users shall be able to mark tags as favorite for faster event discovery.
-* **2.4.1** Users shall be able create custom tags.
 
 # 3. Privacy & Access Control
 
