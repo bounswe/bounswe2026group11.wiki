@@ -206,5 +206,6 @@ The main improvement areas are:
 |---|---|---|
 | Buğra Keser | Mobile | [MVP Milestone Individual Contribution: Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Individual-Contribution:-Bu%C4%9Fra-Keser) |
 | Sevde Pekköse | Mobile | [MVP Milestone Individual Contribution: Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Individual-Contribution:-Sevde-Pekköse) |
+| Oğuz Özer | Frontend | [MVP Milestone Individual Contribution: Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Individual-Contribution:-O%C4%9Fuz-%C3%96zer) |
 
 
