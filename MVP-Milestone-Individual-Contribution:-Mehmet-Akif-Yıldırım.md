@@ -1,4 +1,4 @@
-## Mehmet Akif Yıldırım (Backend & Web Frontend)
+## Mehmet Akif Yıldırım (Backend)
 
 ### Responsibilities
 
