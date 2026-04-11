@@ -120,7 +120,8 @@ The project uses:
 Backend API: [Backend Coverage HTML Report](https://bounswe.github.io/bounswe2026group11/backend-coverage.html)
 
 Web App: TODO  
-Mobile App: TODO
+Mobile App: [Mobile Coverage HTML Report](https://bounswe.github.io/bounswe2026group11/mvp-review/mobile/coverage/index.html) | [XML](https://bounswe.github.io/bounswe2026group11/mvp-review/mobile/mobile-junit.xml)
+
 
 #### D6.4.3 Impact Analysis
 
