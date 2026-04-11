@@ -45,6 +45,12 @@
 - [PR #395](https://github.com/bounswe/bounswe2026group11/pull/395): Fixed tab navigation stacking and prevented redundant reloads when reselecting the current tab.
 - [PR #400](https://github.com/bounswe/bounswe2026group11/pull/400): Added favorite locations as selectable options in the location choosing flow and finalized that UX path.
 
+## Tests
+- Registration OTP flow and step transitions - [useRegisterViewModel.test.tsx](https://github.com/bounswe/bounswe2026group11/blob/main/mobile/src/viewmodels/auth/useRegisterViewModel.test.tsx)
+- My Events loading, filtering, and error handling - [useMyEventsViewModel.test.tsx](https://github.com/bounswe/bounswe2026group11/blob/main/mobile/src/viewmodels/event/useMyEventsViewModel.test.tsx)
+- Favorite locations CRUD, validation, and search debounce - [useFavoriteLocationsViewModel.test.tsx](https://github.com/bounswe/bounswe2026group11/blob/main/mobile/src/viewmodels/favorites/useFavoriteLocationsViewModel.test.tsx)
+- Create-event validation and image-upload related behavior - [useCreateEventViewModel.test.tsx](https://github.com/bounswe/bounswe2026group11/blob/main/mobile/src/viewmodels/event/useCreateEventViewModel.test.tsx)
+
 ## Additional Information
 - Contributed actively to design choices, feature scoping, and review discussions beyond implementation work.
 - Took part in non-code project artifacts including the [private event scenario](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization), [initial use case work](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-Scenario-1), and [private event creation sequence diagram](https://github.com/bounswe/bounswe2026group11/wiki/Sequence-Diagram-%E2%80%90-Private-Event-Creation).
