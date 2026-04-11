@@ -46,6 +46,7 @@ TODO:
 | D4. Management & Planning | Complete | [Project Plan](https://github.com/bounswe/bounswe2026group11/wiki/Project-Plan), [Communication Plan](https://github.com/bounswe/bounswe2026group11/wiki/Communication-Plan), [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group11/wiki/Responsibility-Assignment-Matrix) |
 | D5. Pre-release Software | Complete | [Pre-release / MVP milestone](https://github.com/bounswe/bounswe2026group11/releases/tag/mvp-milestone) |
 | D6. Milestone Review | Draft | This page |
+| D7. Individual Contributions | Draft | This page |
 
 #### Reflection
 
@@ -148,3 +149,11 @@ The main improvement areas are:
 - [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan)
 - [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
 - [MVP Milestone Deliverables](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Deliverables)
+
+## D7. Individual Contributions
+
+| Team Member | Subgroup | Individual Contribution Page |
+|---|---|---|
+| Buğra Keser | Mobile | [MVP Milestone Individual Contribution: Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Individual-Contribution:-Bu%C4%9Fra-Keser) |
+
+
