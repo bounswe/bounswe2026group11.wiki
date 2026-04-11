@@ -70,19 +70,228 @@ Our main reflection is that the most valuable feedback was the feedback that red
 
 ### D6.2 Deliverables
 
-| Deliverable | Status | Evidence |
-|---|---|---|
-| D1. Software Requirements Specification | Complete | [Requirements](https://github.com/bounswe/bounswe2026group11/wiki/Requirements) |
-| D2. Software Design (UML) | Complete | [Class Diagrams](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagrams), [Sequence Diagrams](https://github.com/bounswe/bounswe2026group11/wiki/All-Sequence-Diagrams), [Use Case Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Final)) |
-| D3. Scenarios and Mockups | Complete | [Scenario 1](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-1-%E2%80%90-Discovering-and-Joining-an-Event), [Scenario 2](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-2-%E2%80%90-Private-Event-Organization), [Scenario 3](https://github.com/bounswe/bounswe2026group11/wiki/Scenario-3-%E2%80%90-Athletics-Community-Organizes-a-Walking-Event) |
-| D4. Management & Planning | Complete | [Project Plan](https://github.com/bounswe/bounswe2026group11/wiki/Project-Plan), [Communication Plan](https://github.com/bounswe/bounswe2026group11/wiki/Communication-Plan), [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group11/wiki/Responsibility-Assignment-Matrix) |
-| D5. Pre-release Software | Complete | [Pre-release / MVP milestone](https://github.com/bounswe/bounswe2026group11/releases/tag/mvp-milestone) |
-| D6. Milestone Review | Draft | This page |
-| D7. Individual Contributions | Draft | This page |
+#### Deliverable Status
 
-#### Reflection
+Completed means the feature is implemented, tested, documented, and deployed. In Progress means partially implemented or not yet consistent across all surfaces. Not Started means planned for the Final Milestone with no implementation begun.
 
-The main milestone deliverables are present and already linked from the wiki. The biggest remaining gap is not the existence of artifacts, but the lack of some review-specific evidence such as milestone feedback notes and machine-readable test report links.
+| Feature Area | Status |
+|---|---|
+| User registration and authentication (email OTP, login, forgot-password, token rotation) | Completed |
+| Profile management (view, edit, avatar) | Completed |
+| Participation history (hosted, upcoming, completed, canceled events) | Completed |
+| Event creation with image upload, tags, and participation constraints | Completed |
+| Event cancellation and lifecycle status tracking (Active, Completed, Canceled) | Completed |
+| Proximity-based event discovery with keyword search and filtering | Completed |
+| Public event direct join and protected event join-request flow | Completed |
+| Host join-request management (view, approve, reject) | Completed |
+| Post-event ratings (participants rate events; hosts rate participants; host score visible) | Completed |
+| Event favorites and favorite locations | Completed |
+| CI/CD workflows, Docker deployment, release packaging, and OpenAPI documentation | Completed |
+| Event editing, versioning, reconfirmation flows, and meeting point support | In Progress |
+| Private events and invitation-based participation | Not Started |
+| Map-based discovery, route-based events, and mini maps in event detail | Not Started |
+| Discovery filtering by age and gender eligibility | Not Started |
+| In-app, email, and push notifications | Not Started |
+| Digital ticketing with QR-based host validation | Not Started |
+| Event reporting, moderation review, and admin panel | Not Started |
+| Discussion section, post-event comments, and join-request file attachments | Not Started |
+| Dark mode, bilingual Turkish/English support, and Sentry error monitoring | Not Started |
+
+---
+
+#### Evaluation and Reflection
+
+All MVP feature deliverables are completed and the team enters the Final Milestone with a working, deployed baseline. Every Final Milestone item is a net-new extension, not a catch-up. The hardest cross-layer work — auth plumbing, CI, deployment, location-based search — is already in place.
+
+Two MVP decisions create forward-looking obligations. The list-first discovery approach means the Final Milestone must deliver a credible map view; the backend proximity queries are already compatible with a map client, so the effort is concentrated on the frontend and mobile layers. The page-based request tracking means notifications must be introduced in the Final Milestone to avoid users having to poll for status changes — this should be planned early given its cross-cutting scope.
+
+Additionally, three customer requests from the MVP demo (file attachments on join requests, age/gender eligibility filtering in discovery, privacy-level helper text on the create-event screen) were not in the original Final Milestone plan and need to be incorporated.
+
+---
+
+#### UX Design
+
+Key domain-driven design decisions made during the MVP:
+
+**Privacy-aware join interaction.** The join call-to-action changes based on event type: "Join" for public events, "Request to Join" for protected events. Pending, approved, and rejected request states are visible to the participant, and hosts see a dedicated approval queue. This makes the access control model legible without documentation.
+
+**Location as a first-class primitive.** Discovery is proximity-first — every query is anchored to a coordinate and radius. Favorite locations (up to 3 per user) let users set named anchors such as "Home" or "Work" as their search center, reducing repetitive input. This reflects that social events are inherently local.
+
+**Native date and time pickers on event creation.** The create-event form uses the platform's native date and time pickers rather than custom components. This keeps the interaction familiar and avoids reinventing time input in a domain where precise scheduling matters.
+
+**No QR scanning on web.** QR-based ticket validation is planned for the Final Milestone on mobile only. Implementing a camera-based QR scanner in a web browser is poor UX and unnecessary when mobile devices are the natural tool for in-person validation at events.
+
+**Event lifecycle visibility.** Completed and canceled events remain visible with a clear status indicator rather than disappearing. This supports participation history and was directly requested by stakeholders so participants can understand the full arc of events they were involved in.
+
+**Trust signals surfaced at discovery depth.** Host score, participant count, and favorite count are returned with discovery results — not only on the event detail page. Users can evaluate event quality at the moment of browsing without navigating further.
+
+
+---
+
+#### API Documentation
+
+The API is documented using OpenAPI 3.1 specifications organized by domain area.
+
+**OpenAPI specification files:**
+
+| Domain | File |
+|---|---|
+| Authentication | [`docs/openapi/auth.yaml`](https://github.com/bounswe/bounswe2026group11/blob/main/docs/openapi/auth.yaml) |
+| Events | [`docs/openapi/event.yaml`](https://github.com/bounswe/bounswe2026group11/blob/main/docs/openapi/event.yaml) |
+| Profile | [`docs/openapi/profile.yaml`](https://github.com/bounswe/bounswe2026group11/blob/main/docs/openapi/profile.yaml) |
+| Favorite Locations | [`docs/openapi/favorite_location.yaml`](https://github.com/bounswe/bounswe2026group11/blob/main/docs/openapi/favorite_location.yaml) |
+| Categories | [`docs/openapi/category.yaml`](https://github.com/bounswe/bounswe2026group11/blob/main/docs/openapi/category.yaml) |
+
+---
+
+**Example 1 — Registration flow**
+
+Step 1: Request an email OTP.
+
+```
+POST /api/auth/register/email/request-otp
+Content-Type: application/json
+
+{ "email": "user@example.com" }
+```
+
+Response `202 Accepted`:
+```json
+{
+  "status": "accepted",
+  "message": "If the email can be registered, an OTP has been sent."
+}
+```
+
+Step 2: Verify the OTP and create the account.
+
+```
+POST /api/auth/register/email/verify
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "otp": "482951",
+  "username": "trailrunner42",
+  "password": "StrongPassword123"
+}
+```
+
+Response `200 OK`:
+```json
+{
+  "access_token": "<jwt>",
+  "refresh_token": "<opaque>",
+  "user": {
+    "id": "2df86e13-2d2b-4dca-8d60-f6d9f8d6bb1d",
+    "username": "trailrunner42"
+  }
+}
+```
+
+---
+
+**Example 2 — Event discovery (proximity search)**
+
+```
+GET /api/events?lat=41.0082&lon=28.9784&radius_km=10&category_id=7&sort_by=DISTANCE&limit=20
+Authorization: Bearer <access_token>
+```
+
+Response `200 OK` (excerpt):
+```json
+{
+  "items": [
+    {
+      "id": "5f81d6de-8cb4-4639-8f60-7c9f55456121",
+      "title": "Istanbul Trail Run",
+      "privacy_level": "PROTECTED",
+      "status": "ACTIVE",
+      "start_time": "2026-05-01T08:00:00+03:00",
+      "approved_participant_count": 12,
+      "favorite_count": 8,
+      "distance_km": 4.2,
+      "is_favorited": false,
+      "category": { "id": 7, "name": "Outdoors" },
+      "host": {
+        "username": "host_user",
+        "display_name": "Host User",
+        "host_score": { "final_score": 4.18, "hosted_event_rating_count": 9 }
+      },
+      "location": {
+        "type": "POINT",
+        "address": "Belgrad Forest, Istanbul",
+        "point": { "lat": 41.1722, "lon": 28.9744 }
+      }
+    }
+  ],
+  "page_info": {
+    "next_cursor": "eyJpZCI6IjVmODFkNmRlIn0",
+    "has_next_page": true
+  }
+}
+```
+
+---
+
+**Example 3 — Submit a join request (protected event)**
+
+```
+POST /api/events/5f81d6de-8cb4-4639-8f60-7c9f55456121/join-request
+Authorization: Bearer <access_token>
+Content-Type: application/json
+
+{ "message": "I have trail shoes and run weekly." }
+```
+
+Response `201 Created`:
+```json
+{
+  "id": "a1b2c3d4-...",
+  "status": "PENDING",
+  "created_at": "2026-04-11T10:30:00+03:00"
+}
+```
+
+Host approves the request:
+
+```
+POST /api/events/5f81d6de-8cb4-4639-8f60-7c9f55456121/join-requests/a1b2c3d4-.../approve
+Authorization: Bearer <host_access_token>
+```
+
+Response `200 OK`:
+```json
+{ "status": "APPROVED" }
+```
+
+---
+
+**Example 4 — Save a favorite location**
+
+```
+POST /api/me/favorite-locations
+Authorization: Bearer <access_token>
+Content-Type: application/json
+
+{
+  "name": "Home",
+  "address": "Kadıköy, Istanbul",
+  "lat": 40.9917,
+  "lon": 29.0277
+}
+```
+
+Response `201 Created`:
+```json
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "name": "Home",
+  "address": "Kadıköy, Istanbul",
+  "lat": 40.9917,
+  "lon": 29.0277
+}
+```
 
 ### D6.3 Requirements
 
