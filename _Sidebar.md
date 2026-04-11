@@ -36,6 +36,7 @@
 
 # Milestones
 * [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone)
+* [MVP Milestone Review Report](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Review-Report)
 * [Final Milestone](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone)
 
 # Requirements & Analysis
