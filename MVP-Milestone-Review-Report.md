@@ -2,39 +2,63 @@
 
 ### D6.1 Project Status
 
-#### Summary and decisions
+#### Summary and milestone alignment
 
-The milestone reviewed here is the **MVP delivery completed at April 7, 2026**. The team delivered a usable first version of **Social Event Mapper** across backend, web, and mobile.
+The milestone under review is the **MVP target delivery dated April 7, 2026**. As defined in the [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone) page, the goal was to deliver a usable first version of **Social Event Mapper** centered on registration, event creation, discovery, participation, and host-side management. Based on the implemented backend, web, and mobile flows, together with the [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan), we consider the MVP milestone goals to have been achieved within the finalized MVP scope.
 
-The MVP focused on the core end-to-end journey:
-- authentication and session management
+The delivered MVP provides a coherent end-to-end journey across all three layers:
+- authentication, session handling, and profile setup
 - profile management and participation history
-- event creation and cancellation
-- event discovery with search and filtering
-- public and protected participation flows
-- favorites and favorite locations
-- deployment, CI/CD, and OpenAPI documentation
+- event creation, host management, and event cancellation
+- list-based event discovery with search and filtering
+- public join flow and protected join-request approval flow
+- favorites, favorite locations, and event metrics
+- deployment support, CI/CD workflows, release packaging, and OpenAPI documentation
 
-The main scope decisions for the MVP were:
-- prioritize a coherent cross-platform core flow over advanced features
-- use **web** primarily for host-side management and event creation
-- use **mobile** primarily for discovery, participation, favorites, and profile/history flows
-- keep request handling page-based for MVP instead of building a full notification center
-- defer or keep partial advanced features such as ticketing, moderation, discussion, rich notifications, and map-first discovery
+The alignment between the milestone goals and the implemented MVP can be summarized as follows:
 
-#### Summary of feedback and reflections
+| MVP goal defined in the milestone | Status | How it was achieved |
+|---|---|---|
+| Deliver a usable first version of the platform | Completed | A working full-stack baseline was produced across backend, web, and mobile, and organized into a demoable story |
+| Support user access and account setup | Completed | Registration/login, session handling, forgot-password flow, and profile management are implemented |
+| Support host-side event creation and management | Completed | Hosts can create events, monitor their own events, review requests, and cancel events |
+| Support event discovery and filtering | Completed | Users can browse events in list view, search by keyword, and filter by category, location, radius, and time |
+| Support participation flows based on privacy rules | Completed | Public events allow direct joining, while protected events require a host-approved join request |
+| Support engagement and continuity features | Completed | Favorites, favorite locations, profile/history pages, and event metrics are available in the MVP |
+| Keep the product reviewable and deployable | Completed | The project includes release artifacts, CI workflows, deployment automation, and a dedicated MVP demo plan |
 
-The milestone artifacts suggest that the team achieved a stable and demoable MVP with a clear story across all three surfaces. The project also shows good process maturity through the presence of planning pages, weekly meeting notes, RAM, CI pipelines, deployment workflows, and an MVP demo plan.
+#### Development decisions and scope changes
 
-The strongest aspects of the milestone appear to be:
-- a working full-stack baseline instead of isolated prototypes
-- clear separation of responsibilities across backend, web, mobile, and DevOps
-- documented process and milestone artifacts on the wiki
-- release and deployment support through GitHub Actions
+While the milestone goals were achieved, several important development decisions were made to keep the MVP focused and deliverable:
 
-TODO:
-- Add the actual feedback received from the instructor, customer, or lab review.
-- Add a short reflection on what the team would improve before the next milestone.
+- We prioritized a **coherent, testable end-to-end core flow** over breadth. Instead of trying to implement every long-term feature, the MVP concentrated on the shortest path from account access to discovery, participation, and host management.
+- We intentionally split platform responsibilities: **web** was used mainly for host-side tasks such as event creation and request management, while **mobile** focused on discovery, joining, favorites, and profile/history flows. This decision also matches the [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan).
+- Although early customer feedback emphasized both **list view and map view**, the team adopted a **list-first discovery strategy** for the MVP. This preserved the core discovery value while reducing implementation and demo risk.
+- The MVP implemented **public** and **protected** participation flows as the primary privacy model for this milestone, while invitation-heavy **private-event** flows were intentionally left for later work.
+- Request tracking was kept **page-based** in host and participant views instead of building a full real-time notification center during the MVP.
+- The team also refined some technical details during development, such as using an **email OTP flow** for MVP registration and recovery, and keeping the create-event flow centered on reliable point-based location input even though route-based events remain part of the broader product direction.
+- Advanced features such as discussion/comments, moderation/reporting, rich notifications, full event version history, and reconfirmation logic were treated as **post-MVP extensions** rather than blockers for the first usable release.
+
+These decisions did not reduce the milestone's main value; rather, they made it possible to satisfy the actual MVP objective stated in the milestone page: delivering a usable and reviewable first version of the product.
+
+#### Customer feedback, elicitation impact, and reflections
+
+Customer and stakeholder conversations had a direct effect on both the MVP scope and the wording of the requirements. The most helpful elicitation questions were the ones that clarified **behavior and priority**, not just desirable features:
+
+- **Question 12 ("How should users discover events?")** was especially important because it clarified that discovery should ultimately support both list and map views. This directly shaped the product direction and led to the MVP decision to start with a stable list/search/filter flow first.
+- **Question 14 ("How should the system handle event updates or cancellations?")** was highly influential because it turned event lifecycle into a concrete requirement set. The answers led to explicit status handling, visibility of canceled events, and later lifecycle-oriented requirements such as versioning and reconfirmation.
+- **Question 15 ("What should be the minimum features of the first version?")** was the key scope-setting question. It helped separate must-have MVP flows from valuable but non-essential ideas.
+- **Questions 7, 9, and 10** were also important because they transformed event pages from simple listings into richer domain objects with visible metrics, optional constraints, and clearer participation expectations.
+
+Several stakeholder responses directly transformed the requirements and our implementation priorities:
+
+- The customer's request for **three privacy tiers** and a **pending-request approval mechanism** shaped the privacy and participation model. For the MVP, this became a concrete focus on **public** and **protected** flows.
+- The request that canceled events should **remain visible with a clear status** transformed the lifecycle model and reinforced the use of `Active`, `Completed`, and `Canceled` states.
+- Feedback that participant counts and save counts should be visible made **event metrics**, **favorites**, and **history-based trust signals** part of the MVP story rather than optional polish.
+- Stakeholder feedback on **Google Maps navigation**, **discussion/comments**, **custom tags**, **category suggestions**, **event reporting**, and **moderation** expanded and clarified the requirements set, even where some of these items were consciously deferred beyond the MVP.
+- Feedback about requirement wording and consistency also helped improve the quality of the requirements document itself, not only the feature list.
+
+Our main reflection is that the most valuable feedback was the feedback that reduced ambiguity. It helped the team convert a broad product idea into a smaller but complete first release. In hindsight, the team could have documented some scope reductions even earlier and linked each major feedback item more explicitly to the corresponding requirement update; however, the milestone as a whole shows that the team was able to absorb feedback, make pragmatic scope decisions, and still deliver all core MVP goals promised in the [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone) page.
 
 ### D6.2 Deliverables
 
