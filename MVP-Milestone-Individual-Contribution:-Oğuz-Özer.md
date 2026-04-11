@@ -16,23 +16,11 @@
 - Built the full event lifecycle on the web: create event (with location picker, image upload, tags, and constraints), event discovery with search/filters/pagination, event detail with privacy-aware actions, My Events with hosted/upcoming/active/past tabs, and host cancel flow.
 - Implemented the three participation flows on the web: public direct join, protected join-request submission, and host-side join request approval/rejection.
 - Implemented the Favorites page (events + locations tab), favorite toggle on event detail, and event expiry warning banner (53–60 days).
-- Built the profile system: view profile, edit profile with avatar upload, default location editing, and participation history.
+- Improved the profile system: default location editing, and participation history.
 - Designed and implemented the split-screen landing page with interactive mouse-reactive dot-grid background animation.
 - Made the entire web frontend responsive across mobile viewports with a slide-in sidebar, floating action button, and fluid layouts on every page.
 - Set up the frontend vitest coverage pipeline with a single-file HTML report published to GitHub Pages alongside the backend coverage report.
 - Contributed to requirements refinement, scenario preparation, sequence diagram work, and wiki documentation.
-
-## Significant Issues (Top 3 per category)
-
-### Code-Related
-- [Issue #307](https://github.com/bounswe/bounswe2026group11/issues/307): Designed and implemented the split-screen landing page with left-side hero imagery and right-side auth entry points, plus an interactive mouse-reactive dot-grid canvas animation. Related merged work: [PR #308](https://github.com/bounswe/bounswe2026group11/pull/308).
-- [Issue #374](https://github.com/bounswe/bounswe2026group11/issues/374): Made the entire web frontend mobile-responsive, including a right-side slide-in sidebar, a floating action button for event creation, and fluid layouts across every page. Required diagnosing and fixing several CSS stacking-context and horizontal overflow bugs. Related merged work: [PR #375](https://github.com/bounswe/bounswe2026group11/pull/375).
-- [Issue #385](https://github.com/bounswe/bounswe2026group11/issues/385): Added a Favorite Locations tab to the Favorites page with Nominatim-powered address search, debounced suggestions, and a 3-location limit — integrated with the backend `/me/favorite-locations` endpoints. Related merged work: [PR #386](https://github.com/bounswe/bounswe2026group11/pull/386).
-
-### Non-Code-Related
-- [Issue #287](https://github.com/bounswe/bounswe2026group11/issues/287): Created the MVP Demo Plan wiki page and wired it into the home page and sidebar to help the team coordinate the demo presentation.
-- [Issue #81](https://github.com/bounswe/bounswe2026group11/issues/81): Created the "Sequence Diagrams" wiki section and added navigation links to the sidebar and homepage so team members could find the design artifacts.
-- [Issue #80](https://github.com/bounswe/bounswe2026group11/issues/80): Produced the sequence diagram for the protected event host approval flow as part of the system design work.
 
 ## Pull Requests
 - [PR #221](https://github.com/bounswe/bounswe2026group11/pull/221): Implemented the web login and signup flow with email OTP verification.
