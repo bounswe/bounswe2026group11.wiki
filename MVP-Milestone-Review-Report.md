@@ -97,8 +97,6 @@ Backend API: [Backend Coverage HTML Report](https://bounswe.github.io/bounswe202
 Web App: TODO  
 Mobile App: TODO
 
-Note: The team’s test strategy and coverage matrix are documented in the Test Plan & Coverage page, but separate HTML/XML execution report links should be added here if required by the template.
-
 #### D6.4.3 Impact Analysis
 
 The impact analysis is based on the project’s [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage) page and the configured CI workflows.
