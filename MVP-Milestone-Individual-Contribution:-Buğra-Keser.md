@@ -45,7 +45,7 @@
 - [PR #395](https://github.com/bounswe/bounswe2026group11/pull/395): Fixed tab navigation stacking and prevented redundant reloads when reselecting the current tab.
 - [PR #400](https://github.com/bounswe/bounswe2026group11/pull/400): Added favorite locations as selectable options in the location choosing flow and finalized that UX path.
 
-## Tests
+### Tests
 - Registration OTP flow and step transitions - [useRegisterViewModel.test.tsx](https://github.com/bounswe/bounswe2026group11/blob/main/mobile/src/viewmodels/auth/useRegisterViewModel.test.tsx)
 - My Events loading, filtering, and error handling - [useMyEventsViewModel.test.tsx](https://github.com/bounswe/bounswe2026group11/blob/main/mobile/src/viewmodels/event/useMyEventsViewModel.test.tsx)
 - Favorite locations CRUD, validation, and search debounce - [useFavoriteLocationsViewModel.test.tsx](https://github.com/bounswe/bounswe2026group11/blob/main/mobile/src/viewmodels/favorites/useFavoriteLocationsViewModel.test.tsx)
