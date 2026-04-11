@@ -38,27 +38,31 @@
 
 #### Code-Related
 
-**[Issue #291](https://github.com/bounswe/bounswe2026group11/issues/291): feat(backend): manual event completion endpoint for open-ended events**
-Implemented the `PATCH /events/:id/complete` endpoint allowing hosts to manually close open-ended events. Related merged work: [PR #316](https://github.com/bounswe/bounswe2026group11/pull/316).
+**[Issue #145](https://github.com/bounswe/bounswe2026group11/issues/145): feat(backend): implement create-event API**
 
-**[Issue #270](https://github.com/bounswe/bounswe2026group11/issues/270): [backend] fix events remaining ACTIVE after end_time has passed**
-Fixed a critical bug where events were not transitioning out of the ACTIVE state after their `end_time`. Implemented a background job to handle this expiry. Related merged work: [PR #272](https://github.com/bounswe/bounswe2026group11/pull/272).
+Implemented the core event creation API, enabling users to create events with all required attributes. This feature serves as a fundamental component of the MVP. Related merged work: [PR #316](https://github.com/bounswe/bounswe2026group11/pull/316).
 
-**[Issue #322](https://github.com/bounswe/bounswe2026group11/issues/322): [backend] allow public event discovery and details**
+**[Issue #199](https://github.com/bounswe/bounswe2026group11/issues/199): feat(backend): implement cancel-event endpoint**
+
+Implemented the cancel-event endpoint, allowing hosts to cancel events and ensuring proper handling of event lifecycle transitions. Related merged work: [PR #272](https://github.com/bounswe/bounswe2026group11/pull/272).
+
+**[Issue #322](https://github.com/bounswe/bounswe2026group11/issues/322): feat(backend): enable public event discovery and details access**
+
 Implemented public event discovery so unauthenticated users could browse events, an essential MVP requirement. Related merged work: [PR #330](https://github.com/bounswe/bounswe2026group11/pull/330).
 
 #### Non-Code-Related
 
-**[Issue #85](https://github.com/bounswe/bounswe2026group11/issues/85): Sequence Diagram for Join Request Flow with Quota Check**
-Created the sequence diagram covering the join request flow including quota validation logic.
+**[Issue #103](https://github.com/bounswe/bounswe2026group11/issues/103): docs: create implementation plan (MVP + final milestone)**
 
-**[Issue #72](https://github.com/bounswe/bounswe2026group11/issues/72): Identify elementary classes and define their attributes and methods**
-Contributed to class diagram creation by identifying core domain classes and defining their attributes and methods.
+Contributed to creating the implementation plan covering both MVP and final milestone phases.
 
-**[Issue #381](https://github.com/bounswe/bounswe2026group11/issues/381): docs: Create Project Plan for Deliverable D4**
+**[Issue #160](https://github.com/bounswe/bounswe2026group11/issues/160): docs: define test plan and test coverage**
+
+Contributed to defining the test plan and coverage strategy for the project.
+
+**[Issue #381](https://github.com/bounswe/bounswe2026group11/issues/381): docs: prepare project plan for MVP deliverable D4**
+
 Contributed to creating the project plan documentation as part of the MVP milestone deliverables.
-
----
 
 ### Pull Requests
 
