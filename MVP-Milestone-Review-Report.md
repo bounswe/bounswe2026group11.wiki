@@ -92,7 +92,8 @@ The project uses:
 
 #### D6.4.2 Test Execution Reports
 
-Backend API: TODO  
+Backend API: [Backend Coverage HTML Report](https://bounswe.github.io/bounswe2026group11/backend-coverage.html)
+
 Web App: TODO  
 Mobile App: TODO
 
