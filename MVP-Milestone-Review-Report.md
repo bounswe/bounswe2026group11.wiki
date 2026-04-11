@@ -418,3 +418,4 @@ The main improvement areas are:
 | Cansu Er | Mobile | [MVP Milestone Individual Contribution: Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Individual-Contribution:-Cansu-Er)|
 | Emine Türk | Frontend | [MVP Milestone Individual Contribution: Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Individual-Contribution:-Emine-T%C3%BCrk)|
 | Utku Yiğit Demir | Backend | [MVP Milestone Individual Contribution: Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Individual-Contribution:-Utku-Yi%C4%9Fit-Demir)|
+| Mehmet Kaan Ünsel | Backend & DevOps | [MVP Milestone Individual Contribution: Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone-Individual-Contribution:-Mehmet-Kaan-%C3%9Cnsel) |
