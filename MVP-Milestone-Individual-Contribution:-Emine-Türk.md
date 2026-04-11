@@ -18,11 +18,11 @@
 - Created foundational interactive component stubs during the initial architecture phase of the project structure.
 
 **Pull Requests**
-- **PR #228** (Issue #223): Implemented the forgot password flow connecting the UI with backend recovery endpoints.
-- **PR #239** (Issue #168): Implemented the profile editing flow for user personal details management.
-- **PR #282** (Issue #189): Implemented restricted access (403) and fallback (404) state pages, alongside updating global routing structures.
-- **PR #378** (and related refactor): Added the Leave Event action to the MVP and later refactored the UI to move the action button from the My Events list to the dedicated Event Detail page.
-- **PR #108**: Added foundational stub components to the frontend application layout.
+- **[PR #228](https://github.com/bounswe/bounswe2026group11/pull/228)** ([Issue #223](https://github.com/bounswe/bounswe2026group11/issues/223)): Implemented the forgot password flow connecting the UI with backend recovery endpoints.
+- **[PR #239](https://github.com/bounswe/bounswe2026group11/pull/239)** ([Issue #168](https://github.com/bounswe/bounswe2026group11/issues/168)): Implemented the profile editing flow for user personal details management.
+- **[PR #282](https://github.com/bounswe/bounswe2026group11/pull/282)** ([Issue #189](https://github.com/bounswe/bounswe2026group11/issues/189)): Implemented restricted access (403) and fallback (404) state pages, alongside updating global routing structures.
+- **[PR #378](https://github.com/bounswe/bounswe2026group11/pull/378)** (and related refactoring PRs): Added the Leave Event action to the MVP and later refactored the UI to move the action button from the My Events list to the dedicated Event Detail page.
+- **[PR #108](https://github.com/bounswe/bounswe2026group11/pull/108)**: Added foundational stub components to the frontend application layout.
 
 **Tests**
 - Verified routing behavior, guarded routes, and edge cases for Fallback (404) and Restricted Access (403) pages.
