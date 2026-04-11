@@ -58,7 +58,15 @@ Several stakeholder responses directly transformed the requirements and our impl
 - Stakeholder feedback on **Google Maps navigation**, **discussion/comments**, **custom tags**, **category suggestions**, **event reporting**, and **moderation** expanded and clarified the requirements set, even where some of these items were consciously deferred beyond the MVP.
 - Feedback about requirement wording and consistency also helped improve the quality of the requirements document itself, not only the feature list.
 
-Our main reflection is that the most valuable feedback was the feedback that reduced ambiguity. It helped the team convert a broad product idea into a smaller but complete first release. In hindsight, the team could have documented some scope reductions even earlier and linked each major feedback item more explicitly to the corresponding requirement update; however, the milestone as a whole shows that the team was able to absorb feedback, make pragmatic scope decisions, and still deliver all core MVP goals promised in the [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone) page.
+In addition to the earlier elicitation meetings, the MVP demo also produced concrete feedback for the next milestone:
+
+- The customer requested **file attachment support for join requests**, especially image or PDF upload, so that users can provide evidence for event-specific constraints.
+- The customer requested that **discovery results should respect age and gender restrictions more strictly**, so users should be shown events they are eligible for and ineligible events should be filtered out.
+- The customer requested a short **privacy-level explanation on the create-event screen** so that hosts can better understand the difference between public, protected, and private visibility/participation models before publishing an event.
+
+These items do not block the MVP story we demonstrated, but they are valuable usability and domain-fit improvements. They were recorded as actionable feedback and will be addressed as part of the **Final Milestone** scope.
+
+Our main reflection is that the most valuable feedback was the feedback that reduced ambiguity and revealed where the current MVP could better match real usage. It helped the team convert a broad product idea into a smaller but complete first release, while also identifying the highest-value refinements for the next iteration. In hindsight, the team could have documented some scope reductions even earlier and linked each major feedback item more explicitly to the corresponding requirement update; however, the milestone as a whole shows that the team was able to absorb feedback, make pragmatic scope decisions, and still deliver all core MVP goals promised in the [MVP Milestone](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Milestone) page.
 
 ### D6.2 Deliverables
 
