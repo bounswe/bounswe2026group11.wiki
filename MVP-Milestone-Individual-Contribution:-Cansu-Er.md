@@ -58,6 +58,11 @@
 
 - [**#277**](https://github.com/bounswe/bounswe2026group11/pull/277): **fix(mobile): validate date and time ranges to reject impossible values** — Added `validateDateFormat` and `validateTimeFormat` helpers with explicit range checks to prevent silent normalization of invalid inputs like `35.21.2030` or `28:00`. Closes [#220](https://github.com/bounswe/bounswe2026group11/issues/220).
 
+- [**#276**](https://github.com/bounswe/bounswe2026group11/pull/276) *(closed)*: **fix(mobile): Fix missing validation for invalid date input in event form** — An earlier attempt at fixing date validation. Closed in favor of the revised and more comprehensive approach in [#277](https://github.com/bounswe/bounswe2026group11/pull/277), which also covers time validation and impossible calendar dates.
+
+- [**#295**](https://github.com/bounswe/bounswe2026group11/pull/295) *(closed)*: **feat(mobile): add native date and time pickers to Create Event form** — An initial PR to introduce native platform pickers for date and time in the Create Event form. Closed in favor of a revised approach where picker integration was incorporated more holistically alongside the rest of the form improvements.
+
+- [**#410**](https://github.com/bounswe/bounswe2026group11/pull/410) *(closed)*: **feat(mobile): Add SEM logo and launch screen** — Added the SEM branded splash screen with `expo-splash-screen` integration and the app icon. Closed in favor of a revised implementation that was incorporated into the main branch through a different approach.
 ---
 
 ## Tests
