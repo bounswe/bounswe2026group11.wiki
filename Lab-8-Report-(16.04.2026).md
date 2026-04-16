@@ -32,7 +32,7 @@ This page is intended to capture the team's retrospective evaluation of the proj
 * 
 
 ### Emine Türk
-* 
+* Created issues for the new Final Milestone plan: [#458](https://github.com/bounswe/bounswe2026group11/issues/458),[#448](https://github.com/bounswe/bounswe2026group11/issues/448),[#442](https://github.com/bounswe/bounswe2026group11/issues/442),[#429](https://github.com/bounswe/bounswe2026group11/issues/429),[#426](https://github.com/bounswe/bounswe2026group11/issues/426),[#423](https://github.com/bounswe/bounswe2026group11/issues/423),
 
 ### Mehmet Kaan Ünsel
 * Created Lab 8 Report Page
