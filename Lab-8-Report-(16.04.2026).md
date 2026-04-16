@@ -16,11 +16,10 @@ This page is intended to capture the team's retrospective evaluation of the proj
 
 ## Individual Contributions
 
-### Utku Yiğit Demir
-* 
-
 ### Cansu Er
-* 
+* Created Final Milestone plan issues (grouped by feature): discovery map view ([#456](https://github.com/bounswe/bounswe2026group11/issues/456), [#457](https://github.com/bounswe/bounswe2026group11/issues/457)); cancel pending join request ([#460](https://github.com/bounswe/bounswe2026group11/issues/460), [#462](https://github.com/bounswe/bounswe2026group11/issues/462), [#463](https://github.com/bounswe/bounswe2026group11/issues/463)); switch location search provider ([#464](https://github.com/bounswe/bounswe2026group11/issues/464), [#466](https://github.com/bounswe/bounswe2026group11/issues/466)); backend constraint validation audit ([#467](https://github.com/bounswe/bounswe2026group11/issues/467)); mini map with Google/Apple Maps directions on event detail ([#468](https://github.com/bounswe/bounswe2026group11/issues/468), [#469](https://github.com/bounswe/bounswe2026group11/issues/469)).
+* Created the [Project Retrospective](https://github.com/bounswe/bounswe2026group11/wiki/Project-Retrospective) wiki page after consulting with teammates to capture the team's reflections and lessons learned.
+
 
 ### Buğra Keser
 * 
