@@ -39,4 +39,4 @@ This page is intended to capture the team's retrospective evaluation of the proj
 * Created issues for the new Final Milestone plan: [#414](https://github.com/bounswe/bounswe2026group11/issues/414), [#415](https://github.com/bounswe/bounswe2026group11/issues/415), [#416](https://github.com/bounswe/bounswe2026group11/issues/416), [#417](https://github.com/bounswe/bounswe2026group11/issues/417), [#418](https://github.com/bounswe/bounswe2026group11/issues/418), [#419](https://github.com/bounswe/bounswe2026group11/issues/419), [#420](https://github.com/bounswe/bounswe2026group11/issues/420), and [#421](https://github.com/bounswe/bounswe2026group11/issues/421).
 
 ### Mehmet Akif Yıldırım
-* 
+* Created [Use of Standards Wiki Page](https://github.com/bounswe/bounswe2026group11/wiki/Use-of-Standards)
