@@ -25,7 +25,7 @@ Due to the rapid pace of development, we experienced synchronization issues betw
 ### Scope Trade-offs
 We had to make the difficult decision to defer highly requested features like the Map View and Real-time Notifications. While this was a pragmatic choice to ensure a stable release, it was an "unexpected" realization during development that these features were more complex to integrate into the core flow than initially estimated. Consequently, these features have been carried over to the Final Milestone as high-priority objectives, ensuring they receive the dedicated development time they require.
 
-## 5. Conclusion and Future Outlook
+## 4. Conclusion and Future Outlook
 The MVP Milestone was a success, proving that the team can deliver a complex, full-stack application under pressure. However, for the **Final Milestone**, we must shift our focus from "building from scratch" to refinement and integration. 
 
 **Key adjustments for the next phase:**
