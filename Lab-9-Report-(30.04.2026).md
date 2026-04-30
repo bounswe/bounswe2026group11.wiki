@@ -68,6 +68,58 @@ Structure
   - Behaviour is consistent across web and mobile surfaces     
 ## Data Strategy
 
+### What is your strategy to accumulate test data?
+
+We will accumulate test data through a reusable synthetic dataset that covers the main user journeys of Social Event Mapper. The dataset will include predefined users, hosts, events, join requests, participations, tickets, favorite locations, and event lifecycle states.
+
+The test data will be organized around realistic personas such as:
+- hosts who create and manage events,
+- participants who search for and join events,
+- users with pending, approved, rejected, or canceled participation states.
+
+We will create events with different privacy levels, categories, capacities, locations, and time intervals so that login, discovery, joining, approval, ticketing, and filtering flows can be tested consistently.
+
+### Will you generate synthetic data or use existing datasets?
+
+We will use synthetic data.
+
+We will not use real production user data. Instead, we will generate controlled test data with realistic values such as Istanbul-based locations, believable event names, realistic dates, and valid user profiles. This allows us to test the system safely while keeping the data deterministic and easy to reset.
+
+Example synthetic data will include:
+- users with valid and invalid login credentials,
+- public, protected, and private events,
+- events in different categories such as Gaming, Wellness, Sports, and Music,
+- locations with realistic coordinates,
+- join requests in `PENDING`, `APPROVED`, and `REJECTED` states,
+- tickets in `ACTIVE`, `USED`, `CANCELED`, and `EXPIRED` states.
+
+### Which methodologies will you use?
+
+We will use the following test data design methodologies:
+
+- **Requirements-based testing:** Test data will be mapped to the functional requirements, especially login, discovery, participation, approval, and ticketing requirements.
+- **Use-case based testing:** Data will be designed around real user flows such as logging in, discovering an event, requesting to join, host approval, and QR ticket scanning.
+- **Equivalence partitioning:** We will group inputs into valid and invalid classes, such as valid login credentials vs. invalid credentials, public vs. protected events, and approved vs. pending participants.
+- **Boundary value analysis:** We will include edge cases such as full event capacity, maximum allowed tags, events near the selected radius boundary, and expired tickets.
+- **State-transition testing:** We will test transitions such as join request `PENDING -> APPROVED`, ticket `ACTIVE -> USED`, and event `ACTIVE -> COMPLETED`.
+- **Negative testing:** We will include invalid credentials, duplicate join attempts, reused QR tickets, and unauthorized access attempts.
+
+### How will you validate that the test data actually reflects realistic usage scenarios?
+
+We will validate the realism of the synthetic data by comparing it with the project scenarios, requirements, and expected user behavior.
+
+The data will be checked against the following criteria:
+- each test user has a clear role and purpose,
+- event names, categories, locations, and times are realistic,
+- event capacities and participation states match normal platform usage,
+- public, protected, and private event rules are represented,
+- location data is realistic enough to test radius and map-based discovery,
+- ticket and join request states follow valid lifecycle transitions,
+- each dataset supports at least one concrete acceptance test.
+
+We will also validate the dataset by running end-to-end acceptance scenarios manually. If a synthetic scenario feels unrealistic or does not map to a requirement, we will revise the data before using it in the final acceptance tests.
+
+
 
 ## Example Acceptance Tests
 
@@ -80,6 +132,7 @@ Structure
 *
 ### Buğra Keser
 * Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Bu%C4%9Fra-Keser).
+* Explained the data strategy to support meaningful testing.
 ### Oğuz Özer
 *
 ### Sevde Pekköse
