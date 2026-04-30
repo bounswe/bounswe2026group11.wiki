@@ -8,7 +8,7 @@
 | Name / Test Title | User discovers a protected event via search, joins it, and must reconfirm attendance after the host changes the event start time |
 | Test Priority | High |
 | Name of Module | Event Discovery & Search, Join Request, Event Editing, Reconfirmation, Notifications |
-| Designed by | [Team Member Name] |
+| Designed by | [Emine Türk] |
 | Date designed | April 30, 2026 |
 | Executed by | Not executed during Lab 9 |
 | Date of Execution | Not executed during Lab 9 |
