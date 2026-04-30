@@ -129,7 +129,9 @@ We will also validate the dataset by running end-to-end acceptance scenarios man
 ## Individual Contributions
 
 ### Cansu Er
-*
+* Created the Lab 9 Report Page with the template. 
+* Wrote the [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er).
+
 ### Buğra Keser
 * Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Bu%C4%9Fra-Keser).
 * Explained the data strategy to support meaningful testing.
