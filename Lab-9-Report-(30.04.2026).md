@@ -32,14 +32,15 @@ Structure
 
 ## Example Acceptance Tests
 
-[Acceptance Test - Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er)
+* [Acceptance Test - Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er)
+* [Acceptance Test - Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Bu%C4%9Fra-Keser)
 
 ## Individual Contributions
 
 ### Cansu Er
 *
 ### Buğra Keser
-*
+* Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Bu%C4%9Fra-Keser).
 ### Oğuz Özer
 *
 ### Sevde Pekköse
