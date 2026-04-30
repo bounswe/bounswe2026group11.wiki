@@ -2,7 +2,7 @@
 
 ## Requirements Review
 ### Current Status Assessment
-Our project has successfully established its core foundation across the Backend, Web Frontend, and Mobile platforms. While the MVP focused on essential CRUD operations and basic event listing, we are now aggressively expanding the system to meet the comprehensive set of requirements defined for the final delivery.
+Our project has successfully established its core foundation across the Backend, Web Frontend, and Mobile platforms. While the MVP focused on essential CRUD operations and basic event listing, we are now expanding the system to meet the comprehensive set of requirements defined for the final delivery.
 
 *   **Core Systems:** Authentication, user profile management, and basic event creation (Public/Protected) are fully operational.
 *   **Discovery:** Text-based search and distance filtering are active.
@@ -126,6 +126,7 @@ We will also validate the dataset by running end-to-end acceptance scenarios man
 * [Acceptance Test - Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er)
 * [Acceptance Test - Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Bu%C4%9Fra-Keser)
 * [Acceptance Test - Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Emine-T%C3%BCrk)
+* [Acceptance Test - Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Sevde-Pekköse)
 
 
 ## Individual Contributions
@@ -140,7 +141,8 @@ We will also validate the dataset by running end-to-end acceptance scenarios man
 ### Oğuz Özer
 *
 ### Sevde Pekköse
-*
+* Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Sevde-Pekköse).
+* Wrote Requirements Review part for Lab 9 Report.
 ### Emine Türk
 * Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Emine-T%C3%BCrk).
 ### Mehmet Kaan Ünsel
