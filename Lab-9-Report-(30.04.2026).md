@@ -42,17 +42,17 @@ To ensure the successful delivery of these extensive features, our team is follo
 4.  **Backend Hardening:** Final constraint validations and monitoring setups are being scheduled for the final integration phase to ensure system stability.
 
 ## Acceptance Testing Strategy
-Structure                              
+### Structure                              
   Each acceptance test follows a structured format with a unique ID (TC_<MODULE>_<N>), title, priority, module name,    
   pre-conditions, ordered test steps with input data, expected result, actual result, post-condition, and a linked      
   requirement ID.                                                                                                       
                                             
-  Strategy                     
+### Strategy                     
   We use black-box, requirements-based acceptance testing. Tests are derived directly from functional requirements and
   executed manually on the shared dev server with synthetic test data. The goal is validation — confirming that the     
   system behaves correctly from the user's perspective.
                                                                                                                         
-  Process                                
+### Process                                
   1. Define acceptance criteria                                                                        
   2. Assign tests to team members by area of contribution
   3. Derive and document concrete test cases                                                                            
@@ -60,7 +60,7 @@ Structure
   5. Record Pass/Fail with actual results   
   6. Accept or reject the feature for final delivery
                                                     
-  Acceptance Criteria                                                                                                   
+### Acceptance Criteria                                                                                                   
   A feature is accepted when:
   - A user can complete the primary flow without error                                                                  
   - Invalid inputs return the correct error response  
