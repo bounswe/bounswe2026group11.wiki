@@ -75,8 +75,13 @@
   * [Communication Plan](https://github.com/bounswe/bounswe2026group11/wiki/Communication-Plan)
   * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/bounswe2026group11/wiki/Responsibility-Assignment-Matrix)
 
-# Test Plan and Coverage
+# Testing
 * [Test Plan and Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)
+* [Acceptance Test ‐ Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Mehmet-Kaan-Ünsel)
+* [Acceptance Test ‐ Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Sevde-Pekköse)
+* [Acceptance Test ‐ Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Emine-Türk)
+* [Acceptance Test ‐ Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er)
+* [Acceptance Test ‐ Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Buğra-Keser)
 
 # MVP Demo Plan
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan)
