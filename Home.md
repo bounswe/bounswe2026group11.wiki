@@ -140,6 +140,11 @@ The project covers the full software development lifecycle:
 - [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/bounswe2026group11/wiki/Responsibility-Assignment-Matrix) 
 ### 🧪 Testing
 - [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage)                          
+- [Acceptance Test ‐ Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Mehmet-Kaan-Ünsel)
+- [Acceptance Test ‐ Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Sevde-Pekköse)
+- [Acceptance Test ‐ Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Emine-Türk)
+- [Acceptance Test ‐ Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er)
+- [Acceptance Test ‐ Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Buğra-Keser)
                                                                                                
 
 ### MVP Demo Plan
