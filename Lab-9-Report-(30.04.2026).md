@@ -148,6 +148,6 @@ We will also validate the dataset by running end-to-end acceptance scenarios man
 ### Mehmet Kaan Ünsel
 *
 ### Mehmet Akif Yıldırım
-*
+* Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Mehmet-Akif-Yıldırım)
 ### Utku Yiğit Demir
 *
