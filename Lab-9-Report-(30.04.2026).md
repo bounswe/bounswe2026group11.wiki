@@ -32,7 +32,7 @@ Structure
 
 ## Example Acceptance Tests
 
-
+[Acceptance Test - Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er)
 
 ## Individual Contributions
 
