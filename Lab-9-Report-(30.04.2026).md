@@ -141,7 +141,7 @@ We will also validate the dataset by running end-to-end acceptance scenarios man
 * Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Bu%C4%9Fra-Keser).
 * Explained the data strategy to support meaningful testing.
 ### Oğuz Özer
-*
+* Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-O%C4%9Fuz-%C3%96zer) for the private event invitation acceptance and access control flow.
 ### Sevde Pekköse
 * Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Sevde-Pekköse).
 * Wrote Requirements Review part for Lab 9 Report.
