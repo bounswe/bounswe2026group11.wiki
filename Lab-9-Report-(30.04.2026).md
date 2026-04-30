@@ -14,7 +14,7 @@ Structure
   system behaves correctly from the user's perspective.
                                                                                                                         
   Process                                
-  1. Define acceptance criteria per requirement                                                                         
+  1. Define acceptance criteria                                                                        
   2. Assign tests to team members by area of contribution
   3. Derive and document concrete test cases                                                                            
   4. Execute on the shared dev server       
