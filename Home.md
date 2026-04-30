@@ -145,7 +145,7 @@ The project covers the full software development lifecycle:
 - [Acceptance Test ‐ Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Emine-Türk)
 - [Acceptance Test ‐ Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er)
 - [Acceptance Test ‐ Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Buğra-Keser)
-- [Acceptance Test ‐ Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-O%C4%9Fuz-%C3%96zer)                                                                                          
+- [Acceptance Test ‐ Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-O%C4%9Fuz-%C3%96zer)                                                                                          
 
 ### MVP Demo Plan
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan)
