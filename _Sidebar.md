@@ -82,6 +82,7 @@
 * [Acceptance Test ‐ Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Emine-Türk)
 * [Acceptance Test ‐ Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Cansu-Er)
 * [Acceptance Test ‐ Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Buğra-Keser)
+* [Acceptance Test ‐ Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Mehmet-Akif-Yıldırım)
 
 # MVP Demo Plan
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/MVP-Demo-Plan)
