@@ -129,6 +129,7 @@ We will also validate the dataset by running end-to-end acceptance scenarios man
 * [Acceptance Test - Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Sevde-Pekköse)
 * [Acceptance Test - Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Utku-Yi%C4%9Fit-Demir)
 * [Acceptance Test - Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Mehmet-Akif-Yıldırım)
+* [Acceptance Test - Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Mehmet-Kaan-Ünsel)
 
 ## Individual Contributions
 
@@ -147,7 +148,8 @@ We will also validate the dataset by running end-to-end acceptance scenarios man
 ### Emine Türk
 * Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Emine-T%C3%BCrk).
 ### Mehmet Kaan Ünsel
-*
+* Wrote a detailed acceptance test for reconfirmation flow, which covers a scenario where a user cancel his participation after getting a notification regarding event's time change.
+* Helped creating Acceptance Testing Strategy section for this report.
 ### Mehmet Akif Yıldırım
 * Wrote a concrete [acceptance test](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Mehmet-Akif-Yıldırım)
 * Wrote Acceptance Testing Strategy part for Lab 9 Report.
