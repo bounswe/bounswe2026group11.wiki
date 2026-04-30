@@ -127,7 +127,7 @@ We will also validate the dataset by running end-to-end acceptance scenarios man
 * [Acceptance Test - Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Bu%C4%9Fra-Keser)
 * [Acceptance Test - Emine Türk](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Emine-T%C3%BCrk)
 * [Acceptance Test - Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Sevde-Pekköse)
-
+* [Acceptance Test - Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Acceptance-Test-%E2%80%90-Utku-Yi%C4%9Fit-Demir)
 
 ## Individual Contributions
 
