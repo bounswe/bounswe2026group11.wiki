@@ -25,14 +25,14 @@
 ## Significant Issues (Top 3 per category)
 
 ### Code-Related
-- Issue #166: Built the MVP web app shell and primary navigation, including authenticated layout, route-aware navigation links, responsive behavior, and user/logout menu support. Related merged work: PR #222.
-- Issue #170: Implemented the Create Event page with full event form validation, image upload/preview, location search, category selection, custom tags, participation constraints, and backend submission flow. Related merged work: PR #229.
-- Issue #179: Implemented the Event Detail page with full event information, privacy-aware rendering, loading/error/not-found states, host metrics, participant status, and host management sections. Related merged work: PR #242.
+- Issue [#166](https://github.com/bounswe/bounswe2026group11/issues/166): Built the MVP web app shell and primary navigation, including authenticated layout, route-aware navigation links, responsive behavior, and user/logout menu support. Related merged work: PR [#222](https://github.com/bounswe/bounswe2026group11/pull/222).
+- Issue [#170](https://github.com/bounswe/bounswe2026group11/issues/170): Implemented the Create Event page with full event form validation, image upload/preview, location search, category selection, custom tags, participation constraints, and backend submission flow. Related merged work: PR [#229](https://github.com/bounswe/bounswe2026group11/pull/229).
+- Issue [#179](https://github.com/bounswe/bounswe2026group11/issues/179): Implemented the Event Detail page with full event information, privacy-aware rendering, loading/error/not-found states, host metrics, participant status, and host management sections. Related merged work: PR [#242](https://github.com/bounswe/bounswe2026group11/pull/242).
 
 ### Non-Code-Related
-- Issue #287: Created the MVP Demo Plan wiki page and wired it into the home page and sidebar to help the team coordinate the demo presentation.
-- Issue #81: Created the "Sequence Diagrams" wiki section and added navigation links to the sidebar and homepage so team members could find the design artifacts.
-- Issue #80: Produced the sequence diagram for the protected event host approval flow as part of the system design work.
+- Issue [#287](https://github.com/bounswe/bounswe2026group11/issues/287): Created the MVP Demo Plan wiki page and wired it into the home page and sidebar to help the team coordinate the demo presentation.
+- Issue [#81](https://github.com/bounswe/bounswe2026group11/issues/81): Created the "Sequence Diagrams" wiki section and added navigation links to the sidebar and homepage so team members could find the design artifacts.
+- Issue [#80](https://github.com/bounswe/bounswe2026group11/issues/80): Produced the sequence diagram for the protected event host approval flow as part of the system design work.
 
 
 ## Pull Requests
