@@ -214,13 +214,6 @@ This scenario demonstrates:
 - moderation outcomes
 - platform governance
 
-## Proposed Demo Script
-
-> The exact timing can be adjusted depending on the required presentation length.  
-> The target flow is around 10 minutes, but lower-priority sections can be shortened if needed.
-
----
-
 ### 0:00 – 0:40 — Opening
 
 **Speaker:** Cansu Er  
@@ -229,19 +222,6 @@ This scenario demonstrates:
 **Talking Points:**
 
 “Hello, we are presenting the final milestone of Social Event Mapper. Our project has evolved from a basic event discovery MVP into a fuller event platform. Today, we will show the journey from private event creation to invitation, participation, event updates, ticketing, feedback, and moderation across mobile and web.”
-
-**Highlight keywords:**
-
-- Create
-- Invite
-- Discover
-- Participate
-- Manage
-- Attend
-- Review
-- Moderate
-
----
 
 ### 0:40 – 1:50 — Web: Host Creates a Private Event
 
@@ -669,27 +649,3 @@ Before the final demo, the team should rehearse the full flow and verify:
 | QR validation fails | Show already validated ticket state |
 | Admin moderation action fails | Show pending report and explain available action |
 | Time runs short | Skip protected request comparison and detailed admin flow; prioritize private invitation, discovery, versioning, ticketing |
-
-## Priority if Time Is Limited
-
-If the demo needs to be shortened, prioritize:
-
-1. Private event creation
-2. Private invitation flow
-3. Mobile invitation acceptance
-4. Discovery with list/map
-5. Event editing and reconfirmation
-6. Ticketing
-7. Feedback
-8. Admin moderation
-9. Protected request comparison
-
-## Final Notes
-
-The demo should present Social Event Mapper as a coherent platform rather than a collection of separate features.
-
-The strongest story is:
-
-A host creates a private event, invites a participant, the participant accepts the invitation, receives updates, reconfirms after important changes, attends with a ticket, gives feedback, and the platform remains trustworthy through moderation and host-side management.
-
-This flow demonstrates the final milestone’s main value: a fuller event lifecycle across discovery, participation, communication, attendance, trust, and governance.
