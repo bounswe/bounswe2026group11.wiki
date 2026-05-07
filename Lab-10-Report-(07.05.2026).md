@@ -31,4 +31,4 @@ The final demo structure, user scenarios, script, demo-data strategy, role assig
 * 
 
 ### Utku Yiğit Demir
-* 
+* Helped creating [Lab 10 Report wiki page](https://github.com/bounswe/bounswe2026group11/wiki/Lab-10-Report-(07.05.2026)).
