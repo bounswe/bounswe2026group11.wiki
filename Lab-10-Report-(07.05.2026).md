@@ -16,7 +16,7 @@ The final demo structure, user scenarios, script, demo-data strategy, role assig
 *
 
 ### Oğuz Özer
-* 
+* Contributed to the demo scenarios and the plan.
 
 ### Sevde Pekköse
 * 
