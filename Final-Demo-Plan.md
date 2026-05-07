@@ -1,4 +1,4 @@
-# Social Event Mapper — Final Milestone Demo Plan
+# Final Demo Plan
 
 ## Demo Goal
 
