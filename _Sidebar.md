@@ -22,7 +22,7 @@
 * [Lab 7 Report (02.04.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-7-Report-(02.04.2026))
 * [Lab 8 Report (16.04.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-8-Report-(16.04.2026))
 * [Lab 9 Report (30.04.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-9-Report-(30.04.2026))
-* [Lab 10 Report (07.05.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-9-Report-(07.05.2026))
+* [Lab 10 Report (07.05.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Lab-10-Report-(07.05.2026))
 
 # Meetings
 * [Customer Meeting (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Customer-Meeting-Notes-(17.02.2026))
