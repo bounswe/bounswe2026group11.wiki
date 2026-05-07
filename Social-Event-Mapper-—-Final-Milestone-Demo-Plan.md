@@ -2,35 +2,34 @@
 
 ## Demo Goal
 
-Show the final milestone value of Social Event Mapper through a short, realistic cross-platform story:
+Show how Social Event Mapper has evolved from an MVP into a broader cross-platform platform by focusing on features that were **not central in the MVP demo**:
 
-- the application is live on a secure public deployment
-- a participant can discover events with realistic data
-- discovery is supported by search, filters, and saved locations
-- participation flows differ based on privacy type
-- a host can manage protected-event join requests on web
-- the participant can immediately see the updated state on mobile
-- users can save events and view favorites / history
-- lifecycle consistency is visible through active, completed, and canceled events
+- map-based and location-aware discovery
+- favorite locations as reusable discovery centers
+- protected-event participation with host approval
+- in-app notifications
+- ticket visibility and admin/backoffice verification
+- private-event invitation flow
+- coherent behavior across mobile, web, and admin surfaces
 
 ## Live Demo Requirement
 
-- **Target live URL:** `https://www.socialeventmapper.com`
-- **Constraint:** the demo must run from the deployed HTTPS version, not localhost
-- **Preparation rule:** all web tabs and mobile screens should be preloaded and authenticated before the presentation starts
+- **Deployment URL:** `https://www.socialeventmapper.com`
+- **Constraint:** the demo must be shown on the deployed HTTPS version, not localhost
+- **Preparation rule:** all tabs, devices, and user sessions should already be authenticated before the demo starts
 
 ## Personas
 
 | Persona | Name | Role |
 |---------|------|------|
-| Persona 1 — Host | Zeynep Kaya | Manages events on web, owns one protected event, one public event, and pre-created completed/canceled events, reviews incoming join requests, tracks participant metrics |
-| Persona 2 — Participant | Mert Demir | Uses the mobile app to discover events, search/filter by keyword and radius, request to join a protected event, join a public event directly, favorite an event, and check participation history |
-| Persona 3 — Existing User (optional) | Elif Yılmaz | Has pre-populated favorites and history, and can be used as a backup account if one live transition fails |
+| Persona 1 — Host | Zeynep Kaya | Hosts a protected event and a private event, reviews join requests on web, and manages participant approvals |
+| Persona 2 — Participant | Mert Demir | Uses the mobile app to discover events via map and favorite locations, sends join requests, receives notifications, and accepts private invitations |
+| Persona 3 — Admin | Elif Yılmaz | Uses the backoffice to inspect ticket and notification state after live participant actions |
 
 ## Platform Division
 
-- **Web:** host event management, request approval, event metrics, lifecycle state pages
-- **Mobile:** discovery, search/filter, favorite location usage, event detail, join/request, favorite, profile/history
+- **Web:** host-side join request approval, event management, admin/backoffice verification
+- **Mobile:** map-based discovery, favorite location selection, join request submission, notification inbox, private invitation acceptance
 
 ## 8-Minute Demo Timeline
 
@@ -38,79 +37,66 @@ Show the final milestone value of Social Event Mapper through a short, realistic
 **Cansu Er**
 
 **What to say:**
-“Hello, we are presenting the final milestone version of Social Event Mapper. In this demo, we will show a realistic cross-platform user journey using the live deployed system. Our focus is discovery, privacy-aware participation, host-side request management, and user engagement across both web and mobile.”
+“Hello, we are presenting the final milestone version of Social Event Mapper. In this demo, we will focus on the features that extend the project beyond the MVP: map-based discovery, approval-driven participation, notifications, ticket visibility, and admin support across a live deployed system.”
 
 **Action:**
-Open the landing page or opening slide with 4 keywords:
+Open the deployed landing page or opening slide with 4 keywords:
 
 - **Discover**
-- **Request / Join**
 - **Approve**
-- **Track**
+- **Notify**
+- **Verify**
 
 ---
 
-### 0:35 – 1:20 — Web: Host overview of the live event portfolio
-**Oğuz Özer and Mehmet Kaan Ünsel**
-
-**Action:**
-- Host account is already authenticated
-- Open **My Events**
-- Show:
-  - one **Protected** active event
-  - one **Public** active event
-  - one **Completed** event
-  - one **Canceled** event if visible
-- Open the protected event detail page that will be used in the story
-
-**What to say:**
-“We begin on the host side with realistic pre-populated events. The main event in this story is protected, which means it is discoverable by users but participation requires host approval.”
-
-**Highlight:**
-- status = **Active**
-- privacy = **Protected**
-- pending request count = **0**
-- approved participant count = **0**
-
----
-
-### 1:20 – 2:45 — Mobile: Participant discovers the protected event and sends a join request
+### 0:35 – 1:55 — Mobile: Discover a protected event using map and favorite location
 **Sevde Pekköse and Buğra Keser**
 
 **Action:**
 - Participant is already logged in on mobile
-- Open the discovery page
-- Select a saved favorite location or nearby center
-- Apply one or two lightweight filters:
-  - keyword search
-  - radius / location
+- Open the **Home / Discovery** screen
+- Show the **List / Map toggle**
+- Select a pre-saved **favorite location**
+- Apply a **radius** filter around that location
+- Optionally use a keyword or category filter very briefly
 - Show that multiple realistic events exist
-- Open the protected event
-- Show event details
-- Tap **Request to Join**
-- Show pending/requested state
+- Open the target **protected event**
 
 **What to say:**
-“On the mobile side, the participant discovers events through browsing, search, and radius-based filtering. The participant can open a protected event, see its details, and submit a join request instead of joining immediately.”
+“This part shows how discovery has expanded beyond the MVP. Users can now browse with map support, reuse favorite locations as discovery centers, and narrow results with location-aware filtering.”
 
 **Highlight:**
-- the event is visible in discovery
-- direct join is not available
-- the request becomes **Pending**
+- map view is active
+- favorite location is used as the center
+- the protected event is discoverable but not directly joinable
 
 ---
 
-### 2:45 – 3:35 — Web: Host approves the join request
+### 1:55 – 2:40 — Mobile: Participant sends a join request
+**Sevde Pekköse and Buğra Keser**
+
+**Action:**
+- On the protected event detail page
+- Tap **Request to Join**
+- Submit the request
+- Show the pending/requested state
+
+**What to say:**
+“Because this event is protected, the participant cannot join immediately. Instead, the mobile app creates a host-reviewed join request.”
+
+---
+
+### 2:40 – 3:35 — Web: Host approves the join request
 **Oğuz Özer and Mehmet Kaan Ünsel**
 
 **Action:**
-- Return to the host’s preloaded event management page
-- Refresh if needed
-- Open pending join requests
-- Approve Mert’s request
+- Switch to a preloaded host tab already authenticated on web
+- Open the event management / pending requests section
+- Show Mert’s pending request
+- Approve the request
 
 **What to say:**
-“This demonstrates the host-side management flow. Protected-event requests are handled directly from event management pages, and the host can review and approve participation requests in real time.”
+“This shows the host-side moderation flow. The join request is reviewed on the web interface, and approval updates the participant state through the shared live backend.”
 
 **Highlight:**
 - pending count decreases
@@ -118,111 +104,114 @@ Open the landing page or opening slide with 4 keywords:
 
 ---
 
-### 3:35 – 4:20 — Mobile: Participant sees approved state
+### 3:35 – 4:25 — Mobile: Participant receives and opens the notification
 **Sevde Pekköse and Buğra Keser**
 
 **Action:**
-- Return to the mobile app
-- Refresh or reopen the same protected event detail page
-- Show that the user is now approved / joined
-- If ticket visibility is stable and available, briefly show the participant ticket state
+- Return to mobile
+- Open the **Notifications** screen from the header
+- Show the approval notification
+- Tap the notification
+- Land on the related event detail page
+- Show that the participant is now approved
 
 **What to say:**
-“This confirms live synchronization across platforms. The participant’s mobile view reflects the host’s approval without needing a separate local setup.”
+“This is one of the clearest final-milestone upgrades. Instead of relying only on page-based tracking, the participant now receives an in-app notification and can route directly to the relevant event.”
 
 **Highlight:**
-- participant status is no longer pending
-- approved/joined state is visible
-- ticket visibility can be shown if reliable
+- unread notification is visible
+- notification deep-links into the event
+- participant state is approved
 
 ---
 
-### 4:20 – 5:00 — Mobile: Participant joins a public event directly
-**Sevde Pekköse and Buğra Keser**
-
-**Action:**
-- Return to discovery
-- Open the pre-populated public event
-- Tap **Join Event**
-- Show immediate success state
-
-**What to say:**
-“To contrast the protected flow, public events support immediate participation without host approval.”
-
----
-
-### 5:00 – 5:50 — Mobile: Favorite an event and show profile/history
-**Sevde Pekköse and Buğra Keser**
-
-**Action:**
-- Open an event detail page
-- Tap **Save / Favorite**
-- Go to profile or favorites/history-related pages
-- Show:
-  - profile info
-  - favorite events
-  - participation / event history
-
-**What to say:**
-“This part demonstrates user engagement features. Users can save events for later and review their participation history from their account pages.”
-
----
-
-### 5:50 – 6:40 — Web: Show lifecycle consistency
+### 4:25 – 5:15 — Web: Admin verifies ticket state in backoffice
 **Oğuz Özer and Mehmet Kaan Ünsel**
 
 **Action:**
-- Open a pre-created completed event
-- Show status = **Completed**
-- Open or briefly show a canceled event
-- Show status = **Canceled**
-- If visible, show that these states are reflected consistently in event listings and management pages
+- Switch to a preloaded **Admin / Backoffice** tab
+- Open **Tickets**
+- Filter by participant or event if needed
+- Show the participant’s ticket row and current status
 
 **What to say:**
-“This demonstrates lifecycle consistency. Event states are not just labels; they remain visible and consistent across the host-side management experience.”
+“This demonstrates that the final system is not only user-facing. It also includes operational visibility through the admin backoffice, where ticket states can be inspected across events and users.”
+
+**Highlight:**
+- admin panel is visible
+- ticket row exists for the approved participant
+- ticket lifecycle state is visible
 
 ---
 
-### 6:40 – 8:00 — Closing
+### 5:15 – 6:05 — Mobile: Show private-event invitation flow
+**Sevde Pekköse and Buğra Keser**
+
+**Action:**
+- Open the **Invitations** screen on mobile
+- Show a pending invitation to a private event
+- Accept the invitation
+
+**What to say:**
+“This is another feature that moves the project beyond the MVP. Private events do not rely on public discovery; they are handled through invitation-based participation flows.”
+
+**Highlight:**
+- invitation is pending before acceptance
+- acceptance is performed on mobile
+- private-event participation is handled separately from protected/public discovery
+
+---
+
+### 6:05 – 6:45 — Mobile: Show the participant’s personal event area
+**Sevde Pekköse and Buğra Keser**
+
+**Action:**
+- Open the participant’s relevant personal page such as **My Events**, **History**, or participation-related section
+- Briefly show the participant’s updated state after the protected approval and private invitation acceptance
+
+**What to say:**
+“This confirms that the user’s personal area stays consistent with the live actions we performed across discovery, approval, and invitation flows.”
+
+---
+
+### 6:45 – 8:00 — Closing
 **Cansu Er**
 
 **What to say:**
-“In this final milestone demo, we showed a live cross-platform flow built on realistic data: discovery, protected participation with host approval, direct public joining, saved events, and lifecycle visibility. Together, these demonstrate the main value of Social Event Mapper as a practical social-event coordination platform.”
+“In this final milestone demo, we showed how Social Event Mapper has grown from a basic MVP into a more complete event platform. The final system now supports richer discovery, approval-driven participation, in-app communication, ticket visibility, private invitations, and admin-side operational support across mobile and web.”
 
 ## Demo-data Strategy
 
 ### User Roles
-We will use realistic pre-created demo accounts:
+We will use pre-created realistic demo accounts:
 
-- **Host user:** Zeynep Kaya
-- **Participant user:** Mert Demir
-- **Optional backup user:** Elif Yılmaz
+- **Host account:** Zeynep Kaya
+- **Participant account:** Mert Demir
+- **Admin account:** Elif Yılmaz
 
 ### Pre-populated State
-The live system should already include:
+The live deployment should already contain:
 
-- one **Protected** active event owned by Zeynep
-- one **Public** active event owned by Zeynep
-- one **Completed** event
-- one **Canceled** event if possible
-- at least one saved favorite location for Mert
-- at least one favoritable event that is not already saved by Mert
-- complete profile fields for demo users so participation flows do not fail unexpectedly
-- realistic titles, categories, times, locations, and event images
+- one **protected active event** owned by Zeynep
+- one **pending private-event invitation** for Mert
+- one saved **favorite location** for Mert
+- several nearby and non-nearby events for map/radius contrast
+- realistic event images, categories, times, and Istanbul-based addresses
+- complete profile fields for demo users to avoid validation blockers
+- an admin account with access to the backoffice pages
 
-### Edge Case / Backup Data
-We will also prepare:
+### Data Needed for the Main Story
+- the protected event must be discoverable from the selected favorite location
+- the participant must **not** already be approved for the protected event
+- the private invitation must already exist and remain pending before the demo
+- the host and admin web tabs must already be open and authenticated
+- the mobile notification inbox should be working so the approval event can be shown live
 
-- one distant event outside the selected radius, so filtering visibly excludes it
-- one backup participant account already approved for the protected event
-- one backup mobile session already positioned on a valid event detail page
-- one preloaded browser tab for each major web transition
-
-### Data Quality Rules
-- Use Istanbul-based locations
-- Use believable event names and categories
-- Avoid empty or placeholder-looking screens
-- Ensure all visible metrics match the story being told
+### Realism Rules
+- Use realistic event names, not placeholder data
+- Use Istanbul-based locations and believable categories
+- Avoid empty states unless deliberately shown
+- Keep the dataset clean enough that the audience can immediately understand the story
 
 ## Role Assignment (8 people)
 
@@ -231,38 +220,29 @@ We will also prepare:
 | # | Role | Responsibility | Person |
 |---|------|---------------|--------|
 | 1 | Moderator / Opener | Opens the demo, introduces the story, handles transitions | Cansu Er |
-| 2 | Web Driver | Performs host-side actions on web: event portfolio view, request approval, lifecycle page display | Oğuz Özer |
-| 3 | Web-side Narrator / Business Logic Explainer | Explains protected/public logic, request management, lifecycle behavior during web actions | Mehmet Kaan Ünsel |
-| 4 | Mobile Driver | Performs discovery, filter, request, join, favorite, profile/history actions | Sevde Pekköse |
-| 5 | Mobile-side Narrator | Explains discovery, filter, event details, and participant-side flows | Buğra Keser |
+| 2 | Web Driver | Performs host-side and admin-side actions on web: request approval and backoffice verification | Oğuz Özer |
+| 3 | Web-side Narrator / Business Logic Explainer | Explains approval logic, ticket visibility, and admin significance during web actions | Mehmet Kaan Ünsel |
+| 4 | Mobile Driver | Performs map discovery, favorite-location selection, join request, notification, and invitation actions | Sevde Pekköse |
+| 5 | Mobile-side Narrator | Explains discovery, event-detail behavior, notifications, and participant-side flows | Buğra Keser |
 
 ### Support Roles
 
 | # | Role | Responsibility | Person |
 |---|------|---------------|--------|
-| 6 | Timekeeper | Gives silent cues, tracks presentation pacing | Utku Yiğit Demir |
-| 7 | Backup Support / Technical Fallback | Handles backup tabs, login fallback, hotspot/device issues, and recovery if a live step fails | Mehmet Akif Yıldırım |
-| 8 | Observer / Note Taker | Watches instructor reactions, takes notes | Emine Türk |
+| 6 | Timekeeper | Gives silent cues and tracks pacing | Utku Yiğit Demir |
+| 7 | Backup Support / Technical Fallback | Handles backup tabs, login fallback, hotspot/device issues, and live recovery if a step fails | Mehmet Akif Yıldırım |
+| 8 | Observer / Note Taker | Watches instructor reactions and takes notes for post-demo follow-up | Emine Türk |
 
 
 ## Backup Plan
 
 | If this fails... | Do this instead |
 |---|---|
-| HTTPS deployment is slow or temporarily unstable | Use already-open authenticated tabs and reconnect through backup hotspot |
-| Protected event request does not appear immediately on web | Refresh the preloaded host tab |
-| Approval update does not reflect immediately on mobile | Reopen the event detail page or switch to backup approved participant account |
-| Ticket section is unstable | Stop at approved participation state and continue the story without ticket detail |
-| Mobile filtering is slow | Use the preselected saved location and a preloaded filtered result screen |
-| Time runs short | Skip the lifecycle section and go directly to closing summary |
-
-## Rehearsal Focus
-
-Before the final presentation, the team should rehearse the following transitions carefully:
-
-- web to mobile switch after the host overview
-- mobile to web switch for approval
-- web back to mobile for approved-state confirmation
-- timing of the closing summary
-
-The demo should feel like one connected story, not separate feature fragments.
+| Map view is slow or unstable | Switch to list view while keeping the same favorite-location and radius story |
+| Location search is slow | Use the already saved favorite location without live typing |
+| Join request does not appear immediately on web | Refresh the preloaded host tab |
+| Notification does not appear immediately | Refresh the mobile inbox once, then open the event detail page directly if needed |
+| Ticket filter is slow in backoffice | Use a prefiltered admin tab already focused on the target event/user |
+| Private invitation acceptance fails | Show the invitation card and explain the flow without executing the final acceptance |
+| Main protected-event flow fails | Use a backup participant account that is already approved and continue from notification/ticket verification |
+| Time runs short | Skip the private invitation section and go directly to closing after backoffice verification |
