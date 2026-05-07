@@ -1,8 +1,6 @@
-# Meeting Notes - 2026-05-07
-
 ## Meeting Information
 
-**Date:** 2026-05-07  
+**Date:** 2026-05-06  
 **Note Taker:** Oğuz Özer  
 
 ## Participants
