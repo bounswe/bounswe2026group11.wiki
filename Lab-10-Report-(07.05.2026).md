@@ -8,4 +8,27 @@ The final demo structure, user scenarios, script, demo-data strategy, role assig
 
 ## Individual Contributions
 
-Individual contribution pages will be prepared according to the directives provided on Moodle.
+### Cansu Er
+*
+
+### Buğra Keser
+* Created the [Lab 10 Report wiki page](https://github.com/bounswe/bounswe2026group11/wiki/Lab-10-Report-(07.05.2026)).
+*
+
+### Oğuz Özer
+* 
+
+### Sevde Pekköse
+* 
+
+### Emine Türk
+*
+
+### Mehmet Kaan Ünsel
+* 
+
+### Mehmet Akif Yıldırım
+* 
+
+### Utku Yiğit Demir
+* 
