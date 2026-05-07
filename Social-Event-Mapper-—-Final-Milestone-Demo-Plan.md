@@ -230,8 +230,9 @@ The live deployment should already contain:
 | # | Role | Responsibility | Person |
 |---|------|---------------|--------|
 | 6 | Timekeeper | Gives silent cues and tracks pacing | Utku Yiğit Demir |
-| 7 | Backup Support / Technical Fallback | Handles backup tabs, login fallback, hotspot/device issues, and live recovery if a step fails | Mehmet Akif Yıldırım |
+| 7 | Observer / Note Taker | Watches instructor reactions and takes notes for post-demo follow-up | Mehmet Akif Yıldırım |
 | 8 | Observer / Note Taker | Watches instructor reactions and takes notes for post-demo follow-up | Emine Türk |
+
 
 
 ## Backup Plan
