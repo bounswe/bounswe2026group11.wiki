@@ -24,9 +24,6 @@ The final demo structure, user scenarios, script, demo-data strategy, role assig
 ### Emine Türk
 * Contributed to final demo plan.
 
-### Mehmet Kaan Ünsel
-* 
-
 ### Mehmet Akif Yıldırım
 * Contributed to the demo scenarios and the plan.
 
