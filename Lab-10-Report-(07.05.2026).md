@@ -19,7 +19,7 @@ The final demo structure, user scenarios, script, demo-data strategy, role assig
 * Contributed to the demo scenarios and the plan.
 
 ### Sevde Pekköse
-* 
+* Contributed to the demo scenarios and the plan.
 
 ### Emine Türk
 * Contributed to final demo plan.
