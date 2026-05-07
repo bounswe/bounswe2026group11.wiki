@@ -13,7 +13,7 @@ The final demo structure, user scenarios, script, demo-data strategy, role assig
 
 ### Buğra Keser
 * Created the [Lab 10 Report wiki page](https://github.com/bounswe/bounswe2026group11/wiki/Lab-10-Report-(07.05.2026)).
-*
+* Created the main script, scenarios and demo data strategy in the [Final Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/Final-Demo-Plan).
 
 ### Oğuz Özer
 * Contributed to the demo scenarios and the plan.
