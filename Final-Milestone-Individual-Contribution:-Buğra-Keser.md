@@ -29,9 +29,11 @@ I worked in the mobile subgroup of Social Event Mapper. My responsibilities were
 
 ### Non-Code-Related
 
-1. Helped refine the final mobile user experience by identifying and resolving inconsistencies in the map view, event detail screen, invitation flow, and localization behavior.
-2. Contributed to final release stabilization by testing mobile flows manually and fixing release-impacting issues such as iOS build problems and map rendering bugs.
-3. Participated in mobile PR review and integration discussions to keep the mobile client aligned with backend contracts and final milestone requirements.
+1. [Lab 10 Report](https://github.com/bounswe/bounswe2026group11/wiki/Lab-10-Report-(07.05.2026)): Prepared the final demo structure by creating the Lab 10 report page and writing the main final demo script, demo scenarios, and demo-data strategy in the [Final Demo Plan](https://github.com/bounswe/bounswe2026group11/wiki/Final-Demo-Plan). This helped the team present the final milestone flows in a coherent and realistic order.
+
+2. [Issue #520](https://github.com/bounswe/bounswe2026group11/issues/520): Wrote the Lab 9 data strategy, defining how synthetic test data would be accumulated, what kinds of users/events/tickets/states would be represented, and which testing methodologies would be used. The contribution is documented in the [Lab 9 Report](https://github.com/bounswe/bounswe2026group11/wiki/Lab-9-Report-(30.04.2026)).
+
+3. [Issue #591](https://github.com/bounswe/bounswe2026group11/issues/591): Participated in mobile PR review and integration discussions to keep the mobile client aligned with backend contracts and final milestone requirements, especially around the updated invitation flow. Related PR: [PR #594](https://github.com/bounswe/bounswe2026group11/pull/594).
 
 ## 4. Pull Requests
 
