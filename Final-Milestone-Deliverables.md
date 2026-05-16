@@ -38,9 +38,7 @@
 ## 4. Progress Based on Teamwork
  
 ### 4.1 Team Contribution Summary
- 
-### 4.1 Team Contribution Summary
- 
+  
 | Team Member | Contributions (Summary) | Major PRs/Issues |
 |-------------|--------------------------|------------------|
 | Utku Yiğit Demir (Backend) | Implemented backend discovery eligibility filters, multi-select category filter, invitation detail endpoint, rating count exposure, backend localization, and fixed frontend dark mode regressions. | [PR #652](https://github.com/bounswe/bounswe2026group11/pull/652), [PR #644](https://github.com/bounswe/bounswe2026group11/pull/644), [PR #615](https://github.com/bounswe/bounswe2026group11/pull/615), [PR #613](https://github.com/bounswe/bounswe2026group11/pull/613), [PR #610](https://github.com/bounswe/bounswe2026group11/pull/610), [PR #588](https://github.com/bounswe/bounswe2026group11/pull/588), [PR #580](https://github.com/bounswe/bounswe2026group11/pull/580), [Issue #631](https://github.com/bounswe/bounswe2026group11/issues/631), [Issue #581](https://github.com/bounswe/bounswe2026group11/issues/581), [Issue #501](https://github.com/bounswe/bounswe2026group11/issues/501), [Issue #498](https://github.com/bounswe/bounswe2026group11/issues/498), [Issue #483](https://github.com/bounswe/bounswe2026group11/issues/483) |
