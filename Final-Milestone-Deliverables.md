@@ -107,10 +107,28 @@ The final backend API documentation is available through the deployed Swagger UI
 
 #### Artifacts
 
-- **Link to Web Frontend Code:** https://github.com/bounswe/bounswe2026group11/tree/main/frontend/src
-- **Link to Mobile Code:** https://github.com/bounswe/bounswe2026group11/tree/main/mobile/src
-- **Screenshots:**
-  - [Link] & [Description]
+- **Link to Web Frontend Code:** [frontend/src](https://github.com/bounswe/bounswe2026group11/tree/main/frontend/src)
+- **Link to Mobile Code:** [mobile/src](https://github.com/bounswe/bounswe2026group11/tree/main/mobile/src)
+
+#### Screenshots
+
+- [Screenshot Link] & Web discovery page with map-based event browsing and filtering.
+- [Screenshot Link] & Web event detail page showing final milestone interaction areas such as discussion, ticketing, map preview, or feedback.
+- [Screenshot Link] & Web event creation/editing flow with updated final milestone event management UI.
+- [Screenshot Link] & Web notification center for user activity updates.
+- [Screenshot Link] & Web invitation management flow.
+- [Screenshot Link] & Web ticket or QR check-in interface.
+- [Screenshot Link] & Web public profile page with badges/rating-related trust signals.
+- [Screenshot Link] & Web admin/moderation interface.
+- [Screenshot Link] & Mobile discovery page with list/map toggle.
+- [Screenshot Link] & Mobile event map with clustering, category markers, and location overlays.
+- [Screenshot Link] & Mobile dark mode on a representative main screen.
+- [Screenshot Link] & Mobile in-app notification center.
+- [Screenshot Link] & Mobile host event editing and attendance reconfirmation UI.
+- [Screenshot Link] & Mobile invitation flow under the profile area.
+- [Screenshot Link] & Mobile ticket wallet / QR ticket screen.
+- [Screenshot Link] & Mobile public profile with badges.
+
 ### 4.5 Utilized Standards
  
 #### Compliance Summary
