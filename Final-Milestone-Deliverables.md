@@ -146,9 +146,9 @@ curl -X POST "https://api.example.com/path" \
  
 #### Test Execution Reports
  
-- **Backend API:** [Link to HTML Report] | [Link to XML]
-- **Web App:** [Link to HTML Report] | [Link to XML]
-- **Mobile App:** [Link to HTML Report] | [Link to XML]
+- **Backend API:** [Backend Coverage HTML Report](https://bounswe.github.io/bounswe2026group11/final-review/backend-coverage.html) | [Backend JUnit XML](https://bounswe.github.io/bounswe2026group11/final-review/xml-reports/backend-tests.xml) | [Backend Verbose Logs](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Test-Execution-Reports-%E2%80%90-Backend)
+- **Web App:** [Frontend Coverage HTML Report](https://bounswe.github.io/bounswe2026group11/final-review/frontend-coverage/index.html) | [Frontend JUnit XML](https://bounswe.github.io/bounswe2026group11/final-review/xml-reports/frontend-tests.xml) | [Frontend Verbose Logs](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Test-Execution-Reports-%E2%80%90-Frontend)
+- **Mobile App:** [Mobile Coverage HTML Report](https://bounswe.github.io/bounswe2026group11/final-review/mobile-coverage/lcov-report/index.html) | [Mobile JUnit XML](https://bounswe.github.io/bounswe2026group11/final-review/xml-reports/mobile-tests.xml) | [Mobile Verbose Logs (Unit + E2E)](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Test-Execution-Reports-%E2%80%90-Mobile)
 #### New Test Evidence
  
 - **Integration Tests:** [Link to source code]
