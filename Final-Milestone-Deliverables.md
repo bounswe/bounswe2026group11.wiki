@@ -1,5 +1,5 @@
 # Final Milestone Report of CMPE 354 Spring 2026
- 
+
 **Group Number:** 11
  
  
@@ -58,76 +58,8 @@
 - **In Progress:** [List Requirement IDs]
 - **Not Started:** [List Requirement IDs]
 ### 4.3 API Endpoints
- 
-#### API Documentation
- 
-- [Link to your live API documentation]
-#### Sample Usage Scenarios
- 
-**Scenario 1: [Name of Scenario]**
- 
-- **Endpoint:** `[METHOD] /api/path`
-- **Scenario Description:** [Description]
-- **The Request:**
-```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
-```
- 
-- **The Response:**
-```json
-{
-  "field": "value"
-}
-```
- 
- 
-**Scenario 2: [Name of Scenario]**
- 
-- **Endpoint:** `[METHOD] /api/path`
-- **Scenario Description:** [Description]
-- **The Request:**
-```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
-```
- 
-- **The Response:**
-```json
-{
-  "field": "value"
-}
-```
- 
- 
-**Scenario 3: [Name of Scenario]**
- 
-- **Endpoint:** `[METHOD] /api/path`
-- **Scenario Description:** [Description]
-- **The Request:**
-```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
-```
- 
-- **The Response:**
-```json
-{
-  "field": "value"
-}
-```
+
+The final backend API documentation is available through the deployed Swagger UI at [https://socialeventmapper.com/api/docs/](https://socialeventmapper.com/api/docs/). The complete endpoint coverage summary and four complex sample usage scenarios are documented on the dedicated wiki page: [Final Milestone API Endpoints](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-API-Endpoints).
  
  
 ### 4.4 User Interface / User Experience
@@ -211,12 +143,14 @@ The current test suite confirms system stability through three distinct layers:
 | Cansu Er | Mobile |[Final Milestone Individual Contribution: Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Cansu-Er) |
 | Emine Türk | Frontend | |
 | Utku Yiğit Demir | Backend | |
-| Mehmet Kaan Ünsel | Backend & DevOps |  |
+| Mehmet Kaan Ünsel | Backend & DevOps | [Final Milestone Individual Contribution: Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Mehmet-Kaan-%C3%9Cnsel) |
 ## 6. Final Software Release & Setup
  
 - **Release Tag:** `final-milestone`
-- **Live Deployment:** [URL]
-- **README Instructions:** [Link to README.md]
-- **Docker Setup:** [Link to docker-compose.yml]
-- **Mobile APK:** [Link to release asset]
- 
+- **Release Page:** [GitHub Release 1.0.0](https://github.com/bounswe/bounswe2026group11/releases/tag/final-milestone)
+- **Live Deployment:** [socialeventmapper.com](https://socialeventmapper.com/)
+- **Live API Documentation:** [Swagger UI](https://socialeventmapper.com/api/docs/)
+- **README Instructions:** [README.md](https://github.com/bounswe/bounswe2026group11/blob/main/README.md)
+- **Docker Setup:** [Local Docker Compose](https://github.com/bounswe/bounswe2026group11/blob/main/deploy/docker-compose.local.yml) | [Development Docker Compose](https://github.com/bounswe/bounswe2026group11/blob/main/deploy/docker-compose.dev.yml) | [Deployment Guide](https://github.com/bounswe/bounswe2026group11/blob/main/docs/deploy.md)
+- **Environment Templates:** [Deployment `.env.example`](https://github.com/bounswe/bounswe2026group11/blob/main/deploy/.env.example) | [Frontend `.env.example`](https://github.com/bounswe/bounswe2026group11/blob/main/frontend/.env.example) | [Mobile `.env.example`](https://github.com/bounswe/bounswe2026group11/blob/main/mobile/.env.example)
+- **Mobile APK:** [social-event-mapper-final-milestone.apk](https://github.com/bounswe/bounswe2026group11/releases/download/final-milestone/social-event-mapper-final-milestone.apk)
