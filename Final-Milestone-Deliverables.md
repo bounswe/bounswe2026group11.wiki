@@ -175,18 +175,35 @@ The current test suite confirms system stability through three distinct layers:
   - **End-to-End Integrity:** Our **8 Maestro E2E scenarios** serve as a "digital user," proving that the frontend, backend, and database work in perfect harmony across the most complex journeys.
   - **Quality Benchmark:** The combination of high coverage in business-critical areas and zero failures in the current suites signifies that the Social Event Mapper has reached the level of maturity required for a successful Official Release.
 
-
-
 ### 4.7 Demo Reflections & Notes
- 
+
 #### Notes Taken During the Demo
- 
-[link to wiki page containing notes]
- 
+
+During the demo, several parts of the platform were received positively. One of the most appreciated aspects was the overall richness of the event model and the fact that the system goes beyond simple event creation and participation. In particular, the Turkish/English language option was seen as valuable because it makes the platform more accessible and practical for a broader range of users. The reconfirmation flow was also well received, since it adds transparency and trust when important event details change after participation.
+
+The ticketing flow also stood out as a strong and memorable part of the demo. In particular, the ticket scan path was appreciated because it made the event participation model feel more concrete and realistic, showing that the platform supports not only event discovery and joining, but also actual on-site event entry and validation. This helped communicate that the system includes operational flows beyond a typical event-listing application.
+
+Another positively received feature was support for route-based events and the ability to select multiple points. This made the platform feel more flexible and better suited for real-world event scenarios such as walks, tours, or multi-stop social activities. It showed that the system can handle different event structures rather than assuming that every event happens at a single fixed point.
+
+We also observed positive feedback regarding the way categories are represented not only through color but also through emoji-based visual cues. This was especially meaningful because it aligned with accessibility considerations we had discussed in class, particularly the importance of not relying on color alone. This made the interface feel more inclusive and easier to understand for a broader range of users.
+
+At the same time, we received feedback that the platform could benefit from an even stronger sense of community. One suggestion was to emphasize use cases where the platform helps people adapt to a new environment. For example, a user who has recently moved to a new city or country could use the platform not only to find events, but also to meet people and build social connections. This highlighted that the project has potential value not only as an event platform, but also as a community-building tool.
+
 #### Reflections
- 
-[link to wiki page containing reflections]
- 
+
+The demo showed that the platform’s strongest qualities are its completeness, flexibility, and attention to real user flows. Features such as multilingual support, reconfirmation, route-based event modeling, and the ticket scan path helped demonstrate that the system is not limited to basic CRUD-style event management, but instead supports a more realistic end-to-end event experience.
+
+The positive reaction to multiple-point event support confirmed that flexibility in event structure is meaningful to users. Similarly, the appreciation for the ticket scan flow showed that operational details can significantly strengthen the perceived realism and usefulness of the product. The feedback on emoji-and-color-based category distinction also reinforced that accessibility-aware design choices can make the system feel more thoughtful and user-friendly even at the interface level.
+
+The demo also helped us identify several meaningful directions for future improvement. One of the clearest opportunities is to strengthen the platform’s community-building aspect. While the current event participation model is already strong, the product could become even more welcoming by introducing newcomer-oriented onboarding and more socially expressive event cues. For example, an “I’m new here” onboarding path, event tags such as “language-friendly,” “expat-friendly,” “students,” or “first-timers welcome,” and softer recommendation patterns like “people like you joined these events” could make the platform feel more socially supportive rather than purely functional.
+
+Another important area is trust and safety. The platform already includes strong foundations such as privacy-aware participation flows, join requests, ticketing, and reconfirmation. However, this could be extended further with clearer host reliability signals, no-show or cancellation summaries, more visible moderation/reporting cues, and trust-oriented indicators such as “verified host” or “well-organized events.” These additions could help users make more confident participation decisions.
+
+We also reflected on the value of improving the post-event experience. At the moment, the platform is strongest at helping users discover and join events, but the community loop after an event could be more visible. Features such as “stay connected” suggestions, post-event follow-up discussion threads, recurring community/event series, or recommendations based on previously attended groups could help transform one-time participation into ongoing social engagement.
+
+On the product side, the demo also pointed to opportunities for smarter and more personalized discovery. The current discovery system is already technically capable, but it could evolve further by incorporating soft ranking signals such as past participation behavior, favorites, language preference, age group, or category preference. Similarly, host-side tooling could be improved with features like waitlists, scheduled announcements, participant segmentation, or quick attendance summaries.
+
+Finally, we believe the platform could benefit from a broader accessibility and identity pass. The existing use of both color and emoji for category distinction was a good step toward more inclusive design, and this could be extended with stronger keyboard support, screen-reader-aware labeling, reduced-motion considerations, contrast auditing, and list-first alternatives for map-heavy views. In parallel, the community dimension of profiles could be deepened through lightweight identity signals such as interest tags, short social bio prompts, and clearer “attends/hosts” style summaries.
  
 ## 5. Individual Contributions
  
