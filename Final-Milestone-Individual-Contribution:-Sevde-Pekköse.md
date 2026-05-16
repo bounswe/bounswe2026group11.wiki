@@ -57,10 +57,11 @@
 
 5. **AI Transparency & Documentation:**
    1. **Tool summary:**
-      1. Codex: Used mainly for debugging, code inspection, and repository/history tracing.
-      2. Antigravity: Used for agentic code generation throughout feature implementation. The prompting pattern was conversational: describing the feature to be implemented, manually testing the result, then describing any observed issues and asking for a fix iteratively.
-   2. **Prompts:**
-      Unfortunately, no formal prompt log can be reconstructed from the repository itself. If a prompt appendix is required, it should be prepared from exported chat histories or personal notes. The repository-visible workflow mainly reflects iterative implementation, testing, bug fixing, and validation across the mobile surface.
+      1. Codex: Used mainly for debugging, code inspection, and repository/history tracing. Also used as the primary assistant for authoring E2E test scripts and view-model debugging. It provided real-time code suggestions and helped generate the repetitive YAML structures for Maestro test flows.
+      2. Antigravity: Used for agentic code generation throughout feature implementation. The prompting pattern was conversational: describing the feature to be implemented, manually testing the result, then describing any observed issues and asking for a fix iteratively. It was specifically utilized for cross-layer analysis (checking backend logic to implement mobile flows).
+   2. **Example Prompts:**
+      - "I am now on the correct feature branch and I want to implement E2E tests for the mobile application. What are the necessary steps to configure the environment and author the first automated test flow?"
+      - "Analyze the backend to understand the QR token generation and validation logic. Based on this, implement the corresponding mobile flow to support dynamic QR fetching, ensuring that these changes do not affect any other existing components or navigation flows."
 
 6. **Individual Testing Efforts:**
    1. `mobile/src/services/ticketService.test.ts`, `mobile/src/viewmodels/event/useEventDetailViewModel.test.tsx`, `mobile/src/viewmodels/event/useMyEventsViewModel.test.tsx`, `mobile/src/viewmodels/ticket/useTicketViewModel.test.tsx`, `mobile/src/views/event/EventDetailView.test.tsx`, `mobile/src/views/events/MyEventsView.test.tsx`, commit `c846723`: Unit and view-model coverage for the mobile ticket wallet, event detail ticket behavior, and host/my-events ticket flows.
