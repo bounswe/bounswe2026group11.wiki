@@ -62,11 +62,19 @@ I resolved backend and deployment integration conflicts as the backend API surfa
 
 ## 5. AI Transparency & Documentation
 
-1. **Tool summary:**
-   1. ChatGPT / Codex: Used for implementation assistance, code review, debugging, documentation drafting, and repository-wide consistency checks.
-   2. GitHub plugin / GitHub CLI: Used to inspect issues, pull requests, commits, releases, and evidence links while preparing final documentation.
-   3. Local command-line tools: Used for repository search, route/spec inspection, test execution, and release validation.
-2. **Prompts:** No single public prompt-log document was maintained during the term. For the final documentation update, the prompts were the final milestone requirements and the implementation request for the backend deliverables.
+1. **Tool usage and workflow:**
+   - For core backend features, I designed the system architecture and business logic myself, then used GPT-5.5 (xHigh) to generate a structured implementation plan based on that design.
+   - The actual code implementation was then produced iteratively using GPT-5.5 (medium), guided strictly by the previously defined plan to ensure architectural consistency.
+   - After the core feature design, backend integration tests were generated using Cursor Composer 2 model, then reviewed and adjusted where necessary.
+   - For DevOps and infrastructure topics where I lacked prior experience, I used ChatGPT in a Q&A style to learn concepts step by step and apply them during implementation.
+
+2. **Repository-level AI support:**
+   - To improve AI-assisted development and repository comprehension, I created `agents.md` files in multiple subdirectories of the project.  
+   - These files provide contextual guidance so that AI agents can better understand the structure, responsibilities, and conventions of each part of the codebase.
+
+3. **Prompting approach:**
+   - Prompts were primarily task-oriented and derived from implementation needs (e.g., feature requirements, system design decisions, or DevOps setup questions).
+   - No centralized prompt log was maintained; instead, AI usage was embedded directly into the development workflow as described above.
 
 ## 6. Individual Testing Efforts
 
