@@ -104,12 +104,12 @@ The final backend API documentation is available through the deployed Swagger UI
  
  
 ### 4.4 User Interface / User Experience
- 
+
 #### Artifacts
- 
-- **Link to Frontend Code:** [Link]
+
+- **Link to Web Frontend Code:** https://github.com/bounswe/bounswe2026group11/tree/main/frontend/src
+- **Link to Mobile Code:** https://github.com/bounswe/bounswe2026group11/tree/main/mobile/src
 - **Screenshots:**
-  - [Link] & [Description]
   - [Link] & [Description]
 ### 4.5 Utilized Standards
  
