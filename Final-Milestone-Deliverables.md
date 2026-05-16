@@ -180,7 +180,7 @@ curl -X POST "https://api.example.com/path" \
 | Sevde Pekköse | Mobile |  |
 | Oğuz Özer | Frontend |  |
 | Mehmet Akif Yıldırım | Backend | |
-| Cansu Er | Mobile | |
+| Cansu Er | Mobile |[Final Milestone Individual Contribution: Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Cansu-Er) |
 | Emine Türk | Frontend | |
 | Utku Yiğit Demir | Backend | |
 | Mehmet Kaan Ünsel | Backend & DevOps |  |
