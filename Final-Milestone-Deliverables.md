@@ -195,7 +195,7 @@ The current test suite confirms system stability through three distinct layers:
  
  | Team Member | Subgroup | Individual Contribution Page |
 |---|---|---|
-| Buğra Keser | Mobile |  |
+| Buğra Keser | Mobile | [Final Milestone Individual Contribution: Buğra Keser](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Buğra-Keser) |
 | Sevde Pekköse | Mobile | [Final Milestone Individual Contribution: Sevde Pekköse](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Sevde-Pekköse) |
 | Oğuz Özer | Frontend | [Final Milestone Individual Contribution: Oğuz Özer](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-O%C4%9Fuz-%C3%96zer) | 
 | Mehmet Akif Yıldırım |  Backend | [Final Milestone Individual Contribution: Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Mehmet-Akif-Yıldırım)| |
