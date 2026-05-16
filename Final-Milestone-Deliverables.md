@@ -200,7 +200,7 @@ Finally, we believe the platform could benefit from a broader accessibility and 
 | Mehmet Akif Yıldırım |  Backend | [Final Milestone Individual Contribution: Mehmet Akif Yıldırım](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Mehmet-Akif-Yıldırım)| |
 | Cansu Er | Mobile |[Final Milestone Individual Contribution: Cansu Er](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Cansu-Er) |
 | Emine Türk | Frontend | |
-| Utku Yiğit Demir | Backend | |
+| Utku Yiğit Demir | Backend | [Final Milestone Individual Contribution: Utku Yiğit Demir](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Utku-Yi%C4%9Fit-Demir) |
 | Mehmet Kaan Ünsel | Backend & DevOps | [Final Milestone Individual Contribution: Mehmet Kaan Ünsel](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Individual-Contribution:-Mehmet-Kaan-%C3%9Cnsel) |
 ## 6. Final Software Release & Setup
  
