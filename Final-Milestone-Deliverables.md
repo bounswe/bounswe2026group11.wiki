@@ -25,15 +25,56 @@
 - **Mobile Release:** [GitHub Release](https://github.com/bounswe/bounswe2026group11/releases)
  
 ## 3. Project Review
- 
+
 ### Executive Summary
- 
+
 1. **Project Status Summary:**
+
+   Social Event Mapper reached a stable final release state for the CMPE 354 Spring 2026 Final Milestone. The system now provides a complete social event discovery and participation platform across web, mobile, and backend services. Users can create events, discover events through list and map views, join public events, request access to protected events, receive invitations for private events, manage tickets, participate in discussions, submit reviews, report inappropriate content, and interact with notification flows.
+
+   The final milestone expanded the MVP into a more complete product by adding advanced event-management capabilities such as map based discovery page, versioned event updates, participant reconfirmation after critical changes, route-based events, approximate location handling for protected events, badge/achievement features, audience-based discovery filters, localization, dark mode, and stronger admin/moderation support.
+
 2. **Deliverable Status:**
+
+   All major final milestone deliverables were completed and integrated into the main branch. The backend API, web frontend, and mobile application are available through the final release package. The web application is deployed at [socialeventmapper.com](https://socialeventmapper.com/), the backend API is documented through Swagger UI, and the Android APK is published under the final milestone GitHub release.
+
+   The team also completed supporting documentation, including final requirements, final design artifacts, sequence diagrams, API endpoint documentation, test execution reports, individual contribution pages, and release/setup instructions. Automated test reports were prepared for backend, frontend, and mobile, and additional Maestro E2E scenarios were added for critical mobile flows.
+
 3. **Final Release Notes:**
+
+   The final release includes the following major improvements over the MVP:
+   - Web and mobile event discovery with improved filtering, category handling, map-based browsing, and location-aware behavior
+   - Event creation with point and route location support, image handling, privacy settings, audience attributes, and participation constraints
+   - Event detail pages with mini-map/directions, join/request/invitation actions, discussion and review sections, report actions, and rating counts
+   - Versioned event editing and reconfirmation flows for critical event updates
+   - Ticket wallet and QR-based check-in support
+   - Notification inbox and push/in-app notification flows
+   - Badge and achievement system with profile integration
+   - Public profile pages and profile asset support
+   - Turkish/English localization across main surfaces
+   - Dark mode and responsive UI improvements
+   - Admin/moderation tools for reports, users, events, notifications, ratings, tickets, and badges
+
 4. **Process Improvements:**
+
+   Compared to earlier milestones, the team improved coordination by using smaller feature branches, clearer GitHub issue scopes, more consistent PR review practices, and better separation of backend, frontend, and mobile responsibilities. The final milestone also benefited from more explicit API contracts, Swagger/OpenAPI documentation, and cross-platform alignment between web and mobile implementations.
+
+   Testing became more systematic during the final milestone. Backend integration tests, frontend component/unit tests, mobile unit tests, and Maestro E2E scenarios were used together to validate critical user flows. The team also relied more heavily on manual end-to-end testing before the demo, especially for flows that involved multiple surfaces such as event editing, reconfirmation, tickets, notifications, and invitations.
+
 5. **Final Milestone Demo Reflections:**
+
+   The final milestone demo showed that the project had evolved from an MVP into a feature-rich social event platform. The strongest parts of the demo were the complete event lifecycle, map-based discovery, route/location features, private/protected participation flows, ticketing, discussion/review interactions, and notification behavior.
+
+   The demo preparation also helped reveal final UI and integration issues, especially around dark mode, event editing feedback, map-card scrolling, image handling, and synchronization between updated backend state and frontend views. Addressing these issues before the release improved the overall polish and reliability of the product.
+
 6. **What Could Have Been Done Differently:**
+
+   Some complex features, especially event versioning/reconfirmation, ticketing, notifications, and route-based map behavior, could have benefited from earlier cross-platform planning. Implementing these near the final milestone created integration pressure between backend, web, and mobile teams.
+
+   The team could also have maintained a more formal test-plan document earlier in the semester, especially for multi-step flows involving different user roles. In addition, UI consistency tasks such as dark mode, localization, and responsive behavior would have been easier if they had been treated as continuous requirements from the beginning rather than concentrated near the final release.
+
+   Finally, more frequent demo-style rehearsals throughout development could have helped catch user-facing issues earlier and reduced the amount of final-week polishing needed.
+
  
 ## 4. Progress Based on Teamwork
  
