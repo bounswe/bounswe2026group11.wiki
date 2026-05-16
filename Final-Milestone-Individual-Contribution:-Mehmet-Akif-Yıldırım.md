@@ -1,4 +1,4 @@
-### Mehmet Akif Yıldırım (@asdakif) (Backend / Frontend)
+### Mehmet Akif Yıldırım (@asdakif) (Backend)
 
 1. **Responsibilities:**
   Backend and web contributor. Responsible for major final-milestone backend work around event participation/access control, tickets, notifications, badges, and public profile APIs; also responsible for major web frontend work including full Turkish/English localization, public profile surfaces, and discovery filtering. Contributed to final-milestone documentation/planning issues as well.
