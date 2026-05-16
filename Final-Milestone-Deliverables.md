@@ -155,16 +155,135 @@ The final backend API documentation is available through the deployed Swagger UI
 - [Link to the Screenshots Wiki Page](https://github.com/bounswe/bounswe2026group11/wiki/UI-Screenshots)
 
 ### 4.5 Utilized Standards
- 
-#### Compliance Summary
- 
--
-#### Deep Dive
- 
-**Standard:**
- 
-- **Evidence:**
-- **Reasoning:**
+
+  #### Compliance Summary
+
+  - **OpenAPI 3.1.0** — All public backend endpoints are described in `docs/openapi/*.yaml` and served through Swagger
+   UI at [socialeventmapper.com/api/docs/](https://socialeventmapper.com/api/docs/).
+  - **REST (RFC 7231) over JSON (RFC 8259)** — Resource-oriented routes (`/events`, `/profiles`, `/tickets`,
+  `/invitations`, `/comments`) with `GET/POST/PATCH/DELETE` verbs and `application/json` bodies; semantic 2xx/4xx/5xx
+  status codes.
+  - **JSON Web Tokens (RFC 7519 / JWS RFC 7515)** — Issued by `backend/internal/adapter/in/jwt/issuer.go` for
+  authentication and by `backend/internal/adapter/in/jwt/ticket_token_manager.go` for QR-encoded ticket tokens.
+  - **OAuth 2.0 (RFC 6749)** — Used as the client-credentials flow against Google for Firebase Cloud Messaging
+  service-to-service auth in `backend/internal/adapter/in/firebasepush/provider.go`.
+  - **bcrypt password hashing** — `backend/internal/adapter/in/hasher/bcrypt.go` (`golang.org/x/crypto/bcrypt`,
+  configurable cost) satisfies SRS §13.1.1.
+  - **OWASP Top 10 / OWASP ASVS L2** — Documented mappings in `docs/compliance-standards/security.md`; controls
+  include access-control checks, token rotation, parameterized SQL via `pgx`, security headers (CSP, X-Frame-Options,
+  X-Content-Type-Options, Referrer-Policy, Permissions-Policy), and structured request logging.
+  - **W3C WCAG 2.1 AA accessibility** — Documented mappings in `docs/compliance-standards/accessibility.md`;
+  implemented via skip-links, `aria-label`/`role` attributes on navigation/forms, `:focus-visible` styling,
+  `prefers-reduced-motion` handling, and emoji-plus-color category indicators (so meaning is not conveyed by color
+  alone).
+  - **ISO 8601 / RFC 3339 date-time** — All event time fields and timestamp responses are RFC 3339 strings with
+  timezone offset (see `docs/openapi/event.yaml`, schema `Event.start_time` / `end_time`).
+  - **HTTP `Accept-Language` (RFC 9110 §12.5.4)** — Locale negotiation for Turkish/English implemented at
+  `backend/internal/i18n/accept_language.go` using `golang.org/x/text/language.ParseAcceptLanguage`; TR/EN catalogs
+  live under `backend/internal/i18n/locales/`.
+  - **Firebase Cloud Messaging HTTP v1 API** — Push notifications dispatched from
+  `backend/internal/adapter/in/firebasepush/provider.go` using the v1 REST contract and OAuth2-signed service-account
+  credentials.
+  - **PostgreSQL + PostGIS (OGC Simple Features for SQL)** — Geo-indexed event locations are stored as
+  `GEOGRAPHY(POINT, 4326)` (`backend/migrations/000001_enable_postgis.up.sql`, `000002_*.up.sql`); radius and route
+  queries use PostGIS spatial operators.
+  - **ISO/IEC 18004 (QR Code)** — Ticket QR codes are generated through the `qrcode` library
+  (`mobile/src/components/ticket/DecorativeQrCode.tsx`) carrying signed JWTs as payload.
+  - **Semantic Versioning (SemVer 2.0.0)** — Final release tagged `final-milestone` (1.0.0) on GitHub Releases;
+  `mobile/package.json` declares `1.0.0`.
+  - **Conventional Commits 1.0** — All merged commits follow `type(scope): message` (`feat(backend)`, `fix(frontend)`,
+   `docs(openapi)`, `test(mobile)`, `chore(...)`, `devops(...)`).
+  - **CommonMark** — All documentation (`README.md`, wiki, `docs/`) is written in CommonMark-compatible Markdown.
+  - **OCI / Docker Compose v2** — Multi-stage `backend/Dockerfile`, `frontend/Dockerfile`, and
+  `deploy/docker-compose.{local,dev,prod}.yml` deploy artifacts conform to the OCI image spec.
+  - **CI/CD via GitHub Actions** — `.github/workflows/{backend-ci,frontend-ci,mobile-ci,deploy-dev,mobile-apk}.yml`
+  enforce build, test, lint, and coverage gates on every PR.
+  - **TypeScript + ECMAScript Modules (ESM)** — `frontend/tsconfig.json` (`module: "ESNext"`, `"type": "module"`) and
+  mobile Expo/React Native both target modern ESM.
+
+  #### Deep Dive
+
+  **Standard: OWASP Top 10 / OWASP ASVS L2**
+
+  - **Evidence:**
+    - `docs/compliance-standards/security.md` maps each OWASP Top 10 (2021) category to project controls.
+    - Broken Access Control (A01): every event/participation handler runs an authorization check against the resolved
+  `user_id` and event role before mutating state (e.g. `backend/internal/application/event/service.go` host-only edit
+  guard; `ProtectedRoute.tsx` / `AdminRoute.tsx` on the web).
+    - Cryptographic Failures (A02): passwords are hashed with bcrypt (`hasher/bcrypt.go`); JWTs are HS256-signed
+  (`jwt/issuer.go`); ticket tokens are signed JWTs (`jwt/ticket_token_manager.go`) so a stolen QR cannot be forged.
+    - Injection (A03): all database access goes through `pgx` parameterized queries; no string concatenation in
+  `backend/internal/adapter/in/postgres/*.go`.
+    - Security Misconfiguration (A05): nginx in `nginx/nginx.dev.conf` and `nginx.local.conf` sets
+  `Content-Security-Policy`, `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, and
+  `Permissions-Policy` (camera/mic disabled, geolocation self-only) on every response; TLS 1.2/1.3 only with
+  HTTP→HTTPS redirect; CORS is allow-listed per environment.
+    - Identification & Authentication Failures (A07): bcrypt hashing with configurable cost; email verification is
+  rate-limited; JWT `exp` enforced and refresh-token rotation implemented in the auth flow.
+    - Security Logging & Monitoring Failures (A09): structured request logs (`backend/internal/server/http.go`
+  middleware) and New Relic APM integration (PR #511) capture authentication failures and admin actions.
+  - **Reasoning:** Social Event Mapper handles authenticated user data (profiles, private/protected events, invitation
+   lists, tickets, push tokens) and acts as a host for user-generated content (events, comments, reports). OWASP Top
+  10 was chosen as the baseline because it is the de-facto industry checklist for web-app threat modeling, has direct
+  mappings to our handler layer, and complements the SRS §13 security requirements with concrete acceptance criteria.
+  ASVS L2 (the level recommended for apps that process sensitive personal data) was used to scope deeper controls —
+  most visibly bcrypt hashing, parameterized SQL, security headers, and authenticated logging — so that the deployed
+  service meets a recognized assurance baseline rather than ad-hoc "secure-feeling" code.
+
+  **Standard: W3C WCAG 2.1 Level AA**
+
+  - **Evidence:**
+    - `docs/compliance-standards/accessibility.md` maps WCAG success criteria to web/mobile implementation choices.
+    - Perceivable: every interactive icon has an `aria-label`; category indicators use both color **and** an emoji
+  glyph so meaning is not conveyed by color alone (1.4.1 Use of Color).
+    - Operable: a skip-link is rendered at the top of `frontend/src/components/AppShell.tsx`; focus management uses
+  `:focus-visible` outlines defined in `frontend/src/styles/global.css`; `prefers-reduced-motion` toggles map and
+  badge animations off.
+    - Understandable: form fields expose `aria-invalid` and `aria-describedby` on error; localized labels are sourced
+  from `frontend/src/i18n/locales/{en,tr}.json` so the page `lang` attribute matches the rendered text (3.1.1 Language
+   of Page).
+    - Robust: semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`) in the web shell; React Native
+  `accessibilityLabel`/`accessibilityRole` on touchable mobile components.
+  - **Reasoning:** The platform's discovery, joining, and ticket-redemption flows must be usable by participants who
+  rely on keyboard navigation, screen readers, or high-contrast / reduced-motion settings — particularly because the
+  system is positioned as a community-building tool that includes newcomers and visitors. WCAG 2.1 AA is the standard
+  required by most European public-sector procurement (EN 301 549) and is the level practical for a project of this
+  scope; AAA would require concessions (e.g. 7:1 contrast everywhere) that are infeasible alongside the categorical
+  color system. Demo feedback specifically called out the emoji-plus-color category cue as an accessibility win.
+
+  **Standard: OpenAPI 3.1.0**
+
+  - **Evidence:**
+    - Per-domain specs under
+  `docs/openapi/{auth,event,profile,badge,admin,category,notification,favorite_location,ticket,invitation}.yaml`.
+    - Specs are bundled and served at runtime through Swagger UI at
+  [socialeventmapper.com/api/docs/](https://socialeventmapper.com/api/docs/) (wired from
+  `backend/internal/server/http.go`).
+    - Every PR that adds or changes a backend endpoint updates the matching `.yaml` file in the same commit (visible
+  across PRs #510, #533, #538, #545, #554, #576, #580, #588, #601, #605, #613, #615, etc.).
+    - A Postman collection generator (PR #537) consumes the OpenAPI definition to produce a ready-to-run collection
+  for manual API testing.
+  - **Reasoning:** With backend, web, and mobile owned by different sub-teams, a single machine-readable contract was
+  essential to prevent frontend/mobile drift from the backend implementation. OpenAPI 3.1.0 was chosen because it
+  aligns with JSON Schema 2020-12 (so request/response shapes are validated the same way on both sides), is supported
+  out-of-the-box by Swagger UI for live demo documentation, and is consumable by the Postman generator we use during
+  manual QA. Treating the OpenAPI YAML as the source of truth — required by the convention in `docs/conventions.md` —
+  made cross-stack reviews (e.g. the multi-select category filter epic across PRs #613 / web / mobile) faster, since
+  reviewers could diff the contract first and the implementation second.
+
+  **Standard: ISO 8601 / RFC 3339 date-time**
+
+  - **Evidence:**
+    - `docs/openapi/event.yaml` declares `start_time` and `end_time` as `string` with `format: date-time`, requiring
+  RFC 3339 strings (a strict subset of ISO 8601) including timezone offset.
+    - All Go DTOs encode timestamps via `time.Time`'s default JSON marshalling (RFC 3339 with offset).
+    - Frontend and mobile clients parse the same format via the browser/JS `Date` constructor and
+  `Intl.DateTimeFormat` for locale-aware display.
+  - **Reasoning:** Event discovery, reconfirmation deadlines, ticket validity windows, and notification timestamps
+  must remain unambiguous across the user's local timezone, the host's timezone, and the server's UTC clock. ISO 8601
+  / RFC 3339 carries timezone offset explicitly, which removes any reliance on "wall clock" assumptions and lets the
+  mobile and web clients reformat for the viewer without re-querying the backend. This is especially important for
+  route-based events and cross-timezone invitations.
 
 ### 4.6 Testing & Quality Assurance
  
