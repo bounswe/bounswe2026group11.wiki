@@ -91,10 +91,55 @@
  
  
 ### 4.2 Status of Requirements
- 
-- **Completed:** [List Requirement IDs]
-- **In Progress:** [List Requirement IDs]
-- **Not Started:** [List Requirement IDs]
+
+  - **Completed:**
+    1.1.4, 1.2.1, 1.2.2, 1.2.3, 1.3.1,
+    2.1.1, 2.1.2, 2.1.3, 2.1.5, 2.2.1, 2.2.2, 2.2.3, 2.2.4, 2.2.5, 2.3.1, 2.3.2, 2.3.3, 2.4.1,
+    3.1.1, 3.1.2, 3.1.3, 3.2.1, 3.2.2, 3.2.3, 3.3.1, 3.3.2, 3.4.2, 3.4.3,
+    4.1.1, 4.1.2, 4.1.3, 4.1.4, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.3.1, 4.3.2, 4.3.3, 4.4.1, 4.4.2, 4.4.3, 4.5.1, 4.5.2,
+  4.5.3, 4.5.4, 4.5.5, 4.5.6,
+    5.1.1, 5.1.2, 5.1.3, 5.2.1, 5.2.2, 5.3.1, 5.3.2, 5.4.1, 5.5.1, 5.5.2, 5.6.1, 5.6.2,
+    6.1.1, 6.1.2, 6.2.1, 6.2.2, 6.3.1, 6.3.2, 6.3.3, 6.4.2, 6.5.1, 6.5.2, 6.5.3,
+    7.1.1, 7.1.3, 7.2.1, 7.3.1, 7.3.2, 7.4.1, 7.4.2,
+    8.1.1, 8.2.1, 8.3.1,
+    9.1.1, 9.1.2, 9.1.3, 9.1.4, 9.2.1, 9.3.1, 9.3.2, 9.3.3, 9.3.4,
+    10.1.1, 10.1.2, 10.1.3, 10.2.1, 10.2.2, 10.2.3, 10.2.4,
+    11.1.1, 11.1.2, 11.2.1,
+    12.1.1, 12.1.2, 12.2.1,
+    13.1.1, 13.1.2, 13.2.1, 13.2.2, 13.3.1, 13.4.1
+
+  - **In Progress:**
+    - **1.1.3** — Login supports email/username + password but phone-number login was not implemented (phone-based
+  auth pivoted to email-based OTP).
+    - **1.3.2** — Participation history is shown on the profile, but filtering by keyword/date/category/location is
+  not yet exposed in the UI.
+    - **2.1.4** — Image upload is fully supported, but the alternative "choose from predefined icons" picker was not
+  added on the create-event flow.
+    - **5.7.1 / 5.7.2** — Discovery ranking uses PostgreSQL `ts_rank_cd` for text relevance plus distance, but does
+  not yet combine in user preferences, organizer reliability score, or popularity metrics.
+    - **6.4.1** — Organizer reliability score is computed from average event ratings; the cancellation-rate component
+  is not yet folded into the score.
+    - **7.1.2** — Mobile app stores a local push-notification toggle (`notificationPreferenceService`), but there is
+  no backend `notification_preferences` table and no per-type toggle on the web.
+    - **11.2.2** — Push notifications are sent through FCM per recipient; a dedicated batch-notification path is not
+  implemented.
+    - **12.1.3** — Structured request logging and New Relic observability are in place, but there is no dedicated
+  audit-log table for critical data modifications.
+
+  - **Not Started:**
+    - **1.1.1 / 1.1.2** — Phone-number registration and SMS verification codes were dropped in favor of email-based
+  authentication; no Twilio/SMS provider integration exists.
+    - **2.3.4 / 2.3.5** — User-submitted category suggestions and the admin approval workflow for new categories are
+  not exposed (the underlying `category_suggestions` table exists from an early migration, but no end-to-end feature
+  was built on top).
+    - **2.4.2** — Marking custom tags as favorite for faster discovery is not implemented.
+    - **3.4.1** — Hosts can invite users one-at-a-time via username autocomplete, but bulk invitation by uploading a
+  list of usernames is not implemented.
+    - **5.4.2** — Filtering discovery results by custom tags is not exposed; the search input matches against tags
+  textually, but no dedicated tag-filter UI/parameter exists.
+    - **6.5.4 / 6.5.5** — The discussion API supports creating and listing comments only; hosts cannot delete
+  inappropriate comments and users cannot edit or delete their own comments.
+    - **8.2.2** — The "Clear History" / participation anonymization action on the user profile is not implemented.
 ### 4.3 API Endpoints
 
 The final backend API documentation is available through the deployed Swagger UI at [https://socialeventmapper.com/api/docs/](https://socialeventmapper.com/api/docs/). The complete endpoint coverage summary and four complex sample usage scenarios are documented on the dedicated wiki page: [Final Milestone API Endpoints](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-API-Endpoints).
