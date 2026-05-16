@@ -88,56 +88,88 @@
 | Kaan Ünsel (Backend/DevOps/Frontend) | Implemented the backend notification system, ticketing and QR check-in, admin panel, versioned event reconfirmation, invitation backend, image attachments, event reporting, discussion system, and DevOps integrations (New Relic, W3C/OWASP, Swagger). | [PR #642](https://github.com/bounswe/bounswe2026group11/pull/642), [PR #637](https://github.com/bounswe/bounswe2026group11/pull/637), [PR #636](https://github.com/bounswe/bounswe2026group11/pull/636), [PR #633](https://github.com/bounswe/bounswe2026group11/pull/633), [PR #622](https://github.com/bounswe/bounswe2026group11/pull/622), [PR #621](https://github.com/bounswe/bounswe2026group11/pull/621), [PR #606](https://github.com/bounswe/bounswe2026group11/pull/606), [PR #600](https://github.com/bounswe/bounswe2026group11/pull/600), [PR #599](https://github.com/bounswe/bounswe2026group11/pull/599), [PR #584](https://github.com/bounswe/bounswe2026group11/pull/584), [PR #583](https://github.com/bounswe/bounswe2026group11/pull/583), [PR #575](https://github.com/bounswe/bounswe2026group11/pull/575), [PR #571](https://github.com/bounswe/bounswe2026group11/pull/571), [PR #557](https://github.com/bounswe/bounswe2026group11/pull/557), [PR #556](https://github.com/bounswe/bounswe2026group11/pull/556), [PR #555](https://github.com/bounswe/bounswe2026group11/pull/555), [PR #551](https://github.com/bounswe/bounswe2026group11/pull/551), [PR #535](https://github.com/bounswe/bounswe2026group11/pull/535), [PR #534](https://github.com/bounswe/bounswe2026group11/pull/534), [PR #531](https://github.com/bounswe/bounswe2026group11/pull/531), [PR #530](https://github.com/bounswe/bounswe2026group11/pull/530), [PR #529](https://github.com/bounswe/bounswe2026group11/pull/529), [PR #528](https://github.com/bounswe/bounswe2026group11/pull/528), [PR #523](https://github.com/bounswe/bounswe2026group11/pull/523), [PR #517](https://github.com/bounswe/bounswe2026group11/pull/517), [PR #516](https://github.com/bounswe/bounswe2026group11/pull/516), [PR #513](https://github.com/bounswe/bounswe2026group11/pull/513), [PR #512](https://github.com/bounswe/bounswe2026group11/pull/512), [PR #511](https://github.com/bounswe/bounswe2026group11/pull/511), [Issue #602](https://github.com/bounswe/bounswe2026group11/issues/602), [Issue #570](https://github.com/bounswe/bounswe2026group11/issues/570), [Issue #546](https://github.com/bounswe/bounswe2026group11/issues/546), [Issue #527](https://github.com/bounswe/bounswe2026group11/issues/527), [Issue #526](https://github.com/bounswe/bounswe2026group11/issues/526), [Issue #525](https://github.com/bounswe/bounswe2026group11/issues/525), [Issue #524](https://github.com/bounswe/bounswe2026group11/issues/524), [Issue #514](https://github.com/bounswe/bounswe2026group11/issues/514), [Issue #487](https://github.com/bounswe/bounswe2026group11/issues/487), [Issue #482](https://github.com/bounswe/bounswe2026group11/issues/482), [Issue #481](https://github.com/bounswe/bounswe2026group11/issues/481), [Issue #478](https://github.com/bounswe/bounswe2026group11/issues/478), [Issue #477](https://github.com/bounswe/bounswe2026group11/issues/477), [Issue #475](https://github.com/bounswe/bounswe2026group11/issues/475), [Issue #449](https://github.com/bounswe/bounswe2026group11/issues/449), [Issue #447](https://github.com/bounswe/bounswe2026group11/issues/447), [Issue #444](https://github.com/bounswe/bounswe2026group11/issues/444), [Issue #443](https://github.com/bounswe/bounswe2026group11/issues/443), [Issue #442](https://github.com/bounswe/bounswe2026group11/issues/442), [Issue #441](https://github.com/bounswe/bounswe2026group11/issues/441), [Issue #429](https://github.com/bounswe/bounswe2026group11/issues/429), [Issue #421](https://github.com/bounswe/bounswe2026group11/issues/421) |
 | Mehmet Akif Yıldırım (Backend/Frontend) | Implemented badge/achievement system, public profile APIs and frontend page, notification triggers, approximate location for protected events, audience attribute filtering, change-password endpoint, and Turkish/English web localization. | [PR #659](https://github.com/bounswe/bounswe2026group11/pull/659), [PR #653](https://github.com/bounswe/bounswe2026group11/pull/653), [PR #651](https://github.com/bounswe/bounswe2026group11/pull/651), [PR #648](https://github.com/bounswe/bounswe2026group11/pull/648), [PR #643](https://github.com/bounswe/bounswe2026group11/pull/643), [PR #638](https://github.com/bounswe/bounswe2026group11/pull/638), [PR #608](https://github.com/bounswe/bounswe2026group11/pull/608), [PR #607](https://github.com/bounswe/bounswe2026group11/pull/607), [PR #605](https://github.com/bounswe/bounswe2026group11/pull/605), [PR #601](https://github.com/bounswe/bounswe2026group11/pull/601), [PR #597](https://github.com/bounswe/bounswe2026group11/pull/597), [PR #576](https://github.com/bounswe/bounswe2026group11/pull/576), [PR #554](https://github.com/bounswe/bounswe2026group11/pull/554), [PR #545](https://github.com/bounswe/bounswe2026group11/pull/545), [PR #542](https://github.com/bounswe/bounswe2026group11/pull/542), [PR #541](https://github.com/bounswe/bounswe2026group11/pull/541), [PR #538](https://github.com/bounswe/bounswe2026group11/pull/538), [PR #533](https://github.com/bounswe/bounswe2026group11/pull/533), [PR #510](https://github.com/bounswe/bounswe2026group11/pull/510), [Issue #616](https://github.com/bounswe/bounswe2026group11/issues/616), [Issue #595](https://github.com/bounswe/bounswe2026group11/issues/595), [Issue #547](https://github.com/bounswe/bounswe2026group11/issues/547), [Issue #540](https://github.com/bounswe/bounswe2026group11/issues/540), [Issue #519](https://github.com/bounswe/bounswe2026group11/issues/519), [Issue #504](https://github.com/bounswe/bounswe2026group11/issues/504), [Issue #496](https://github.com/bounswe/bounswe2026group11/issues/496), [Issue #495](https://github.com/bounswe/bounswe2026group11/issues/495), [Issue #489](https://github.com/bounswe/bounswe2026group11/issues/489), [Issue #467](https://github.com/bounswe/bounswe2026group11/issues/467), [Issue #460](https://github.com/bounswe/bounswe2026group11/issues/460), [Issue #435](https://github.com/bounswe/bounswe2026group11/issues/435), [Issue #431](https://github.com/bounswe/bounswe2026group11/issues/431), [Issue #413](https://github.com/bounswe/bounswe2026group11/issues/413) |
 
- 
- 
 ### 4.2 Status of Requirements
 
   - **Completed:**
     1.1.4, 1.2.1, 1.2.2, 1.2.3, 1.3.1,
     2.1.1, 2.1.2, 2.1.3, 2.1.5, 2.2.1, 2.2.2, 2.2.3, 2.2.4, 2.2.5, 2.3.1, 2.3.2, 2.3.3, 2.4.1,
     3.1.1, 3.1.2, 3.1.3, 3.2.1, 3.2.2, 3.2.3, 3.3.1, 3.3.2, 3.4.2, 3.4.3,
-    4.1.1, 4.1.2, 4.1.3, 4.1.4, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.3.1, 4.3.2, 4.3.3, 4.4.1, 4.4.2, 4.4.3, 4.5.1, 4.5.2,
-  4.5.3, 4.5.4, 4.5.5, 4.5.6,
-    5.1.1, 5.1.2, 5.1.3, 5.2.1, 5.2.2, 5.3.1, 5.3.2, 5.4.1, 5.5.1, 5.5.2, 5.6.1, 5.6.2,
+    4.1.1, 4.1.2, 4.1.3, 4.1.4, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.3.1, 4.3.3, 4.4.1, 4.4.2, 4.4.3, 4.5.1, 4.5.2, 4.5.3,
+  4.5.4, 4.5.5, 4.5.6,
+    5.1.1, 5.1.2, 5.1.3, 5.2.1, 5.2.2, 5.3.1, 5.3.2, 5.4.1, 5.4.2, 5.5.1, 5.5.2, 5.6.1, 5.7.1, 5.7.2,
     6.1.1, 6.1.2, 6.2.1, 6.2.2, 6.3.1, 6.3.2, 6.3.3, 6.4.2, 6.5.1, 6.5.2, 6.5.3,
-    7.1.1, 7.1.3, 7.2.1, 7.3.1, 7.3.2, 7.4.1, 7.4.2,
-    8.1.1, 8.2.1, 8.3.1,
-    9.1.1, 9.1.2, 9.1.3, 9.1.4, 9.2.1, 9.3.1, 9.3.2, 9.3.3, 9.3.4,
-    10.1.1, 10.1.2, 10.1.3, 10.2.1, 10.2.2, 10.2.3, 10.2.4,
-    11.1.1, 11.1.2, 11.2.1,
-    12.1.1, 12.1.2, 12.2.1,
-    13.1.1, 13.1.2, 13.2.1, 13.2.2, 13.3.1, 13.4.1
+    7.1.3, 7.3.2, 7.4.2,
+    8.1.1, 8.3.1,
+    9.1.1, 9.1.2, 9.1.3, 9.1.4, 9.2.1, 9.3.1, 9.3.3, 9.3.4,
+    10.1.1, 10.1.2, 10.1.3, 10.2.1, 10.2.4,
+    12.1.1, 12.1.2, 12.1.3,
+    13.1.1, 13.1.2, 13.2.1, 13.4.1
 
-  - **Partially Implemented:**
-    - **1.1.3** — Login supports email/username + password but phone-number login was not implemented (phone-based
-  auth pivoted to email-based OTP).
-    - **1.3.2** — Participation history is shown on the profile, but filtering by keyword/date/category/location is
-  not yet exposed in the UI.
-    - **2.1.4** — Image upload is fully supported, but the alternative "choose from predefined icons" picker was not
-  added on the create-event flow.
-    - **5.7.1 / 5.7.2** — Discovery ranking uses PostgreSQL `ts_rank_cd` for text relevance plus distance, but does
-  not yet combine in user preferences, organizer reliability score, or popularity metrics.
-    - **6.4.1** — Organizer reliability score is computed from average event ratings; the cancellation-rate component
-  is not yet folded into the score.
-    - **7.1.2** — Mobile app stores a local push-notification toggle (`notificationPreferenceService`), but there is
-  no backend `notification_preferences` table and no per-type toggle on the web.
-    - **11.2.2** — Push notifications are sent through FCM per recipient; a dedicated batch-notification path is not
-  implemented.
-    - **12.1.3** — Structured request logging and New Relic observability are in place, but there is no dedicated
-  audit-log table for critical data modifications.
+  - **In Progress:**
+    - **1.1.1** — Phone number is collected on the registration form (`auth_handler/dto.go`), but registration
+  verification is email-based; no SMS/phone OTP flow.
+    - **1.1.3** — Login currently accepts username + password only (`auth_handler/dto.go`); phone-number and
+  email-as-identifier login were not implemented.
+    - **1.3.2** — Participation history tabs (Hosted / Attended) exist on the profile, but filtering by keyword / date
+   / category / location is not exposed on the history view.
+    - **2.1.4** — Image upload via presigned URLs is fully supported (`CreateEventPage.tsx`), but the alternative
+  "choose from predefined icons" picker was not added.
+    - **2.3.5** — Admin CategoriesAdminPage exists in the back-office; the end-to-end suggestion → admin approval →
+  catalog insertion flow is not wired up because suggestion submission (2.3.4) is missing.
+    - **3.4.1** — Backend `CreateInvitations` accepts a `usernames` array (`event_handler.go:239`) so bulk invite is
+  supported at the API level, but the SRS-specified "upload a list of usernames" (CSV / file upload) is not
+  implemented in the UI.
+    - **4.3.2** — Changing privacy on an existing event triggers reconfirmation and moves approved participants to
+  Pending status, but non-invited participants are not permanently removed (they can still reconfirm); the
+  SRS-required loss-of-access for non-invited participants is partial.
+    - **6.4.1** — Host reliability is computed as a Bayesian blend of `hosted_event_score` and `participant_score`
+  (`rating/helpers.go`); explicit cancellation-rate weighting is not part of the formula.
+    - **6.5.4** — Inappropriate comments can be removed through the admin moderation panel (`admin_handler.go`); a
+  host-level "delete comment within my event" action is not exposed to non-admin hosts.
+    - **6.5.5** — Users can delete their own review comments, but discussion comments lack edit/delete endpoints; the
+  comment usecase is create + list only for discussion type.
+    - **7.1.1** — FCM push (`firebasepush/provider.go`) and Resend email (`email/provider_resend.go`) adapters are
+  both implemented, but email delivery is not wired into every transactional event flow (currently used mostly for
+  auth OTPs and select invitation paths).
+    - **7.1.2** — Mobile client stores a local push-toggle (`notificationPreferenceService.ts`); there is no backend
+  `notification_preferences` table and no per-type toggle on web.
+    - **7.2.1** — Event cancellation triggers notifications; time / location / constraints changes propagate via the
+  reconfirmation flow rather than as dedicated "the event time changed" notifications.
+    - **7.4.1** — Invited users receive in-app invitation notifications
+  (`invitation/service.go:notifyCreatedInvitations`); the parallel email-invitation delivery path is not implemented.
+    - **9.3.2** — Scan endpoint verifies JWT signature and ticket status before marking Used, but proximity / location
+   validation against the host's geofence is not enforced.
+    - **11.1.1 / 11.1.2** — Geospatial and search queries meet the target latency in production usage, but no
+  documented benchmark / load test artifact pins the 300 ms / 200 ms SLOs.
+    - **11.2.1** — System is deployed and serving concurrent users on socialeventmapper.com, but a formal
+  concurrent-user load test is not documented.
+    - **11.2.2** — Push notifications are dispatched per recipient through the FCM `Send` API; a batched
+  `SendMulticast` (or equivalent) path is not implemented.
+    - **13.2.2** — Invitation lists are stored in the database with FK constraints and authorization checks on every
+  read, but the rows themselves are not encrypted at rest beyond the underlying managed-Postgres encryption.
 
   - **Not Started:**
-    - **1.1.1 / 1.1.2** — Phone-number registration and SMS verification codes were dropped in favor of email-based
-  authentication; no Twilio/SMS provider integration exists.
-    - **2.3.4 / 2.3.5** — User-submitted category suggestions and the admin approval workflow for new categories are
-  not exposed (the underlying `category_suggestions` table exists from an early migration, but no end-to-end feature
-  was built on top).
-    - **2.4.2** — Marking custom tags as favorite for faster discovery is not implemented.
-    - **5.4.2** — Filtering discovery results by custom tags is not exposed; the search input matches against tags
-  textually, but no dedicated tag-filter UI/parameter exists.
-    - **6.5.4 / 6.5.5** — The discussion API supports creating and listing comments only; hosts cannot delete
-  inappropriate comments and users cannot edit or delete their own comments.
-    - **8.2.2** — The "Clear History" / participation anonymization action on the user profile is not implemented.
+    - **1.1.2** — No SMS / Twilio integration; phone-number verification code flow does not exist.
+    - **2.3.4** — There is no API or UI to submit category suggestions (a `category_suggestions` table exists from an
+  early migration but no end-to-end feature was built on top).
+    - **2.4.2** — Marking custom tags as favorite for faster discovery is not implemented; tags are plain strings with
+   no favorite flag.
+    - **5.6.2** — Favorite locations can be defined and passed to discovery via query params, but the discover page
+  does not automatically bootstrap its map center from a saved favorite location.
+    - **7.3.1** — Hosts are **not** notified when a user submits a join request; only the requester is notified on
+  approve/reject (7.3.2).
+    - **8.2.1** — The "My Events → Past" tab lists archived participations but offers no search input over the
+  archived/past list.
+    - **8.2.2** — No "Clear History" / participation anonymization action exists on the profile.
+    - **10.2.2** — `EventReportStatus` exposes only `PENDING / REVIEWED / DISMISSED`; the three SRS-specified outcome
+  states (`Approved (no violation) / Restricted / Removed`) are not modeled as distinct values.
+    - **10.2.3** — Generic event-cancellation notifications exist, but a dedicated "your event was removed due to
+  policy violation" notification path for moderation outcomes is not implemented.
+    - **12.2.1** — Event edits create a new version atomically via `RunInTx`, but there is no optimistic-locking
+  version check or 409 Conflict response if two hosts edit the same event concurrently.
+    - **13.3.1** — No database-backup configuration (cron, scheduled workflow, or managed-backup setup) is committed
+  to the repo or deployment manifests.
+
 ### 4.3 API Endpoints
 
 The final backend API documentation is available through the deployed Swagger UI at [https://socialeventmapper.com/api/docs/](https://socialeventmapper.com/api/docs/). The complete endpoint coverage summary and four complex sample usage scenarios are documented on the dedicated wiki page: [Final Milestone API Endpoints](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-API-Endpoints).
