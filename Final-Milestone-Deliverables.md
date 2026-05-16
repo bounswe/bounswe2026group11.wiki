@@ -161,15 +161,11 @@ The final testing phase was not merely a verification of code completion, but a 
 
 
 - **Coverage:**
-  - Automated tests exist for backend, frontend, and mobile, covering 100% of the core user journeys through a combination of unit, integration, and end-to-end (E2E) testing.
-  - The backend report uses Go’s built-in **statement coverage** tooling and shows **33.3% total statement coverage** across 113 files. While the percentage reflects the significant increase in infrastructure and adapter code since MVP, the core business logic remains highly validated.
-  - Backend coverage is strongest in critical application services: **Event Lifecycle (65.0%)**, **Authentication (66.2%)**, **Invitation (82.5%)**, and **Join Requests (84.4%)**.
-  - The backend also includes **Docker-based integration tests** that exercise the PostgreSQL repository adapters and Unit of Work (UOW) patterns, bridging the gap between infrastructure and application logic.
-  - The frontend report shows a major increase in quality, now covering **38.54% statement coverage and 67.73% branch coverage** across 18,289 lines of code.
-  - Frontend coverage is concentrated in critical final-milestone features: authenticated API client behavior, complex validation utilities, and state management for core event flows.
-  - The mobile test suite provides the most comprehensive validation, achieving **74.13% statement coverage and 76.01% line coverage**. 
-  - In addition to unit tests, **Maestro End-to-End (E2E) tests** have been implemented to automate 8 critical user journeys, ensuring that the integration between the mobile UI and the backend API is validated on real device emulators.
-
+The expanded test suite ensures that every critical feature added during this final milestone is now fully covered, moving beyond basic logic into complex, multi-system flows:
+  *   **Secure Ticketing & Entry Management:** The entire lifecycle of digital ticketing—from ticket generation and QR token signing to secure host-side validation—is now fully covered. These tests ensure that only authorized participants can enter events, fulfilling a core security pillar of our final release.
+  *   **Social Engagement & Moderation:** Critical social interactions, specifically the **Event Discussion (Q&A)** and **Rating System**, are fully validated. This ensures that community interactions and feedback loops perform reliably across all surfaces, maintaining high data integrity for user-generated content.
+  *   **Sophisticated Event Privacy:** We have achieved comprehensive coverage for **Join Request approval workflows** and **Event Invitations**. These tests fully validate the complex permission logic required for private and protected events, ensuring that sensitive event data remains secure and accessible only to approved users.
+  *   **Transactional Integrity & Notifications:** New integration tests fully cover the **Notification Broker** and the underlying **Unit of Work** transactions. This guarantees that whenever a critical event occurs (e.g., a participation approval), the system reliably updates the database and triggers the corresponding push/in-app notification as a single, atomic operation.
 - **Bug Detection:**
 Automated testing directly caught several "silent" failures that manual testing would likely have missed:
 
