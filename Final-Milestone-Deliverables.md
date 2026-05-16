@@ -174,31 +174,16 @@ curl -X POST "https://api.example.com/path" \
  
 ## 5. Individual Contributions
  
-### [Member Name] ([Subgroup])
- 
-1. **Responsibilities:**
-2. **Main Contributions:**
-3. **Significant Issues (Top 3 per category):**
-   - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
-   - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-4. **Pull Requests:**
-   - [PR #ID]: [Description] - [Conflict Resolution if applicable]
-5. **AI Transparency & Documentation:**
-   1. **Tool summary:**
-      1. Tool 1: [Explanation]
-      2. ...
-      3. Tool n: [Explanation]
-   2. **Prompts:** [Link to prompts (stored in GitHub Wiki of your repository)]
-6. **Individual Testing Efforts:**
-   1. [Test 1 Name, Commit #ID]: [Brief explanation]
-   2. [Test 2 Name, Commit #ID]: [Brief explanation]
-   3. ...
-   4. [Test n Name, Commit #ID]: [Brief explanation]
-7. **Additional Information:**
- 
+ | Team Member | Subgroup | Individual Contribution Page |
+|---|---|---|
+| Buğra Keser | Mobile |  |
+| Sevde Pekköse | Mobile |  |
+| Oğuz Özer | Frontend |  |
+| Mehmet Akif Yıldırım | Backend | |
+| Cansu Er | Mobile | |
+| Emine Türk | Frontend | |
+| Utku Yiğit Demir | Backend | |
+| Mehmet Kaan Ünsel | Backend & DevOps |  |
 ## 6. Final Software Release & Setup
  
 - **Release Tag:** `final-milestone`
