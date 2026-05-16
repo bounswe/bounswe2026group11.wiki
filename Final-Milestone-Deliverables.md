@@ -151,9 +151,9 @@ curl -X POST "https://api.example.com/path" \
 - **Mobile App:** [Mobile Coverage HTML Report](https://bounswe.github.io/bounswe2026group11/final-review/mobile-coverage/lcov-report/index.html) | [Mobile JUnit XML](https://bounswe.github.io/bounswe2026group11/final-review/xml-reports/mobile-tests.xml) | [Mobile Verbose Logs](https://github.com/bounswe/bounswe2026group11/wiki/Final-Milestone-Test-Execution-Reports-%E2%80%90-Mobile)
 #### New Test Evidence
  
-- **Integration Tests:** [Link to source code]
-- **End-to-end (E2E) Tests:** [Link to source code]
-- **UI/UX Tests:** [Link to source code]
+- **Integration Tests:** [Backend Integration Tests Source](https://github.com/bounswe/bounswe2026group11/tree/main/backend/tests_integration)
+- **End-to-end (E2E) Tests:** [Mobile Maestro E2E Scenarios](https://github.com/bounswe/bounswe2026group11/tree/main/mobile/.maestro)
+- **UI/UX Tests:** [Frontend Component Tests](https://github.com/bounswe/bounswe2026group11/tree/main/frontend/src) & [Mobile Component Tests](https://github.com/bounswe/bounswe2026group11/tree/main/mobile/src)
 #### Impact Analysis
  The impact analysis is based on the project’s [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group11/wiki/Test-Plan-&-Coverage) page, the configured CI workflows, and the comprehensive test reports generated for the final release.
 
