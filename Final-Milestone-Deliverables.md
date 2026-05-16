@@ -5,14 +5,24 @@
  
 ## 1. Meeting Notes
  
-- **Meeting Notes:** [Link to meeting notes]
+* [Customer Meeting (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Customer-Meeting-Notes-(17.02.2026))
+* [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-1--(17.02.2026))
+* [Weekly Meeting 2 (25.02.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-2-(25.02.2026))
+* [Weekly Meeting 3 (04.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-3-(04.03.2026))
+* [Stakeholder Meeting (10.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Stakeholder-Meeting-Notes-(10.03.2026))
+* [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-4-(11.03.2026))
+* [Database Design Meeting (18.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Database-Design-Meeting-%E2%80%90-18.03.2026)
+* [Weekly Meeting 6 (25.03.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-6-(25.03.2026))
+* [Weekly Meeting 7 (01.04.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-7)
+* [Weekly Meeting 8 (15.04.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-8-(15.04.2026))
+* [Weekly Meeting 9 (06.05.2026)](https://github.com/bounswe/bounswe2026group11/wiki/Weekly-Meeting-9-(06.05.2026))
  
 ## 2. Project Documentation
  
-- **Final SRS:** [Link to SRS]
-- **Final Design:** [Link to UML Diagrams]
-- **Deployed Web App:** [Link]
-- **Mobile Release:** [Link to GitHub Release with .apk]
+- **Final SRS**: [Requirements](https://github.com/bounswe/bounswe2026group11/wiki/Requirements)
+- **Final Design:** [Final Use Case Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Use-Case-Diagram-(Final)), [Class Diagram](https://github.com/bounswe/bounswe2026group11/wiki/Class-Diagrams), [Sequence Diagrams](https://github.com/bounswe/bounswe2026group11/wiki/All-Sequence-Diagrams)
+- **Deployed Web App:** [socialeventmapper.com](https://socialeventmapper.com/)
+- **Mobile Release:** [GitHub Release](https://github.com/bounswe/bounswe2026group11/releases)
  
 ## 3. Project Review
  
