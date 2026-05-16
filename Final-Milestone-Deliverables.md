@@ -1,7 +1,4 @@
-# Final Milestone Report of CMPE 354 Spring 2026
-
-**Group Number:** 11
- 
+# Final Milestone Report - Group 11
  
 ## 1. Meeting Notes
  
